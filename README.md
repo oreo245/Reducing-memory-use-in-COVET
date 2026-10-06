@@ -95,6 +95,4 @@ give the assumptions and supported API boundaries. No universal speedup,
 drop-in compatibility, or biological improvement is claimed.
 
 The bundled PRISM prior is unchanged upstream code with its MIT notice; see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No license has been selected for
-the project-specific code. [UPLOAD_CHECKLIST.md](UPLOAD_CHECKLIST.md) records
-upload status and remaining decisions. Nothing has been pushed or published.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). 
