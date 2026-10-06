@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-05T19:58:52.011703+00:00",
+  "selection_policy": {
+    "cell_seed": 20261005,
+    "scaling_rows": "sort(default_rng(20261005).permutation(74132)[:N]); nested subsets",
+    "whole_xenium_rows": "all 74132 supplied rows in source order; no arbitrary crop",
+    "complete_merfish_rows": "all prepared5235rows; original source order retained",
+    "gene_panels": "Xenium source-order prefixes64/128/243, not fitted HVGs; MERFISH all254",
+    "check_seed": 270927,
+    "root_rule": "unique(concatenate([0,N-1],default_rng(270927).integers(0,N,size=32))); at most34IDs",
+    "pairs_rule": "default_rng(270927).integers(0,N,size=(2048,2)); includes self pairs if drawn",
+    "observed_rule": "flatnonzero(default_rng(270927).random(N)>=0.1)",
+    "rng_reset": "root, pair, and target draws each reset independently; every config uses its selected-local row space",
+    "statistics": "recompute mean, ridge, spatial neighbors within each selected reference; no reuse of atlas statistics",
+    "frozen_before_comparison_outcomes": true
+  },
+  "configurations": [
+    {
+      "id": "xn0512_g128_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n512.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 512,
+      "g": 128,
+      "k": 6,
+      "root_ids": "settings/selections/xn0512_g128_k06_root_ids.npy",
+      "pairs": "settings/selections/xn0512_g128_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn0512_g128_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn0512_g128_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 457,
+      "source_cell_ids_sha256": {
+        "shape": [
+          512
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "2356f7022e12a3da179f498682cefa0f3dc7f24eb376d35d0f070bcd319b9249"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 67108864,
+        "root_float32": 33554432,
+        "packed_float32": 16908288,
+        "factor_float64": 3145728,
+        "factor_float32": 1572864
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 4224,
+          "sha256": "951f16a456caebc1e4e6fee67b87750cec40ccaea6c8bb1a88cb641d8bb0a999"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "dd7ca2b97a6d7f4e8cdf0337b247e820fadc23303645e101e6ddf480583e56a0"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "ea1bc87f25dac499abd648296befbb991fba19a52bf6760e698c99ab9cfe31e7"
+        },
+        "observed_ids": {
+          "bytes": 3784,
+          "sha256": "e4872fe0678ba57231fcc0143d920a4620ffc466595585f7d01ebae59af7e3ce"
+        },
+        "selected_identities": {
+          "bytes": 4227,
+          "sha256": "3c726a679df2c5fb9c6576632e8040c562a7a42bfdabd260c4e8ee2ce8343f97"
+        }
+      }
+    },
+    {
+      "id": "xn1024_g128_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n1024.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 1024,
+      "g": 128,
+      "k": 6,
+      "root_ids": "settings/selections/xn1024_g128_k06_root_ids.npy",
+      "pairs": "settings/selections/xn1024_g128_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn1024_g128_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn1024_g128_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 923,
+      "source_cell_ids_sha256": {
+        "shape": [
+          1024
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "2828a0ed8164e8158059e002c41b538f4f1ff939c07c5dca92a23d0cc42ccd5c"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 134217728,
+        "root_float32": 67108864,
+        "packed_float32": 33816576,
+        "factor_float64": 6291456,
+        "factor_float32": 3145728
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 8320,
+          "sha256": "f84e1a84263be39b491464fca7a0a551114e75a2947fe7123bd43a144839f25c"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "b2234a42291dcf7183dd5870c6a8ec1f2950389a964167cf9501aa60f3378525"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "6208a4bfcd951ad7547bb0b315fc3698fcf9b66a6a8edf1cb632210c855ce02c"
+        },
+        "observed_ids": {
+          "bytes": 7512,
+          "sha256": "fd00c8fc9dcb671026aefb0d0651ab14cab3b5107566cb79a4235640de3a9ff3"
+        },
+        "selected_identities": {
+          "bytes": 6534,
+          "sha256": "5c9dbd3ef6b73712cb926492346ac9e1a55dc85ba8a5f788e0a3a9fca88ebf2b"
+        }
+      }
+    },
+    {
+      "id": "xn2048_g128_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n2048.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 2048,
+      "g": 128,
+      "k": 6,
+      "root_ids": "settings/selections/xn2048_g128_k06_root_ids.npy",
+      "pairs": "settings/selections/xn2048_g128_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn2048_g128_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn2048_g128_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 1857,
+      "source_cell_ids_sha256": {
+        "shape": [
+          2048
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "4ba24f052580f025098b091665215da9a6d54b8ad3b1f853fb33b82993e42eae"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 268435456,
+        "root_float32": 134217728,
+        "packed_float32": 67633152,
+        "factor_float64": 12582912,
+        "factor_float32": 6291456
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 16512,
+          "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+        },
+        "observed_ids": {
+          "bytes": 14984,
+          "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+        },
+        "selected_identities": {
+          "bytes": 10844,
+          "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+        }
+      }
+    },
+    {
+      "id": "xn4096_g128_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n4096.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 4096,
+      "g": 128,
+      "k": 6,
+      "root_ids": "settings/selections/xn4096_g128_k06_root_ids.npy",
+      "pairs": "settings/selections/xn4096_g128_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn4096_g128_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn4096_g128_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 3686,
+      "source_cell_ids_sha256": {
+        "shape": [
+          4096
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "af78b04e7d0ee8426304a32ff9d9404ee6954e1a95926b4220176914397e6a89"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 536870912,
+        "root_float32": 268435456,
+        "packed_float32": 135266304,
+        "factor_float64": 25165824,
+        "factor_float32": 12582912
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 32896,
+          "sha256": "68bab33ccc6fceed7a1c7f468dd743330de353492332c2c458f86d43b2ec4b34"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "a84537f1c2822dda6c25c86fc13c13f8c69321572df3e45eafbc636014567284"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "cef96c585b36029a1ac435c82c8a3a35c2c078476ec03ee1ba96752b9bfac2eb"
+        },
+        "observed_ids": {
+          "bytes": 29616,
+          "sha256": "a54da896c2d72ffe7249fda2d9c6128f961d90b6812ebf6e6518a9b487d703fd"
+        },
+        "selected_identities": {
+          "bytes": 19072,
+          "sha256": "44a4b9b4e5a9b72d13a651a4f47f250930bc4527bc1b4d4647fc44672321350c"
+        }
+      }
+    },
+    {
+      "id": "xn8192_g128_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n8192.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 8192,
+      "g": 128,
+      "k": 6,
+      "root_ids": "settings/selections/xn8192_g128_k06_root_ids.npy",
+      "pairs": "settings/selections/xn8192_g128_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn8192_g128_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn8192_g128_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 7377,
+      "source_cell_ids_sha256": {
+        "shape": [
+          8192
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "d58e04b851c04458e08e06b163cde6a0d091feba2a9650a745b198d4e1466e22"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 1073741824,
+        "root_float32": 536870912,
+        "packed_float32": 270532608,
+        "factor_float64": 50331648,
+        "factor_float32": 25165824
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 65664,
+          "sha256": "a43d57990eab4a7fe7eb766be01cc1145d8c94c11462e5c9503eba8fd707503f"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "c44efff38f5c3763128b3116e75f4fab71f612234cbb7fb630757c8a765e85da"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "82e9020669e23cbcae2f3365459f4c178a2df2301f7a1c1c9e462810df3ace9c"
+        },
+        "observed_ids": {
+          "bytes": 59144,
+          "sha256": "c59ccd89110a112f19c2a239f2a29f594d5cceb24caa1ed49370573a26afa70b"
+        },
+        "selected_identities": {
+          "bytes": 35228,
+          "sha256": "68c3f21df198a7ab26c3f1d45f42cc1b1e1478e69823ac14463c367536d7cc56"
+        }
+      }
+    },
+    {
+      "id": "xn2048_g064_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n2048.npy",
+      "gene_indices": "settings/selections/xenium_genes_g064.npy",
+      "n": 2048,
+      "g": 64,
+      "k": 6,
+      "root_ids": "settings/selections/xn2048_g064_k06_root_ids.npy",
+      "pairs": "settings/selections/xn2048_g064_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn2048_g064_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn2048_g064_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 1857,
+      "source_cell_ids_sha256": {
+        "shape": [
+          2048
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "4ba24f052580f025098b091665215da9a6d54b8ad3b1f853fb33b82993e42eae"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          64
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "363d6c7eb04c2e2cf76099e2f17fd0a8e0821d58df09ba872b4fff8154d3c6e8"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 67108864,
+        "root_float32": 33554432,
+        "packed_float32": 17039360,
+        "factor_float64": 6291456,
+        "factor_float32": 3145728
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 16512,
+          "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+        },
+        "gene_indices": {
+          "bytes": 640,
+          "sha256": "e59dc1dc4abcdbb6428e92a71180ae5aeb2747a990654bf1608a8a94ee96b5bd"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+        },
+        "observed_ids": {
+          "bytes": 14984,
+          "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+        },
+        "selected_identities": {
+          "bytes": 10472,
+          "sha256": "6b24e0a36d0d2ffe19cd700412a24a629c0ad4849a70b93af5d8accb0b698ef3"
+        }
+      }
+    },
+    {
+      "id": "xn2048_g243_k06",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n2048.npy",
+      "gene_indices": "settings/selections/xenium_genes_g243.npy",
+      "n": 2048,
+      "g": 243,
+      "k": 6,
+      "root_ids": "settings/selections/xn2048_g243_k06_root_ids.npy",
+      "pairs": "settings/selections/xn2048_g243_k06_pairs.npy",
+      "observed_ids": "settings/selections/xn2048_g243_k06_observed_ids.npy",
+      "selected_identities": "settings/selections/xn2048_g243_k06_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 1857,
+      "source_cell_ids_sha256": {
+        "shape": [
+          2048
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "4ba24f052580f025098b091665215da9a6d54b8ad3b1f853fb33b82993e42eae"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          243
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "cf6593c0b63004951608ef786b2c2dec5e91147b5cebc24f5b8d95936fca0b0e"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 967458816,
+        "root_float32": 483729408,
+        "packed_float32": 242860032,
+        "factor_float64": 23887872,
+        "factor_float32": 11943936
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 16512,
+          "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+        },
+        "gene_indices": {
+          "bytes": 2072,
+          "sha256": "5a8ee00b14c464fbd4c2c49d2bcec79bb76e3b5667dcdb4543cbc8660c33fe0a"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+        },
+        "observed_ids": {
+          "bytes": 14984,
+          "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+        },
+        "selected_identities": {
+          "bytes": 11497,
+          "sha256": "6fcae51a8bae42142ec18cd4e5418951795670215deefac420d212c714bcdd6a"
+        }
+      }
+    },
+    {
+      "id": "xn2048_g128_k12",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n2048.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 2048,
+      "g": 128,
+      "k": 12,
+      "root_ids": "settings/selections/xn2048_g128_k12_root_ids.npy",
+      "pairs": "settings/selections/xn2048_g128_k12_pairs.npy",
+      "observed_ids": "settings/selections/xn2048_g128_k12_observed_ids.npy",
+      "selected_identities": "settings/selections/xn2048_g128_k12_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 1857,
+      "source_cell_ids_sha256": {
+        "shape": [
+          2048
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "4ba24f052580f025098b091665215da9a6d54b8ad3b1f853fb33b82993e42eae"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 268435456,
+        "root_float32": 134217728,
+        "packed_float32": 67633152,
+        "factor_float64": 25165824,
+        "factor_float32": 12582912
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 16512,
+          "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+        },
+        "observed_ids": {
+          "bytes": 14984,
+          "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+        },
+        "selected_identities": {
+          "bytes": 10844,
+          "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+        }
+      }
+    },
+    {
+      "id": "xn2048_g128_k24",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n2048.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 2048,
+      "g": 128,
+      "k": 24,
+      "root_ids": "settings/selections/xn2048_g128_k24_root_ids.npy",
+      "pairs": "settings/selections/xn2048_g128_k24_pairs.npy",
+      "observed_ids": "settings/selections/xn2048_g128_k24_observed_ids.npy",
+      "selected_identities": "settings/selections/xn2048_g128_k24_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 1857,
+      "source_cell_ids_sha256": {
+        "shape": [
+          2048
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "4ba24f052580f025098b091665215da9a6d54b8ad3b1f853fb33b82993e42eae"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 268435456,
+        "root_float32": 134217728,
+        "packed_float32": 67633152,
+        "factor_float64": 50331648,
+        "factor_float32": 25165824
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 16512,
+          "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+        },
+        "observed_ids": {
+          "bytes": 14984,
+          "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+        },
+        "selected_identities": {
+          "bytes": 10844,
+          "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+        }
+      }
+    },
+    {
+      "id": "xn2048_g128_k48",
+      "suite": "scaling",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n2048.npy",
+      "gene_indices": "settings/selections/xenium_genes_g128.npy",
+      "n": 2048,
+      "g": 128,
+      "k": 48,
+      "root_ids": "settings/selections/xn2048_g128_k48_root_ids.npy",
+      "pairs": "settings/selections/xn2048_g128_k48_pairs.npy",
+      "observed_ids": "settings/selections/xn2048_g128_k48_observed_ids.npy",
+      "selected_identities": "settings/selections/xn2048_g128_k48_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 1857,
+      "source_cell_ids_sha256": {
+        "shape": [
+          2048
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "4ba24f052580f025098b091665215da9a6d54b8ad3b1f853fb33b82993e42eae"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          128
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+      },
+      "scope": "scaling subset",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 268435456,
+        "root_float32": 134217728,
+        "packed_float32": 67633152,
+        "factor_float64": 100663296,
+        "factor_float32": 50331648
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 16512,
+          "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+        },
+        "gene_indices": {
+          "bytes": 1152,
+          "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+        },
+        "observed_ids": {
+          "bytes": 14984,
+          "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+        },
+        "selected_identities": {
+          "bytes": 10844,
+          "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+        }
+      }
+    },
+    {
+      "id": "second_xenium_g064",
+      "suite": "second_xenium",
+      "fixture_path": "data/xenium_scaling",
+      "row_indices": "settings/selections/xenium_rows_n74132.npy",
+      "gene_indices": "settings/selections/xenium_genes_g064.npy",
+      "n": 74132,
+      "g": 64,
+      "k": 6,
+      "root_ids": "settings/selections/second_xenium_g064_root_ids.npy",
+      "pairs": "settings/selections/second_xenium_g064_pairs.npy",
+      "observed_ids": "settings/selections/second_xenium_g064_observed_ids.npy",
+      "selected_identities": "settings/selections/second_xenium_g064_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 66702,
+      "source_cell_ids_sha256": {
+        "shape": [
+          74132
+        ],
+        "dtype": "<U5",
+        "sha256_contiguous_bytes": "3598e8300f47a79e5f70a17f1dc4a5b5e78c8ba14f7e315d14e821ac942dbb82"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          64
+        ],
+        "dtype": "<U8",
+        "sha256_contiguous_bytes": "363d6c7eb04c2e2cf76099e2f17fd0a8e0821d58df09ba872b4fff8154d3c6e8"
+      },
+      "scope": "complete available Xenium coordinate object; no section/specimen annotation",
+      "gene_selection": "source-order prefix; not fitted HVGs",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 2429157376,
+        "root_float32": 1214578688,
+        "packed_float32": 616778240,
+        "factor_float64": 227733504,
+        "factor_float32": 113866752
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 593184,
+          "sha256": "5979d5e87e4fa4e8ea88e3801587e0deac15795d68dabdc8a893e3187bf64a8f"
+        },
+        "gene_indices": {
+          "bytes": 640,
+          "sha256": "e59dc1dc4abcdbb6428e92a71180ae5aeb2747a990654bf1608a8a94ee96b5bd"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "417a41a6259a5ba65f1931a7afd1f881c17c5d9e24bdaa13a0b9f0cac0d93cd0"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "537cd44ed890883e93d0dca1bcc19b3a4145c38e54b9924ddbcf69de6f110c12"
+        },
+        "observed_ids": {
+          "bytes": 533744,
+          "sha256": "41f9d62e9d9d7b764c69804a9d2f0cb8a88b453df49c397f540a417898ffd04f"
+        },
+        "selected_identities": {
+          "bytes": 269271,
+          "sha256": "28f985013e6d63ee2831ff112e153eebb991e1207f8cb7c33b594acb7b410ee2"
+        }
+      }
+    },
+    {
+      "id": "second_merfish_g254",
+      "suite": "second_merfish",
+      "fixture_path": "data/second_input",
+      "row_indices": "settings/selections/merfish_rows_n5235.npy",
+      "gene_indices": "settings/selections/merfish_genes_g254.npy",
+      "n": 5235,
+      "g": 254,
+      "k": 6,
+      "root_ids": "settings/selections/second_merfish_g254_root_ids.npy",
+      "pairs": "settings/selections/second_merfish_g254_pairs.npy",
+      "observed_ids": "settings/selections/second_merfish_g254_observed_ids.npy",
+      "selected_identities": "settings/selections/second_merfish_g254_identities.npz",
+      "k_env": 30,
+      "k_top": 5,
+      "root_count": 34,
+      "pair_count": 2048,
+      "observed_count": 4722,
+      "source_cell_ids_sha256": {
+        "shape": [
+          5235
+        ],
+        "dtype": "<U6",
+        "sha256_contiguous_bytes": "1d12ab5d286304a5c3b7fa44ed5f78c1cdbdd2ee8e21a9b6a649f7f5ef785594"
+      },
+      "gene_ids_sha256": {
+        "shape": [
+          254
+        ],
+        "dtype": "<U13",
+        "sha256_contiguous_bytes": "ac2b1c26e9d3287ac24486f5faadcec6b883bda4bd2335be12a33ee038ca2bc3"
+      },
+      "scope": "complete MERFISH mouse2_slice99; predeclared fallback/secondary",
+      "gene_selection": "all254sourcegenes",
+      "allocation_lower_bounds_bytes": {
+        "covariance_float64": 2701930080,
+        "root_float32": 1350965040,
+        "packed_float32": 678141900,
+        "factor_float64": 63825120,
+        "factor_float32": 31912560
+      },
+      "selection_files": {
+        "row_indices": {
+          "bytes": 42008,
+          "sha256": "26b32fa9270df852a7acfa033d9b1dba44a62c0735e68d9d46bfccb3959c713d"
+        },
+        "gene_indices": {
+          "bytes": 2160,
+          "sha256": "319642fac7b4eef2752d0cdac77af48205388e05e8aa5565db0b6c98a756e7a7"
+        },
+        "root_ids": {
+          "bytes": 400,
+          "sha256": "16a44bc93bbfe3192c67bb57a9d3c988e96eb4da39078aa842dfec9f03813e08"
+        },
+        "pairs": {
+          "bytes": 32896,
+          "sha256": "10aea60498e41755a372336a3e97d7be57597cfc7c00512dbb49f5d6194f07ca"
+        },
+        "observed_ids": {
+          "bytes": 37904,
+          "sha256": "9c715def5fd8eb978b7c31d118ed745cfc746d275aa228c9ec2142dd2ded069c"
+        },
+        "selected_identities": {
+          "bytes": 28346,
+          "sha256": "b89dd4de42b87a95870f0782fbb400a2d7f4a2d324a473de8fda570da725004f"
+        }
+      }
+    }
+  ]
+}

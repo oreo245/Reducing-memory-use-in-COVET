@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-06T00:54:01.393665+00:00",
+  "environment": "Existing isolated fresh Windows CPU environment from initial packaging; package reinstalled after source edits",
+  "cpu_torch": "2.7.1+cpu",
+  "tests": {
+    "passed": 22,
+    "skipped": 0,
+    "seconds": 2.8,
+    "cached_replay_environment": "COVET_CACHED_EVIDENCE explicitly set inside Windows Python before invoking pytest; fixture directory is an external preserved archive",
+    "fixture_source_original_project": "covet_compact/prism_integration",
+    "fixture_hashes": {
+      "results/compat_g254/native_full_cpu.npz": "a45e882f4f390c51b1f70f9ec4120dc86fd42ca0cf24b6532f11b6e2614a13f9",
+      "results/compat_g254/factor64_cpu.npz": "ea98b00f84caa8735727248397cac5a24600c8ecfffc6270fead292c3f9afb36",
+      "results/compat_g254/native_full_cpu_consumer.npz": "5d94f584fc22268214da8166311829236091fa5b6527670a72ca9c75f89f6e37",
+      "results/compat_g254/factor64_cpu_consumer.npz": "d598041ac351791b0cb391ea869d15d9b60f0078b17fe5cba9ac83d3593c2804",
+      "results/certified_zero/groups_g254.npy": "29df276c996c8ee7a85f4e9178c5e33a6651a058eba74d435f1fb7c3c5a12f94"
+    },
+    "distinction": "This optional replay reads historical graphs. The complete real-data acquisition/workflow uses newly fetched H5AD data, not these graphs.",
+    "invocation": "Windows Python -B, then os.environ[COVET_CACHED_EVIDENCE]=external archive and pytest.main([package/tests,-q,-p,no:cacheprovider]); all 22 cases executed."
+  },
+  "synthetic_example": {
+    "passed": true,
+    "command": "python -B <package>/examples/run_example.py --output <external-output>/synthetic-final --zero-policy",
+    "cwd": "external review folder",
+    "saved_roots_and_pairs_exact": true
+  },
+  "real_data": {
+    "passed": true,
+    "receipt": "real_data_results.json",
+    "acquisition_receipt": "source_acquisition.json"
+  },
+  "fresh_cuda_tested": false,
+  "another_operating_system_tested": false,
+  "scaling_grid_run": false,
+  "new_datasets_added": false,
+  "figures_created": false,
+  "remote_or_upload_performed": false,
+  "dependency_check": {
+    "passed": true,
+    "result": "No broken requirements found.",
+    "command": "python -m pip check"
+  },
+  "console_entry_point": {
+    "passed": true,
+    "command": "compact-covet --help",
+    "result": "Help displayed; exit status 0."
+  }
+}

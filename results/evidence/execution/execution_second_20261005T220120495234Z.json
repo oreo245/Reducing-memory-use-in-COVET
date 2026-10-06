@@ -1,0 +1,44 @@
+[
+  {
+    "tag": "second_xenium_g064__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "second_xenium_g064__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "second_xenium_g064__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "second_xenium_g064__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 15,
+    "status": "artifacts_unavailable",
+    "cap_reason": "30-minute worker or 48-hour overall time cap"
+  },
+  {
+    "tag": "second_xenium_g064__packed_sklearn__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "second_xenium_g064__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  }
+]

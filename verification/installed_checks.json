@@ -1,0 +1,16 @@
+{
+  "all_checks_passed": true,
+  "counts": {
+    "internal_links": 97,
+    "mapped_files": 620,
+    "frozen_selections": 59
+  },
+  "installed_imports_relative_to_environment": {
+    "covet_compact": "Lib/site-packages/covet_compact/__init__.py",
+    "prism_compact_adapter": "Lib/site-packages/prism_compact_adapter.py",
+    "prism_compact_io": "Lib/site-packages/prism_compact_io.py",
+    "prism_zero_contract": "Lib/site-packages/prism_zero_contract.py",
+    "bundled_prior": "Lib/site-packages/covet_compact/_vendor/prism/prior.py"
+  },
+  "errors": []
+}

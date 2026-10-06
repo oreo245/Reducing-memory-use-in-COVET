@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-06T00:21:56.759450+00:00",
+  "platform": "MERFISH",
+  "input_role": "original_complete_section_example",
+  "source": {
+    "url": "https://dp-lab-data-public.s3.amazonaws.com/ENVI/st_data.h5ad",
+    "recorded_identity": {
+      "bytes": 599645568,
+      "sha256": "5fb27f31971f1cb2b975276187bcd63e6db5ee1eb4d0c67bc8dce680bf893f9a"
+    }
+  },
+  "selection_rule": "all source rows with obs['batch'] == 'mouse1_slice1', unchanged source order",
+  "complete_selected_scope": "all 2378 cells, all 254 source genes",
+  "expression": {
+    "shape": [
+      2378,
+      254
+    ],
+    "dtype": "float64",
+    "description": "processed fractional nonnegative expression; not raw counts"
+  },
+  "expression_boundary": "processed fractional nonnegative expression; not raw counts",
+  "task_preprocessing": "np.log1p(np.asarray(X,dtype=float64)) once; explicit log layer",
+  "metadata_arrays": {
+    "genes": {
+      "shape": [
+        254
+      ],
+      "dtype": "<U13",
+      "sha256_contiguous_bytes": "ac2b1c26e9d3287ac24486f5faadcec6b883bda4bd2335be12a33ee038ca2bc3"
+    },
+    "hvg": {
+      "shape": [
+        254
+      ],
+      "dtype": "bool",
+      "sha256_contiguous_bytes": "e12ead19152f2375fa8993b00d04360ba3c0f7f13b361f53afaf7e408fb10597"
+    },
+    "coords": {
+      "shape": [
+        2378,
+        2
+      ],
+      "dtype": "float64",
+      "sha256_contiguous_bytes": "5657e75b1ab97770dbb6a0707a3efe6c3c22c833ea0b9a858bc116a9f189df9e"
+    },
+    "batches": {
+      "shape": [
+        2378
+      ],
+      "dtype": "<U15",
+      "sha256_contiguous_bytes": "c38faced5f1b43d542d5a9df9afdf7e449f6a9e046430e3b87f3030a1cbea570"
+    },
+    "source_rows": {
+      "shape": [
+        2378
+      ],
+      "dtype": "int64",
+      "sha256_contiguous_bytes": "a19ffffc582f3a9dea313991e354c1bc9ba36fa6b22a2c37dd697b14d94bbfd9"
+    },
+    "cell_ids": {
+      "shape": [
+        2378
+      ],
+      "dtype": "<U6",
+      "sha256_contiguous_bytes": "ac6f5f43cfdecae40139d944dc23df705dda33392b728daf3fd86b9a183009bb"
+    }
+  },
+  "files": {
+    "X.npy": {
+      "sha256": "2d1156051aa15a7e9b9ec24bac1a2301842cf8e07e4b14f64c8fbd87afc091f0",
+      "bytes": 4832224
+    },
+    "metadata.npz": {
+      "sha256": "5ca0dfee678ddf088a3bd5c43bca03259ce1951d3f4012a555defb70b752d5cc",
+      "bytes": 46938
+    }
+  },
+  "authority": {
+    "fixture_manifest": {
+      "path": "data/provenance/merfish_mouse1_slice1_manifest.json",
+      "sha256": "b7901ca2ce8d45f4f1f0f4f5062a8f94cdcedacf8096e9010a49d49ee3d404dc"
+    },
+    "archived_metadata_origin": "covet_compact/validation_scaling_2026-10-05/data/metadata.npz",
+    "archived_metadata_sha256": "5ca0dfee678ddf088a3bd5c43bca03259ce1951d3f4012a555defb70b752d5cc",
+    "metadata_anchor_preparation": "Hashes/shapes/dtypes derived by reading archived metadata only; no prepared input values or factors copied into the new example. Actual expression/metadata are extracted from a newly fetched source.",
+    "historical_example_script": {
+      "original_project_path": "covet_compact\\prism_integration\\scripts\\example_integrated_workflow.py",
+      "sha256": "1e124776282b0f0554738d4814153c1018004544970901896395680293bbaa78"
+    }
+  },
+  "example_settings": {
+    "n": 2378,
+    "g": 254,
+    "k_spatial": 6,
+    "k_env": 30,
+    "k_top": 5,
+    "seed": 270927,
+    "cpu_reference": "packed_sklearn",
+    "compact": "factor64",
+    "settings_scope": "Original complete-section settings; this CPU check is a new reproduction, outside the locked scaling configurations."
+  }
+}

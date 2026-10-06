@@ -1,0 +1,1407 @@
+[
+  {
+    "tag": "xn0512_g128_k06__packed__cpu__r0",
+    "action": "preserved_existing",
+    "exit_code": 0,
+    "status": "complete"
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cpu__r0",
+    "action": "preserved_existing",
+    "exit_code": 0,
+    "status": "complete"
+  },
+  {
+    "tag": "xn0512_g128_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed_sklearn__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed_sklearn__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__native_full__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__native_full__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed_sklearn__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__native_full__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__native_full__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor32__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__packed__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor64__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor32__cuda__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed_sklearn__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__native_full__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__native_full__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed_sklearn__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__native_full__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__native_full__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed_sklearn__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor32__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__packed__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor32__cuda__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__packed__cpu__r1",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn1024_g128_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed_sklearn__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn4096_g128_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn8192_g128_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed_sklearn__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__native_full__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__native_full__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g064_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed_sklearn__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__native_full__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__native_full__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g243_k06__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k12__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k24__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor32__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__packed__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor64__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor32__cuda__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__packed__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn2048_g128_k48__factor64__cpu__r2",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  }
+]

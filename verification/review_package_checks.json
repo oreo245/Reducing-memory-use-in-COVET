@@ -1,0 +1,13 @@
+{
+  "all_checks_passed": true,
+  "counts": {
+    "revision_files": 39,
+    "internal_links": 135,
+    "mapped_files": 620,
+    "source_checks": "hashes, nine numerical ASTs, and all CSV outcomes",
+    "frozen_selections": 59,
+    "ignore_cases": 12
+  },
+  "installed_imports_relative_to_environment": {},
+  "errors": []
+}

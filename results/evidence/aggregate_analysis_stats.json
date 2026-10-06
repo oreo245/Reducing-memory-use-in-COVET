@@ -1,0 +1,97 @@
+{
+  "timestamp_utc": "2026-10-05T22:44:19.878550+00:00",
+  "evidence_block": "validation_scaling_2026-10-05",
+  "historical_results_pooled": false,
+  "planned_scaling_jobs": 201,
+  "scaling_status_counts": {
+    "complete": 201
+  },
+  "scaling_compatibility_policy_rows": 402,
+  "planned_comparisons": 54,
+  "qualified_three_repeat_comparisons": 44,
+  "qualified_compact_faster": 39,
+  "qualified_compact_slower": 5,
+  "qualified_compact_slower_rows": [
+    {
+      "config_id": "xn2048_g128_k24",
+      "device": "cpu",
+      "baseline_family": "packed",
+      "compact_family": "factor32",
+      "qualified_complete_speedup": 0.7918895469255831
+    },
+    {
+      "config_id": "xn2048_g128_k24",
+      "device": "cpu",
+      "baseline_family": "packed",
+      "compact_family": "factor64",
+      "qualified_complete_speedup": 0.5592699930539029
+    },
+    {
+      "config_id": "xn2048_g128_k48",
+      "device": "cpu",
+      "baseline_family": "packed",
+      "compact_family": "factor32",
+      "qualified_complete_speedup": 0.30088233795633607
+    },
+    {
+      "config_id": "xn2048_g128_k48",
+      "device": "cpu",
+      "baseline_family": "packed",
+      "compact_family": "factor64",
+      "qualified_complete_speedup": 0.20956962740313695
+    },
+    {
+      "config_id": "xn2048_g128_k48",
+      "device": "cuda",
+      "baseline_family": "packed",
+      "compact_family": "factor64",
+      "qualified_complete_speedup": 0.7351836916107597
+    }
+  ],
+  "discrepancy_records": 780,
+  "discrepancy_classifications": {
+    "Distance-equivalent cutoff tie": 392,
+    "Zero-edge behavior": 208,
+    "Context: unchanged neighbor in reordered row": 108,
+    "Distance-equivalent rank-order tie": 72
+  },
+  "original_discrepancy_classifications": {
+    "Distance-equivalent cutoff tie": 572,
+    "Zero-edge behavior": 208
+  },
+  "non_context_discrepancy_records": 672,
+  "consumer_refinement": {
+    "refinement_input_records": 432,
+    "refinement_matched_records": 432,
+    "refinement_unmatched_input_records": 0,
+    "consumer_context_records": 108,
+    "consumer_membership_disagreement_records": 252,
+    "consumer_order_change_records": 72,
+    "consumer_records_without_refinement": 0,
+    "interpretation": "Counts refer to logged observations, not unique cells. Unchanged context is not an individual membership/order disagreement. Membership and order fields are separate and may overlap. Strict ordered-array qualification is unchanged."
+  },
+  "second_input_worker_statuses": {
+    "complete": 13,
+    "interrupted_with_system_suspend": 1
+  },
+  "suspension_invalid_worker_tags": [
+    "second_xenium_g064__factor64__cpu__r0"
+  ],
+  "suspended_guard_abort_interpretations": {
+    "second_xenium_g064__factor64__cpu__r0": "Wall-clock guard abort with detected system suspension; not proof that active computation exceeded the 30-minute budget. The system-awake interval is not CPU execution time."
+  },
+  "resource_exclusions": {
+    "full_xenium_G243_native": {
+      "status": "resource_limited_not_run",
+      "n": 74132,
+      "g": 243,
+      "single_covariance_float64_bytes": 35019363744,
+      "rss_cap_bytes": 21474836480,
+      "reason": "Single covariance array alone is32.614GiB, above20GiB RSS budget; roots/workspace add more. No timing or speedup inferred. Whole-object G64 explicitly attempted instead."
+    }
+  },
+  "measurement_definition_note": "complete_primary_process_seconds = guarded process wall minus measured diagnostic extras. Unlike worker complete_primary_seconds, this retains interpreter launch, report serialization, and interpreter exit. It is a derived boundary from the same fresh process, not a separate diagnostic-free execution. Original worker/protocol evidence is preserved.",
+  "memory_note": "Whole-process host peaks include diagnostics and optional sidecar work; primary Torch peaks are captured before those diagnostics. NVML is whole-device, not process attributed.",
+  "qualified_speedup_note": "Only all three paired repetitions with complete valid timing and certified numerical/index/persistence/consumer equivalence on both methods. Raw ratios are descriptive and carry no equivalence claim.",
+  "summarizer_sha256": "d7cc223a84dadc5675fd5469f17f6f3a20131a72972f933033f43c133eeab548"
+}

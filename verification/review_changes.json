@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-06T00:56:18.468021+00:00",
+  "starting_inventory": "review_start_inventory.json",
+  "before_scope": "Starting Codex3 package; historical records retain those original hashes",
+  "after_scope": "Current pre-upload review; changed/new files have their own hashes",
+  "historical_csv_outcomes_changed": false,
+  "algorithms_constants_tolerances_defaults_changed": false,
+  "functional_changes": {
+    "scripts/prepare_inputs.py": "Add explicit original-section option and separate boundary; existing mouse2 default unchanged.",
+    "scripts/verify_package.py": "Resolve current revision hashes, compare installed/source bytes and expand payload scans."
+  },
+  "new_execution": "Complete original MERFISH from a fresh declared source; independent locked-bound audit. Not a scaling repetition.",
+  "generated_manifest_and_check_reports_excluded_from_revision_hash_loop": [
+    "verification/package_manifest.json",
+    "verification/review_changes.json",
+    "verification/review_installed_checks.json",
+    "verification/review_package_checks.json"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "before_sha256": "8c25fa48620fb7127f9de7be0d8fccc9e953ef79ea1aafd340a26f6d532cc20f",
+      "after_sha256": "e50145935d6d6708475486e007ed0b3fbcd068e04565b2e86db6fa175ab85d4c",
+      "before_bytes": 4260,
+      "after_bytes": 4811,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "before_sha256": "47555e7cad60216c16c0d7ec8e4bd371e0d673fc6ee0707b8d9f9c82a10d26a1",
+      "after_sha256": "e4ebc80f3376d26a7b743aa5ae2002e3a37336a0467a07efda2eaa3ac99935d5",
+      "before_bytes": 1344,
+      "after_bytes": 1203,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "UPLOAD_CHECKLIST.md",
+      "before_sha256": "8a67c00bd7acd5ff16c5ec75eea8e8522a9f3219423896e2f234cd75345355f4",
+      "after_sha256": "7e4fb0b51f187e481ee57a2314a2da8513703cc3cdd2de52b20898e958669c2d",
+      "before_bytes": 1511,
+      "after_bytes": 1754,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "data/README.md",
+      "before_sha256": "4c11cc579d77f1609e06e746cc0015aed9764013b42ea8415d72cd00c69e3e94",
+      "after_sha256": "6ae0057075bc204c3728950c56fb1d6b25aafd56d6af6c87f98c78e57c92b48c",
+      "before_bytes": 5653,
+      "after_bytes": 7597,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "data/provenance/merfish_mouse1_slice1_boundary.json",
+      "before_sha256": null,
+      "after_sha256": "fccf57c393efb09250577dd90f22cdeb6c3e369868983b996caf77c4321ba66f",
+      "before_bytes": null,
+      "after_bytes": 3661,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "data/provenance/merfish_mouse1_slice1_manifest.json",
+      "before_sha256": null,
+      "after_sha256": "b7901ca2ce8d45f4f1f0f4f5062a8f94cdcedacf8096e9010a49d49ee3d404dc",
+      "before_bytes": null,
+      "after_bytes": 70003,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null,
+      "original_source": {
+        "path_relative_to_project": "covet_compact/validation_scaling_2026-10-05/data/fixture_manifest.json",
+        "sha256": "b7901ca2ce8d45f4f1f0f4f5062a8f94cdcedacf8096e9010a49d49ee3d404dc",
+        "byte_identical": true
+      }
+    },
+    {
+      "path": "docs/PACKAGE_REVIEW.md",
+      "before_sha256": null,
+      "after_sha256": "a6e52f58db5511243ea033797ec6a2fcca0ba756a2d8e2647c51e62c900309e3",
+      "before_bytes": null,
+      "after_bytes": 3857,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/REAL_DATA_REPRODUCTION.md",
+      "before_sha256": null,
+      "after_sha256": "26539548500cd2e31cbb5ce79e364eeef5db40f14b984bf012063ca0ceaa7703",
+      "before_bytes": null,
+      "after_bytes": 5773,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/data.md",
+      "before_sha256": "53272c251f3cbeeced94814299093843152a7533afe4132a221d4dccb4da0de7",
+      "after_sha256": "f66248521c2d1a4fac36e290cc7acc44649111d155e2e0db863243819a22ca77",
+      "before_bytes": 4644,
+      "after_bytes": 5040,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/environment.md",
+      "before_sha256": "4a4c5e12688320474e250a97a4ef3d6fc9bf25d0f34208c4c4200111caad0387",
+      "after_sha256": "6c46d973e5b241bc23222b2529396f4b832442b0e043097cc7b425769255b9ba",
+      "before_bytes": 3339,
+      "after_bytes": 3132,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/evidence/README.md",
+      "before_sha256": "8507e2461a82021c14cd500bde210b7ca98ec99b852569dc5868ce1abe836fae",
+      "after_sha256": "9c6f32df6e2da4ffe9d8c8b85c7396e6117227878f30ec0cf4bda49893ebfcef",
+      "before_bytes": 2791,
+      "after_bytes": 2904,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/methods.md",
+      "before_sha256": "40b7fa5f3774811cf9334b8e16f9d023d120ce71dfe5352a1aeda40926e9988e",
+      "after_sha256": "9548635a8d1ae907dc528b47d75c062f55d3e9cf6219ebfba6062637793c76e2",
+      "before_bytes": 3414,
+      "after_bytes": 3350,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/numerical_contract.md",
+      "before_sha256": "ab5a56cbf45651f5bbf7539387ed5fe33a8686e6825a425b4e9a152e0aaaeb53",
+      "after_sha256": "f5b26f573c5c837fdb62958a6b8db2225049a3896642b8d4b41deae143b7e48a",
+      "before_bytes": 7947,
+      "after_bytes": 7914,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/reproduction.md",
+      "before_sha256": "979b4ce447830a589e7886512242bd454962ed09cd2771972470529865b3bd78",
+      "after_sha256": "3f40239f40e96d96e75cbd1f1ff170c75b34a4b6af1e155f917007c94fe0e592",
+      "before_bytes": 5677,
+      "after_bytes": 6317,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/result_data_dictionary.md",
+      "before_sha256": "01b88199761a11fc6477e98233930cb8df63cb6cb184e1d3e7e23f44e396883f",
+      "after_sha256": "0ac087c60f8a8c10e2367853cf00e5384cc52720de1ba62fcb97b95c64f79ac9",
+      "before_bytes": 19604,
+      "after_bytes": 21568,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/results.md",
+      "before_sha256": "82da15dd1c1421cbb500a235b288962e65133f0894959a8b2e66531cce634024",
+      "after_sha256": "0eeaf09063ccd2814ee986a538ce71688fe310dca4d3cd8592b3d34e77cc9c70",
+      "before_bytes": 7323,
+      "after_bytes": 7375,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/second_input_validation.md",
+      "before_sha256": "2705b9453ac00644bd40f14b9ae4251cf45ac5a0d6c458af6b5738a070bbdffd",
+      "after_sha256": "7f44af34cf9dde48f8cbf35b0d4b2714d9f46a17b4e3d82ed49484919f145658",
+      "before_bytes": 8338,
+      "after_bytes": 8383,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/third_party.md",
+      "before_sha256": "ba043721e692d879b7ac3299eae02edf5fbc1827822a35ab04876f6e29895b05",
+      "after_sha256": "6f2002b8a3050be78ae2e8cc13e0e2c7f3b187246c9b59e280920eeeafb564ce",
+      "before_bytes": 2509,
+      "after_bytes": 2298,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "docs/writing_style.md",
+      "before_sha256": "ffe613f426cb0310716b43aa794cf627eeff5aa556f048d1179dd836b772a6d1",
+      "after_sha256": "1abefea384e9b6a4a24bd9ecedce16ff0cf4703812328b1b3695862f5ac52036",
+      "before_bytes": 1452,
+      "after_bytes": 1579,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "examples/run_example.py",
+      "before_sha256": "af6ef35a58b297216ee9f696e146d74091f7e85af20b615168c902ce31348b58",
+      "after_sha256": "354fe6a7cf412d6a456642499ba1840ef091a344bb73199053276d838fbcf289",
+      "before_bytes": 6267,
+      "after_bytes": 6266,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "examples/run_real_data.py",
+      "before_sha256": null,
+      "after_sha256": "012d7f2a3171129b49777ee11b2db21231adfa3fd4c431387a02bf57c38c4d63",
+      "before_bytes": null,
+      "after_bytes": 9968,
+      "change_type": "new example or read-only results audit",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "scripts/prepare_inputs.py",
+      "before_sha256": "58d654027394f207db631b8c7f3a74c2196b0d81e414b6cb3a99096394f14e66",
+      "after_sha256": "f09ef42ffb741ee6e261fe63cb780b4d8c60f4e4695715996ae1240278c618af",
+      "before_bytes": 9521,
+      "after_bytes": 10408,
+      "change_type": "functional preparation or verification fix",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "scripts/record_analysis_scope.py",
+      "before_sha256": "7d0846405d58692d3c0b07e03e40f86cb93ad1693d0f3d93af2a48a973bccc7c",
+      "after_sha256": "02bce244c177ab438d2f6807043cb719b3acc3463421683f568e807f3f176ac0",
+      "before_bytes": 10440,
+      "after_bytes": 10396,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "scripts/refine_consumer_records.py",
+      "before_sha256": "34547e7513b1e1443bf19af43e51a18644c9d0133dd4212b238b87bc028da447",
+      "after_sha256": "a5c4106624c74301a88c9b9051151ee9146624d057468fee459fae7eb6027d07",
+      "before_bytes": 14604,
+      "after_bytes": 14561,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "scripts/review_results.py",
+      "before_sha256": null,
+      "after_sha256": "5bcd16b23496539d828a5ad6478193171bf04f66e5b6a1dfbaff36af39e1a5cf",
+      "before_bytes": null,
+      "after_bytes": 42231,
+      "change_type": "new example or read-only results audit",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "scripts/summarize_new_results.py",
+      "before_sha256": "99a8e4241515c70e32ac73ab9f00bebf404e46d035cff81c015ab1ad08c17b65",
+      "after_sha256": "30104649e74996904e47e255c7e85b1d98fa9fee8b201e145678c0c507804f5f",
+      "before_bytes": 34243,
+      "after_bytes": 34221,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "scripts/verify_package.py",
+      "before_sha256": "8e7789acc22e9ba743a483d04769560df73e3039fb20b7ff8d5c7d64630d40bd",
+      "after_sha256": "0244acad0307f9cf574dfef3e9636f5bb7ecbad2320cfb64f0b91106680d5927",
+      "before_bytes": 10505,
+      "after_bytes": 12297,
+      "change_type": "functional preparation or verification fix",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "src/covet_compact/core.py",
+      "before_sha256": "93ed13074e370fd9197728879cb36abf3e0f35d55495f0fb6d4259e3111c7451",
+      "after_sha256": "ee0b631a82cb85bf035813b4083150719c6c2ef7e5f654fbd4b0e98d0f2ecc13",
+      "before_bytes": 11508,
+      "after_bytes": 11458,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "src/prism_compact_adapter.py",
+      "before_sha256": "89c72460738415c18a8f9f053c19099dad1a946f9f7ef689133b0a31d31839f0",
+      "after_sha256": "126cef4c75fc9e0177cf96fcf51f116ceb2381dca410baa25887a44d1aa6e1e9",
+      "before_bytes": 12445,
+      "after_bytes": 12422,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "src/prism_compact_io.py",
+      "before_sha256": "8ac389377bf4dcef1ac68ec6a46b0f84c482afb49fa38655743ef5e28ed4649d",
+      "after_sha256": "465c1b1d68bdfd7b8b74e645f0cfac2293fe97f1286e64d34e755e6478426689",
+      "before_bytes": 4455,
+      "after_bytes": 4459,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "src/prism_zero_contract.py",
+      "before_sha256": "c34e7a1f9e753be89636276e786c7c16fda149e93052fcc1d2f563fd988affe4",
+      "after_sha256": "06a0110f44049a4f90332169c3392d05875f95cf5468c32638d011a925ad7d09",
+      "before_bytes": 4361,
+      "after_bytes": 4500,
+      "change_type": "comment/docstring only; executable AST unchanged",
+      "executable_ast_equal_excluding_docstrings": true
+    },
+    {
+      "path": "verification/README.md",
+      "before_sha256": "187b50f7bc81dad9e166cd37c2ae8e8e15e18615d97e0be56d6c62522430a482",
+      "after_sha256": "4d191cc629adbd5e896f78d8c4297be0cee059fa4fd558f9fe4b6378ee825f47",
+      "before_bytes": 3006,
+      "after_bytes": 3863,
+      "change_type": "documentation/evidence review update",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/code_review.json",
+      "before_sha256": null,
+      "after_sha256": "4861eaf2c281f5145204cdbf4d99ea53e0577e3c3a1c289d90a81dadabc8e9b5",
+      "before_bytes": null,
+      "after_bytes": 37771,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/docs_review.json",
+      "before_sha256": null,
+      "after_sha256": "c0899848f6a41627df3a74fb0e58e92ec96ddeb7fbc88b1286edc7f9d1407583",
+      "before_bytes": null,
+      "after_bytes": 15478,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/real_data_results.json",
+      "before_sha256": null,
+      "after_sha256": "f6bbd4ab57c58b0ee401a7e83bb913f87abafb87daba47e09e85fcea20f1df6f",
+      "before_bytes": null,
+      "after_bytes": 21347,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/results_review.json",
+      "before_sha256": null,
+      "after_sha256": "071873b37aa26f37bd4c7e75ed0672055624739656ff5151eefd7c6a9b9a2414",
+      "before_bytes": null,
+      "after_bytes": 214221,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/review_runtime_checks.json",
+      "before_sha256": null,
+      "after_sha256": "2afd004a011bcce22930b82fa25a59de1a249311eea6d5319b45c47d27660c2b",
+      "before_bytes": null,
+      "after_bytes": 2371,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/review_start_inventory.json",
+      "before_sha256": null,
+      "after_sha256": "42903d60f1b8d08f671b5d86018cadbd26be01e075ae5e23d0cbee142b160566",
+      "before_bytes": null,
+      "after_bytes": 128357,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    },
+    {
+      "path": "verification/source_acquisition.json",
+      "before_sha256": null,
+      "after_sha256": "b27120682b2853f2c364b865859ccf3ed760d2c5a3403f63f90538cc6ee44f01",
+      "before_bytes": null,
+      "after_bytes": 3286,
+      "change_type": "new verification/provenance report",
+      "executable_ast_equal_excluding_docstrings": null
+    }
+  ],
+  "updated_utc": "2026-10-06T01:03:23.140544+00:00"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "config_id": "second_xenium_g064",
+    "tag": "audit_second_xenium_g064_20261005T220512148605Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "second_merfish_g254",
+    "tag": "audit_second_merfish_g254_20261005T220643428848Z",
+    "exit_code": 0,
+    "cap_reason": null
+  }
+]

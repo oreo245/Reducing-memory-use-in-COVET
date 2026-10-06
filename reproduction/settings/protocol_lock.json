@@ -1,0 +1,25 @@
+{
+  "locked_utc": "2026-10-05T20:13:33.561116+00:00",
+  "no_comparison_outcomes_before_lock": true,
+  "sha256": {
+    "SECOND_INPUT_PROTOCOL.md": "c5d642c26bc5a01139dfee354872440af1fdd54870f5ccca648de95adc772ccf",
+    "SCALING_PROTOCOL.md": "5c250e0ecc0e2aa599705b4fdd12f2c2ae10c69ed422f8668674573396d5ad63",
+    "settings/configurations.json": "1c55344f7ce5916c06102ec28d6962dbe66525a0cfc887aaec97c9c07b37e6ad",
+    "settings/job_plan.json": "4b947c55b0ebfca86c5c25111fcd179df5bed1a860e0fccf859d79f27e806c51",
+    "settings/resource_estimates.csv": "1b95f6a4c7d28a54198e6565b8de36ca047449a698fc0a9ff14ec5555d6e977b",
+    "settings/resource_exclusions.json": "1183c2f0e5dc388402b8c9c7af2b38b1e75bbdbf6eb1042c867fb87be78b64ba",
+    "scripts/benchmark_worker.py": "51386ae889f8d5948bd66a2779230fae56cbb379c60bf74edb686a03504f39f6",
+    "scripts/analyze_outputs.py": "3108e0bd6d01bd95484a2b7d69ea44b32f6312d489f2f12b418d7f3a542d3601",
+    "scripts/prepare_new_inputs.py": "b211bbee6381905fe3824cf88697e0694dfde237bb7ba58a992037772a2ab4f0",
+    "scripts/record_phase_environment.py": "79a5a86de4bd44969a07295d2cab123b742320390588b1e9d5c88f7ae9bad127"
+  },
+  "amendments": [
+    {
+      "id": "001",
+      "utc": "2026-10-05T20:30:13.813701+00:00",
+      "reason": "Bound retained cutoff ID arrays in audit harness; no changed numerical values or gates",
+      "preserved_original": "sources/harness_before_amendment_001",
+      "new_analyzer_sha256": "3108e0bd6d01bd95484a2b7d69ea44b32f6312d489f2f12b418d7f3a542d3601"
+    }
+  ]
+}

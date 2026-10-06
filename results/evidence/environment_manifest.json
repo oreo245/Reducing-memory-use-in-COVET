@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-05T20:02:52.306283+00:00",
+  "environment": {
+    "executable": "python",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "compute_os": "Windows via existing python.exe; WSL is the orchestration shell only",
+    "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "physical_cpus": 16,
+    "logical_cpus": 32,
+    "ram_bytes": 67940311040,
+    "capture_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "torch_cuda_version": "12.8",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "gpu_bytes": 17094475776,
+    "nvidia_smi": {
+      "returncode": 0,
+      "stdout": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 5080 Laptop GPU, 16303 MiB, 582.05",
+      "stderr": ""
+    },
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pandas": "3.0.6",
+      "torch": "2.7.1+cu128",
+      "scanpy": "1.12.4",
+      "anndata": "0.13.4",
+      "scikit-learn": "1.9.1",
+      "h5py": "3.16.0",
+      "psutil": "7.2.2",
+      "threadpoolctl": "3.7.0",
+      "pytest": "9.1.1",
+      "matplotlib": "3.11.2"
+    },
+    "package_lock": {
+      "path": "requirements.phase.freeze.txt",
+      "bytes": 1493,
+      "sha256": "bdbbf635c3b01b87f152a448ff3f67076a8a520c8b0ec6a25e49c5cf1f69de20"
+    },
+    "comparison_to_stabilization_packages": {
+      "numpy": {
+        "current": "2.5.3",
+        "stabilization": "2.5.3",
+        "matches_when_recorded": true
+      },
+      "scipy": {
+        "current": "1.18.1",
+        "stabilization": "1.18.1",
+        "matches_when_recorded": true
+      },
+      "pandas": {
+        "current": "3.0.6",
+        "stabilization": "3.0.6",
+        "matches_when_recorded": true
+      },
+      "torch": {
+        "current": "2.7.1+cu128",
+        "stabilization": "2.7.1+cu128",
+        "matches_when_recorded": true
+      },
+      "scanpy": {
+        "current": "1.12.4",
+        "stabilization": "1.12.4",
+        "matches_when_recorded": true
+      },
+      "anndata": {
+        "current": "0.13.4",
+        "stabilization": "0.13.4",
+        "matches_when_recorded": true
+      },
+      "scikit-learn": {
+        "current": "1.9.1",
+        "stabilization": "1.9.1",
+        "matches_when_recorded": true
+      },
+      "h5py": {
+        "current": "3.16.0",
+        "stabilization": null,
+        "matches_when_recorded": null
+      },
+      "psutil": {
+        "current": "7.2.2",
+        "stabilization": "7.2.2",
+        "matches_when_recorded": true
+      },
+      "threadpoolctl": {
+        "current": "3.7.0",
+        "stabilization": "3.7.0",
+        "matches_when_recorded": true
+      },
+      "pytest": {
+        "current": "9.1.1",
+        "stabilization": "9.1.1",
+        "matches_when_recorded": true
+      },
+      "matplotlib": {
+        "current": "3.11.2",
+        "stabilization": null,
+        "matches_when_recorded": null
+      }
+    },
+    "new_dependencies_installed": [],
+    "threadpools_at_capture": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libiomp",
+        "filepath": "historical-site-packages/torch/lib/libiomp5md.dll",
+        "version": null
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libiomp",
+        "filepath": "historical-site-packages/torch/lib/libiompstubs5md.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 4,
+        "prefix": "libscipy_openblas",
+        "filepath": "historical-site-packages/numpy.libs/libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ]
+  },
+  "source": {
+    "own_git": {
+      "available_executable": null,
+      "ancestor_git_markers": [],
+      "own_commit": null,
+      "history_available": false,
+      "identity": "No historical own commit is available; inherited file SHA256/Git blob records identify the baseline."
+    },
+    "prism_git_commit": "bb68591a58f455d0b8be49be6feb94a5633fa24b",
+    "inherited_source_hashes": "sources/preservation_start.json",
+    "numerical_implementation_changes_at_capture": [],
+    "custom_harness_identity_status": "in-progress; finalize at phase end, not implied unchanged"
+  },
+  "execution_policy": {
+    "cpu_affinity": "first 4 allowed logical CPUs per worker",
+    "torch_threads": 4,
+    "threadpool_limit": 4,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4"
+    },
+    "matmul_allow_tf32": false,
+    "graph_query_chunk_native": 256,
+    "graph_query_chunk_compact": 8,
+    "graph_database_chunk_compact": 4096,
+    "covariance_factor_construction_chunk": 256,
+    "k_env": 30,
+    "k_top": 5,
+    "scaling_selection_seed": 20261005,
+    "root_pair_target_selection_seed": 270927,
+    "precision": {
+      "construction_expression_statistics": "float64",
+      "native_roots_search": "float32",
+      "factor_controls": [
+        "float64",
+        "float32"
+      ],
+      "stored_graph_weights": "float32"
+    },
+    "zero_policy": "original and optional shared certified-identical-centered-outer-terms comparisons remain separate; no epsilon or neighbor refill",
+    "consumer": "released prepare_similarity_subset unchanged",
+    "fixed_numerical_tolerances": {
+      "mean_ridge_relative": 1e-12,
+      "mean_ridge_absolute": 1e-14,
+      "float64_distance": "1e-10*max(root_energy,1)+1e-8*abs(reference_distance)",
+      "float32_distance": "2e-5*max(root_energy,1)+2e-4*abs(reference_distance)",
+      "root_relative_error_resolved": 1e-08,
+      "root_relative_error_original_zero_tiny_ridge": 5e-07
+    },
+    "resource_limits": {
+      "working_set_GiB": 20,
+      "private_commit_GiB": 24,
+      "worker_seconds": 1800,
+      "phase_hours": 48,
+      "cuda_reserved_GiB_declared": 10,
+      "cuda_limit_note": "The inherited external guard does not enforce this separately; benchmark worker enforcement must be documented."
+    }
+  },
+  "artifact_references": {
+    "configurations": "settings/configurations.json",
+    "second_input_protocol": "SECOND_INPUT_PROTOCOL.md",
+    "scaling_protocol": "SCALING_PROTOCOL.md",
+    "zero_contract": "../stabilization_2026-10-05/ZERO_DISTANCE_CONTRACT.md",
+    "original_locked_tolerances": "../prism_integration/INTEGRATION_PROTOCOL.md",
+    "original_amendment": "../prism_integration/AMENDMENTS.md",
+    "input_audit": "results/input_source_audit.json"
+  },
+  "frozen_configurations": {
+    "bytes": 30676,
+    "sha256": "1c55344f7ce5916c06102ec28d6962dbe66525a0cfc887aaec97c9c07b37e6ad"
+  },
+  "input_audit": {
+    "bytes": 1644,
+    "sha256": "773551f2e79efec919845734e1b7430a37067e41c18bf89f2166ac08bbe517c4"
+  },
+  "preservation_summary": {
+    "archived_integration_payload_files": 679,
+    "archived_integration_payload_unchanged": true,
+    "inherited_src_files": 9,
+    "inherited_src_unchanged": true,
+    "pinned_prism_files": 13,
+    "pinned_prism_unchanged": true,
+    "stabilization_inventory_payload_files": 31,
+    "stabilization_inventory_payload_unchanged": true
+  },
+  "measurement_limits": "Host working set/private commitment and Torch allocator peaks are distinct. NVML is device-wide; WDDM does not provide exact per-process GPU attribution. Clocks and OS cache are not controlled.",
+  "capture_script": {
+    "bytes": 12358,
+    "sha256": "79a5a86de4bd44969a07295d2cab123b742320390588b1e9d5c88f7ae9bad127"
+  }
+}

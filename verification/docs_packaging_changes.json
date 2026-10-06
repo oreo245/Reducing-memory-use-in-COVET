@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-05T23:49:51.471711+00:00",
+  "packaging_date_client": "2026-10-05",
+  "source_paths_are_inventory_identifiers_not_runtime_dependencies": true,
+  "source_and_historical_files_modified": false,
+  "rewritten_files_preserve_original_hashes": false,
+  "docs": [
+    {
+      "target": "docs/methods.md",
+      "target_bytes": 3414,
+      "target_sha256": "40b7fa5f3774811cf9334b8e16f9d023d120ce71dfe5352a1aeda40926e9988e",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/core.py",
+          "bytes": 8183,
+          "sha256": "199b1b3c4bf553fdcdf3e52ec84fe1bd286f0b1378766727254e40e8c279003d"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/src/prism_compact_adapter.py",
+          "bytes": 8912,
+          "sha256": "775f43aefd8abf47e1658d5e935e8958a0c7aa39153e514e4e164f59181af14d"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/src/prism_compact_io.py",
+          "bytes": 3017,
+          "sha256": "6334bdd3166c69f84a57c01da2c32884074986dddf0958efa8e1bf25736936dd"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/numerical_contract.md",
+      "target_bytes": 7947,
+      "target_sha256": "ab5a56cbf45651f5bbf7539387ed5fe33a8686e6825a425b4e9a152e0aaaeb53",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/stabilization_2026-10-05/ZERO_DISTANCE_CONTRACT.md",
+          "bytes": 24543,
+          "sha256": "6a1f7f5b94359aa8dbce1f887f08a7218cef6c5484209f31e86f275756591137"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/INTEGRATION_PROTOCOL.md",
+          "bytes": 10009,
+          "sha256": "ad64dded50a586fdc3345b43ab00ea8ae9f19b13effd795beb6cef03073129b8"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/src/prism_zero_contract.py",
+          "bytes": 3449,
+          "sha256": "21ab1d51aa4daed56fe830d092a4e67e6f55f06e7a7303cbd975ba9db19309fd"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/RESULT_DATA_DICTIONARY.md",
+          "bytes": 37103,
+          "sha256": "c6408bd895bd290b863f83f55473c67b99cdd7a3915abcef2d510f54f17630e3"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/results.md",
+      "target_bytes": 7323,
+      "target_sha256": "82da15dd1c1421cbb500a235b288962e65133f0894959a8b2e66531cce634024",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/UPDATED_PROJECT_SUMMARY.md",
+          "bytes": 20827,
+          "sha256": "6f3a66fa590298d319a125a38d923d5f3af3c29cee22927fab8c4c020f7e2414"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/scaling_summary.csv",
+          "bytes": 226065,
+          "sha256": "b7768ac4ab73560b5d6cfd92a944272bd92172b9067cd080cf99fcab952ff07a"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/results/scaling_interpretation.json",
+          "bytes": 963289,
+          "sha256": "300108e0464aced5287437ec9403534fa3f7adbaaeb7d3f2b96cf5e8d496a5c9"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/second_input_validation.md",
+      "target_bytes": 8338,
+      "target_sha256": "2705b9453ac00644bd40f14b9ae4251cf45ac5a0d6c458af6b5738a070bbdffd",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/SECOND_INPUT_VALIDATION.md",
+          "bytes": 16817,
+          "sha256": "e9102717774e3c9c9c2c55c2621c6fa6dfaef6d5e66223905f06bbaacfd1dfcc"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/second_input_compatibility.csv",
+          "bytes": 16351,
+          "sha256": "f76c89311c965925dd31e85c9fbd1c63e55ab7bb8c322c196c3ec9634fc1cc3c"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/second_input_runs.csv",
+          "bytes": 41268,
+          "sha256": "d08ab55f6226840cf5eee9b805de38bd6b3bb402bbe9ed4952ee6c74380c9e4f"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/data.md",
+      "target_bytes": 4644,
+      "target_sha256": "53272c251f3cbeeced94814299093843152a7533afe4132a221d4dccb4da0de7",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/data/xenium_scaling/input_manifest.json",
+          "bytes": 8797,
+          "sha256": "b0c443dca2866e84618af80f4e8901b0ac155dc4aaa247e9db891ee8b4bdc85c"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/data/second_input/input_manifest.json",
+          "bytes": 7243,
+          "sha256": "972c3c7a9ea914920db3e9d9aa1572304d893c6f22addbac43ea7e33cdc106ae"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/verification_2026-09-26/sources/zenodo_10712720.json",
+          "bytes": 4934,
+          "sha256": "d2114b93cc423c836be7e86126e2516f93bb25be24ebe8aa4e4e95ad48b1bd2b"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments. Added dataset creators, DOI and CC BY 4.0 attribution from the archived official Zenodo metadata, with selection changes identified separately from project authorship/licensing. Clarified that no expression fixture is bundled while frozen settings retain required MERFISH source identifiers and row selections; made no legal inference about their redistribution."
+    },
+    {
+      "target": "docs/environment.md",
+      "target_bytes": 3339,
+      "target_sha256": "4a4c5e12688320474e250a97a4ef3d6fc9bf25d0f34208c4c4200111caad0387",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/environment_manifest.json",
+          "bytes": 8293,
+          "sha256": "0d0ef9eb19c4c83a3d5634d3b480600085924eaa4a0ff771f2e819d2e7a768d9"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/RESULT_DATA_DICTIONARY.md",
+          "bytes": 37103,
+          "sha256": "c6408bd895bd290b863f83f55473c67b99cdd7a3915abcef2d510f54f17630e3"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/result_data_dictionary.md",
+      "target_bytes": 19604,
+      "target_sha256": "01b88199761a11fc6477e98233930cb8df63cb6cb184e1d3e7e23f44e396883f",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/RESULT_DATA_DICTIONARY.md",
+          "bytes": 37103,
+          "sha256": "c6408bd895bd290b863f83f55473c67b99cdd7a3915abcef2d510f54f17630e3"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/results/aggregate_csv_schema.json",
+          "bytes": 32946,
+          "sha256": "548449bfe66dfc70479e31c22e73b674432ad86006b1cba36614c61b35e3a518"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/reproduction.md",
+      "target_bytes": 5677,
+      "target_sha256": "979b4ce447830a589e7886512242bd454962ed09cd2771972470529865b3bd78",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/README.md",
+          "bytes": 4230,
+          "sha256": "e2d4c2cb5e1c4ee9a55b2839dfa831915b5545966294cc1765ef367fcfcf2036"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/scripts/run_experiments.py",
+          "bytes": 4438,
+          "sha256": "062a22288dbef4f997a9ae48c60d6262c418d7cf70e133c28dc41047cd5d484c"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/scripts/run_analyses.py",
+          "bytes": 2602,
+          "sha256": "3f9a3c73079bb646310db08adc2a54879ad6ee355d9ffd6f4639385d379dd812"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments."
+    },
+    {
+      "target": "docs/third_party.md",
+      "target_bytes": 2509,
+      "target_sha256": "ba043721e692d879b7ac3299eae02edf5fbc1827822a35ab04876f6e29895b05",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/sources/prism/LICENSE",
+          "bytes": 1105,
+          "sha256": "b538678652843045af59b869051249fc71b0e7501531504de6a6ad432e2ed672"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/sources/prism/commit.json",
+          "bytes": 3166,
+          "sha256": "5c6add431764e343011ca236902410551ecd7ec1eeff982ab6ad81104d1f9d2c"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/compat.py",
+          "bytes": 2693,
+          "sha256": "60fa8437976a6c805b8368ce980cf1c38bc78c6687a332ca14765a378ffc9a5c"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/verification_2026-09-26/sources/zenodo_10712720.json",
+          "bytes": 4934,
+          "sha256": "d2114b93cc423c836be7e86126e2516f93bb25be24ebe8aa4e4e95ad48b1bd2b"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments. Added dataset creators, DOI and CC BY 4.0 attribution from the archived official Zenodo metadata, with selection changes identified separately from project authorship/licensing."
+    },
+    {
+      "target": "THIRD_PARTY_NOTICES.md",
+      "target_bytes": 1344,
+      "target_sha256": "47555e7cad60216c16c0d7ec8e4bd371e0d673fc6ee0707b8d9f9c82a10d26a1",
+      "source_evidence": [
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/sources/prism/LICENSE",
+          "bytes": 1105,
+          "sha256": "b538678652843045af59b869051249fc71b0e7501531504de6a6ad432e2ed672"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/validation_scaling_2026-10-05/sources/prism/commit.json",
+          "bytes": 3166,
+          "sha256": "5c6add431764e343011ca236902410551ecd7ec1eeff982ab6ad81104d1f9d2c"
+        },
+        {
+          "path_relative_to_original_project": "covet_compact/verification_2026-09-26/sources/zenodo_10712720.json",
+          "bytes": 4934,
+          "sha256": "d2114b93cc423c836be7e86126e2516f93bb25be24ebe8aa4e4e95ad48b1bd2b"
+        }
+      ],
+      "packaging_changes": "Rewritten as current package documentation with short prose, internal relative links, preserved numerical findings and qualifications. Not a byte-identical copy. Current commands use explicit workspace/input arguments. Added dataset creators, DOI and CC BY 4.0 attribution from the archived official Zenodo metadata, with selection changes identified separately from project authorship/licensing."
+    },
+    {
+      "target": "docs/writing_style.md",
+      "target_bytes": 1452,
+      "target_sha256": "ffe613f426cb0310716b43aa794cf627eeff5aa556f048d1179dd836b772a6d1",
+      "source_evidence": [],
+      "packaging_changes": "New style decision record; no reliable user-authored file examples were established."
+    }
+  ],
+  "style_basis": {
+    "selection": "plain practical student research-code fallback requested by user",
+    "reliable_user_authored_examples_identified": false,
+    "sample_inspection": [
+      {
+        "context": "accessible CompGen homework (not included)",
+        "path": "hw2/compute_jaccard.py",
+        "sha256": "0f94e236b3345182162db57c3ee2f08261c1429d8ba919e69c1c220e71f26baf",
+        "authorship_established": false
+      },
+      {
+        "context": "accessible CompGen homework (not included)",
+        "path": "hw2/sim_mutations.py",
+        "sha256": "e6848da38afabb576d1462862225df8e14c1275009b63518b8ff0e60c46fe471",
+        "authorship_established": false
+      },
+      {
+        "context": "previous assistant-edited homework (not included)",
+        "path": "hw3/clean_fasta.py",
+        "sha256": "1df6219126b4bbdd9e21794d747e80328e3bdb0c2ce427afead869052b76aa17",
+        "authorship_established": false
+      }
+    ],
+    "chat_typos_imitated": false,
+    "personal_preferences_invented": false
+  },
+  "licensing": {
+    "bundled_prism": "MIT; original copyright and LICENSE preserved",
+    "project_license": "not selected",
+    "new_author_list": "not invented",
+    "real_data_included": false
+  },
+  "checks": {
+    "scaling_summary_counts_compared_to_source_csv": {
+      "comparisons": 54,
+      "qualified": 44,
+      "faster_qualified": 39,
+      "slower_qualified": 5
+    },
+    "internal_links_escape_package": false,
+    "package_link_check_note": "Parent verification checks all links after tables/evidence are copied; at writing time those planned destinations were pending."
+  },
+  "archive_copies": [
+    {
+      "source_evidence": {
+        "path_relative_to_original_project": "covet_compact/verification_2026-09-26/sources/zenodo_10712720.json",
+        "bytes": 4934,
+        "sha256": "d2114b93cc423c836be7e86126e2516f93bb25be24ebe8aa4e4e95ad48b1bd2b"
+      },
+      "target": "data/provenance/zenodo_10712720.json",
+      "target_bytes": 4934,
+      "target_sha256": "d2114b93cc423c836be7e86126e2516f93bb25be24ebe8aa4e4e95ad48b1bd2b",
+      "byte_identical": true,
+      "packaging_changes": "Relocated official public source/license receipt without editing."
+    }
+  ]
+}

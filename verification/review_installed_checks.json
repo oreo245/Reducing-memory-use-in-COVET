@@ -1,0 +1,22 @@
+{
+  "all_checks_passed": true,
+  "counts": {
+    "revision_files": 39,
+    "internal_links": 135,
+    "mapped_files": 620,
+    "frozen_selections": 59
+  },
+  "installed_imports_relative_to_environment": {
+    "covet_compact": "Lib/site-packages/covet_compact/__init__.py",
+    "covet_compact.core": "Lib/site-packages/covet_compact/core.py",
+    "covet_compact.compat": "Lib/site-packages/covet_compact/compat.py",
+    "covet_compact.cuda": "Lib/site-packages/covet_compact/cuda.py",
+    "covet_compact.search": "Lib/site-packages/covet_compact/search.py",
+    "covet_compact.prism": "Lib/site-packages/covet_compact/prism.py",
+    "prism_compact_adapter": "Lib/site-packages/prism_compact_adapter.py",
+    "prism_compact_io": "Lib/site-packages/prism_compact_io.py",
+    "prism_zero_contract": "Lib/site-packages/prism_zero_contract.py",
+    "bundled_prior": "Lib/site-packages/covet_compact/_vendor/prism/prior.py"
+  },
+  "errors": []
+}

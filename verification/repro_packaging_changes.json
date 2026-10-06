@@ -1,0 +1,197 @@
+{
+  "created_utc": "2026-10-05T23:52:46.778357+00:00",
+  "source_path_base": "Original Project directory; original archives remain outside this package.",
+  "changes": [
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/analyze_outputs.py",
+      "destination": "scripts/analyze_outputs.py",
+      "source_sha256": "3108e0bd6d01bd95484a2b7d69ea44b32f6312d489f2f12b418d7f3a542d3601",
+      "packaged_sha256": "2f7ffb9615ab9cee3effda05d6015552b94b9dd8e346502fc07b108c3426e8e4",
+      "changes": [
+        "Use explicit external workspaces and packaged PRISM imports; preserve archived numeric methods and tolerance/compatibility gates."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/benchmark_worker.py",
+      "destination": "scripts/benchmark_worker.py",
+      "source_sha256": "51386ae889f8d5948bd66a2779230fae56cbb379c60bf74edb686a03504f39f6",
+      "packaged_sha256": "8ee90470d97fb0ef719e4a41d7b6d9c4e1fb10f581260addcaebd6d701c5bd00",
+      "changes": [
+        "Use explicit external workspaces and packaged PRISM imports; preserve archived numeric methods and tolerance/compatibility gates."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/common.py",
+      "destination": "scripts/common.py",
+      "source_sha256": "aa23498854a90d1ec113b8972433d2bcbf22e026704b0cbe3893a486eedd77e9",
+      "packaged_sha256": "4480938a6825404fb50d2e99f92e44084cab3e479518a49dec978cd5b90a3b22",
+      "changes": [
+        "Replace absolute/archive source loading with the installed covet_compact.prism loader.",
+        "Require an initialized external workspace; conditional affinity support for other platforms.",
+        "Load NumPy and PRISM only when needed; workspace/reporting helpers stay standard-library only."
+      ]
+    },
+    {
+      "source": null,
+      "destination": "scripts/prepare_inputs.py",
+      "source_sha256": null,
+      "packaged_sha256": "58d654027394f207db631b8c7f3a74c2196b0d81e414b6cb3a99096394f14e66",
+      "changes": [
+        "New explicit-path helper follows the archived preparation/extraction boundary from prepare_new_inputs.py and extract_external.py.",
+        "Check published source identities and exact measured expression/metadata identities; transparently record equivalent NPZ containers.",
+        "No data preparation or acquisition was executed during packaging."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/record_analysis_scope.py",
+      "destination": "scripts/record_analysis_scope.py",
+      "source_sha256": "7bb39819dcb38bc3c0f86217e0b9054be093a69902bbe07e90a47d24a47c427a",
+      "packaged_sha256": "7d0846405d58692d3c0b07e03e40f86cb93ad1693d0f3d93af2a48a973bccc7c",
+      "changes": [
+        "Use explicit external workspaces and packaged PRISM imports; preserve archived numeric methods and tolerance/compatibility gates."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/refine_consumer_records.py",
+      "destination": "scripts/refine_consumer_records.py",
+      "source_sha256": "66f3335c927654268e21ba8b77b56986234b3c1d379b7b2c897c705ccfcbed19",
+      "packaged_sha256": "34547e7513b1e1443bf19af43e51a18644c9d0133dd4212b238b87bc028da447",
+      "changes": [
+        "Use explicit external workspaces and packaged PRISM imports; preserve archived numeric methods and tolerance/compatibility gates."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/run_analyses.py",
+      "destination": "scripts/run_analyses.py",
+      "source_sha256": "3f9a3c73079bb646310db08adc2a54879ad6ee355d9ffd6f4639385d379dd812",
+      "packaged_sha256": "b0affa8057292b1390e7b40050462b0b44de896d85f2458f86e02a71aa9dc197",
+      "changes": [
+        "Run the same independent audit sequentially from an explicit external workspace with a fresh invocation deadline.",
+        "Handle an empty set of completed worker reports when preserving prior audit output."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/run_experiments.py",
+      "destination": "scripts/run_experiments.py",
+      "source_sha256": "062a22288dbef4f997a9ae48c60d6262c418d7cf70e133c28dc41047cd5d484c",
+      "packaged_sha256": "0529d3d3fcd5b832ba0a5d01592bbdbe9b302133efaffcb6da07a58f6c8a5ad6",
+      "changes": [
+        "Preserve the archived job ordering, guards, estimates, and fallback rule.",
+        "Add explicit workspace/device/config/family/repeat filters and fresh per-invocation deadline; snapshot selected matrix without rewriting the archived job plan.",
+        "Verify workspace settings and prepared-file checksums before workers."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/run_guarded.py",
+      "destination": "scripts/run_guarded.py",
+      "source_sha256": "3fa76ea40e4aaef5bb1154fc16ad520027b060248146de60002512f2395c3e5e",
+      "packaged_sha256": "b442cdc0e91a3cf74cf889bee22ac9f7d9123250daae68f984a6514d54d52c68",
+      "changes": [
+        "Replace the expired START deadline with a fresh 48-hour invocation deadline and retain 30-minute worker / 20 GiB RSS / 24 GiB Windows-private limits.",
+        "Preserve complete-process perf_counter timing, diagnostics-inclusive host peaks and separately named NVML whole-device memory.",
+        "Support Linux NVML and wall-minus-monotonic suspension detection; unavailable Windows memory fields are null.",
+        "Preserve existing outputs and record invocation deadline/caps explicitly."
+      ]
+    },
+    {
+      "source": null,
+      "destination": "scripts/setup_workspace.py",
+      "source_sha256": null,
+      "packaged_sha256": "4ebd4e43d8bc31a7da9891d6316ddad630621db01fb41b6ea27d13b64a4a17fb",
+      "changes": [
+        "New helper copies frozen settings and writes hashes/environment versions into a new external workspace."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/scripts/summarize_new_results.py",
+      "destination": "scripts/summarize_new_results.py",
+      "source_sha256": "d7cc223a84dadc5675fd5469f17f6f3a20131a72972f933033f43c133eeab548",
+      "packaged_sha256": "99a8e4241515c70e32ac73ab9f00bebf404e46d035cff81c015ab1ad08c17b65",
+      "changes": [
+        "Use explicit external workspaces and packaged PRISM imports; preserve archived numeric methods and tolerance/compatibility gates."
+      ]
+    },
+    {
+      "source": "covet_compact/stabilization_2026-10-05/tests/conftest.py",
+      "destination": "tests/conftest.py",
+      "source_sha256": "271a8b44b8c0c0ecb166f89efb7b85b1fde0e21f73dd4d49852dfc286460461e",
+      "packaged_sha256": "766b1f73f3ff860cf046a6ec24509290ffc3abb27d70c8e8aa1c85f119c04893",
+      "changes": [
+        "Limit CPU test threads without writing to archived or packaged result tables."
+      ]
+    },
+    {
+      "source": null,
+      "destination": "tests/test_saved_reference.py",
+      "source_sha256": null,
+      "packaged_sha256": "59347f28cc06c61cacb0b654142615b1da7aa20c508bc0acf5132b896790bfdc",
+      "changes": [
+        "New independent dense-root/covariance, original-ID access, sidecar persistence, and invalid stored-metadata checks."
+      ]
+    },
+    {
+      "source": "covet_compact/stabilization_2026-10-05/tests/test_zero_distance_contract.py",
+      "destination": "tests/test_zero_distance_contract.py",
+      "source_sha256": "99996f98be17a709dc76d3bad410059a3f4e46d67b45e0353ce82720a0d237bc",
+      "packaged_sha256": "2562bc3659398b26f8e7856dec8d310ebba5156bc2f704fa48cfc8ec8153c1e0",
+      "changes": [
+        "Portable installed-package imports and module-location assertions.",
+        "Optional cached real-data replay via COVET_CACHED_EVIDENCE; explicitly skipped without the external fixture."
+      ]
+    },
+    {
+      "source": null,
+      "destination": "data/README.md",
+      "source_sha256": null,
+      "packaged_sha256": "4c11cc579d77f1609e06e746cc0015aed9764013b42ea8415d72cd00c69e3e94",
+      "changes": [
+        "New preparation instructions and source/redistribution notes; single-line Python commands for PowerShell and POSIX shells."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/data/second_input/input_manifest.json",
+      "destination": "data/provenance/merfish_input_manifest.json",
+      "source_sha256": "972c3c7a9ea914920db3e9d9aa1572304d893c6f22addbac43ea7e33cdc106ae",
+      "packaged_sha256": "972c3c7a9ea914920db3e9d9aa1572304d893c6f22addbac43ea7e33cdc106ae",
+      "changes": [
+        "Relocated unchanged archival provenance; historical paths are descriptive, not runtime dependencies."
+      ]
+    },
+    {
+      "source": "covet_compact/validation_scaling_2026-10-05/data/xenium_scaling/input_manifest.json",
+      "destination": "data/provenance/xenium_input_manifest.json",
+      "source_sha256": "b0c443dca2866e84618af80f4e8901b0ac155dc4aaa247e9db891ee8b4bdc85c",
+      "packaged_sha256": "b0c443dca2866e84618af80f4e8901b0ac155dc4aaa247e9db891ee8b4bdc85c",
+      "changes": [
+        "Relocated unchanged archival provenance; historical paths are descriptive, not runtime dependencies."
+      ]
+    },
+    {
+      "source": "covet_compact/verification_2026-09-26/sources/external_data_manifest.json",
+      "destination": "data/provenance/xenium_extracted_manifest.json",
+      "source_sha256": "5ea0bd5ab1754ed7fd4f3fbfa661932354a6c3dc4f0c9e7f1b5cff564e6a0d00",
+      "packaged_sha256": "5ea0bd5ab1754ed7fd4f3fbfa661932354a6c3dc4f0c9e7f1b5cff564e6a0d00",
+      "changes": [
+        "Relocated unchanged archival provenance; historical paths are descriptive, not runtime dependencies."
+      ]
+    }
+  ],
+  "ast_checks": {
+    "benchmark_worker.py:load_configuration": true,
+    "benchmark_worker.py:selection": true,
+    "benchmark_worker.py:load_input": true,
+    "benchmark_worker.py:consume": true,
+    "benchmark_worker.py:save_graph_outputs": true,
+    "benchmark_worker.py:current_cuda": true,
+    "benchmark_worker.py:precision": true,
+    "analyze_outputs.py:tolerance": true,
+    "analyze_outputs.py:IndependentRoots": true,
+    "analyze_outputs.py:analyze": true,
+    "summarize_new_results.py:timing_exclusion_reason": true,
+    "summarize_new_results.py:aggregate": true,
+    "refine_consumer_records.py:consumer_row": true,
+    "benchmark_worker.py:run_after_declared_portability_normalization": true
+  },
+  "worker_normalization_explanation": "The full worker run body matches after removing only the installed-source path assertion shim and conditional affinity shim, and after stripping docstrings. No arithmetic, method call, numerical arguments, measurement-stage boundaries, or compatibility gates are normalized.",
+  "checks_note": "These structural checks supplement, rather than replace, the focused fresh-environment regression run."
+}

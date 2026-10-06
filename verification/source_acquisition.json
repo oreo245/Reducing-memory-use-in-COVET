@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "source_url": "https://dp-lab-data-public.s3.amazonaws.com/ENVI/st_data.h5ad",
+  "acquisition": "fresh complete HTTP fetch with curl.exe; not an old source/array/factor copy",
+  "downloaded_source_reused": false,
+  "source_basename": "st_data.h5ad",
+  "http_status": 200,
+  "public_source_headers": {
+    "date": "Tue, 06 Oct 2026 00:20:11 GMT",
+    "last-modified": "Tue, 19 Mar 2024 01:34:42 GMT",
+    "etag": "\"46a8be30451fb147e118e7b383ce9264-72\"",
+    "x-amz-version-id": "p1qXI4yfyXFgShYTfu2KR248fh6iuvTT",
+    "content-length": "599645568"
+  },
+  "source_identity_verified_by_packaged_prepare_script": {
+    "bytes": 599645568,
+    "sha256": "5fb27f31971f1cb2b975276187bcd63e6db5ee1eb4d0c67bc8dce680bf893f9a"
+  },
+  "complete_source_sha256_verified": true,
+  "prepared_expression_archive_identical": true,
+  "prepared_metadata_arrays_archive_identical": true,
+  "metadata_npz_archive_identical": true,
+  "preparation": {
+    "platform": "merfish",
+    "created_utc": "2026-10-06T00:31:58.444797+00:00",
+    "prepared_files": {
+      "X.npy": {
+        "bytes": 4832224,
+        "sha256": "2d1156051aa15a7e9b9ec24bac1a2301842cf8e07e4b14f64c8fbd87afc091f0"
+      },
+      "metadata.npz": {
+        "bytes": 46938,
+        "sha256": "5ca0dfee678ddf088a3bd5c43bca03259ce1951d3f4012a555defb70b752d5cc"
+      }
+    },
+    "source_verification": {
+      "mode": "complete locally supplied H5AD",
+      "source_identity": {
+        "bytes": 599645568,
+        "sha256": "5fb27f31971f1cb2b975276187bcd63e6db5ee1eb4d0c67bc8dce680bf893f9a"
+      },
+      "selected_section": "mouse1_slice1",
+      "complete_selected_cells": 2378,
+      "full_source_sha256_verified": true
+    },
+    "archived_boundary_manifest_sha256": "fccf57c393efb09250577dd90f22cdeb6c3e369868983b996caf77c4321ba66f",
+    "expression_npy_archive_identical": true,
+    "metadata_arrays_archive_identical": true,
+    "metadata_npz_archive_identical": true,
+    "container_note": "A different NPZ checksum is acceptable only when every archived metadata array, dtype, shape, and order agrees exactly.",
+    "preprocessing": "Workers select frozen rows/genes, cast X to float64, and apply np.log1p once; no normalization or HVG refit."
+  },
+  "actual_working_directory_label": "compact-covet-realdata-review (outside package)",
+  "commands_as_relative_equivalents": [
+    "python ../compact-covet-github/scripts/setup_workspace.py --workspace workspace",
+    "curl.exe --fail --location --connect-timeout 30 --max-time 1200 --dump-header raw/source-headers.txt --output raw/st_data.h5ad https://dp-lab-data-public.s3.amazonaws.com/ENVI/st_data.h5ad",
+    "python ../compact-covet-github/scripts/prepare_inputs.py --workspace workspace --platform merfish --merfish-h5ad raw/st_data.h5ad --merfish-section mouse1_slice1",
+    "python ../compact-covet-github/examples/run_real_data.py --workspace workspace"
+  ],
+  "path_note": "Execution passed absolute path equivalents of these arguments to the fresh Windows CPU interpreter; personal paths are excluded from this public receipt.",
+  "archived_data_use": "Read archived metadata only to derive verification hashes/shapes/dtypes; actual new inputs were extracted from the fresh H5AD. Optional archived graph replay, if executed, is separate."
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-10-05T22:43:41.762685+00:00",
+  "input_configurations": [
+    "second_merfish_g254",
+    "second_xenium_g064",
+    "xn0512_g128_k06",
+    "xn1024_g128_k06",
+    "xn2048_g064_k06",
+    "xn2048_g128_k06",
+    "xn2048_g128_k12",
+    "xn2048_g128_k24",
+    "xn2048_g128_k48",
+    "xn2048_g243_k06",
+    "xn4096_g128_k06",
+    "xn8192_g128_k06"
+  ],
+  "consumer_query_policy_method_groups": 162,
+  "refined_records": 432,
+  "saved_consumer_rows_read": 206,
+  "new_distance_calculations": 0,
+  "row_types": {
+    "order_only": 36,
+    "membership": 126
+  },
+  "record_types": {
+    "Context: unchanged neighbor in reordered row": 108,
+    "Distance-equivalent rank-order tie": 72,
+    "Distance-equivalent cutoff tie": 44,
+    "Zero-edge behavior": 208
+  },
+  "source_sha256": {
+    "results\\discrepancies_second_merfish_g254.csv": "40f4591c550eff52029429f9e01f50f962797af00e6ad7163c2d40ffb1ee14da",
+    "results\\discrepancies_second_xenium_g064.csv": "be3e634ab67747eb0fede4f47c50edbbb2b7a7f419b180abe276dd6de3227d13",
+    "results\\discrepancies_xn0512_g128_k06.csv": "22455b0e03cc9bf90c579f278e3a260c4825458fd8f61f764619d99a268c930e",
+    "results\\discrepancies_xn1024_g128_k06.csv": "296fe86bd1927c933080fa6ba52b06ed5c11088490b1abef90d77eb38b2968cc",
+    "results\\discrepancies_xn2048_g064_k06.csv": "ba9df8f2b3edc0a9d40984bae25036e16d1c53f2ae297a0b07e3b4df23991823",
+    "results\\discrepancies_xn2048_g128_k06.csv": "908495afedbbaf9760d1028a83f66d4bef2e9dbb792d98c07fbcf72418d4c489",
+    "results\\discrepancies_xn2048_g128_k12.csv": "22455b0e03cc9bf90c579f278e3a260c4825458fd8f61f764619d99a268c930e",
+    "results\\discrepancies_xn2048_g128_k24.csv": "22455b0e03cc9bf90c579f278e3a260c4825458fd8f61f764619d99a268c930e",
+    "results\\discrepancies_xn2048_g128_k48.csv": "22455b0e03cc9bf90c579f278e3a260c4825458fd8f61f764619d99a268c930e",
+    "results\\discrepancies_xn2048_g243_k06.csv": "bdbbf34707d22853bf68077e9250856d40714e15788af85b6a9ee37eaae600f5",
+    "results\\discrepancies_xn4096_g128_k06.csv": "a2fe761e954699cfd473c4460b97fed3cb068a325feb4c48274c307d29fd96a1",
+    "results\\discrepancies_xn8192_g128_k06.csv": "3468e38ba87220be3cced0c7ead068234556374c185032102b8db1281b9cf7d1"
+  },
+  "strict_ordered_qualification_changed": false,
+  "original_numerical_artifacts_modified": false,
+  "scope": "Only consumer_selection records already reported by the frozen numerical audit are refined. Graph-support and other discrepancy kinds remain untouched."
+}

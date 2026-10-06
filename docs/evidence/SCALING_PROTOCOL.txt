@@ -1,0 +1,41 @@
+# Focused scaling protocol
+
+Frozen **2026-10-05T20:13:33.561116+00:00**, before new comparison outcomes. Earlier G64/G254 complete MERFISH grids are historical and will not be rerun or pooled into these results. This new scaling uses the locally available Xenium object; subsets are explicitly scaling samples, not complete sections.
+
+## Design fixed before outcomes
+
+| Sweep | Frozen settings |
+|---|---|
+| Cell count | N512,1024,2048,4096,8192; G128; k6 |
+| Gene panel | N2048; G64,128,243; k6 |
+| Neighborhood | N2048; G128; k6,12,24,48 |
+
+The shared N2048/G128/k6 anchor yields **10 unique configurations**. Cell selection is a nested prefix of `default_rng(20261005).permutation(74132)`, then sorted to source order; panels are the firstG source-ordered genes. These panels are not fitted HVGs. Each exact row/gene/root/pair/observed selection is recorded with SHA256 in [configurations.json](settings/configurations.json). Every configuration recomputes its own selected-reference mean, alpha and spatial neighborhoods. Exact panel slicing precedes the released selector, which receives all selected genes.
+
+All10 configurations compare packedTorchCPU/CUDA, factor64CPU/CUDA and factor32CPU/CUDA, **three isolated interleaved repetitions** (180workers). Add packedsklearnCPU at N2048/G64,G128,G243/k6 anchors, three repetitions (9workers). Add nativefull-rootTorchCPU/CUDA at N2048/G64 and G243/k6, three repetitions (12workers). Total **201 scaling workers**. No settings are chosen based on speedups. k48 includes a regime where factor size/work may exceed packed features. Methods rotate across repetition; config order forward/reverse/forward. The first two already-planned smallestCPU runs verify harness operation before expensive workers; they count in the original plan rather than extra repetitions.
+
+## Fair arithmetic, boundary and outputs
+
+Keep all settings from [SECOND_INPUT_PROTOCOL.md](SECOND_INPUT_PROTOCOL.md): one log1p64 layer, allselectedreferencecells, globalmean/sharedridge, directed30-neighbor graph, actual5-neighbor consumer, no training, same frozen target-observedIDs, nativechunk256/factorquery8/database4096, CPU4threads/affinity, TF32off. Native packed paths discard optional covariance after float32 roots exist. Native full control retains dense arrays. The existing shared sufficient equality certificate is applied and paid by every primary timed method. Original graphs/consumers are separately retained for compatibility diagnostics.
+
+Native packed/fullTorch versus factor64 are **native configured-task comparisons with different search precision**. Native Torch versus factor32 is **matched nominal float32 representation/search control**, with common float64 expression/construction and the existing float64 QR cancellation fallback explicitly retained. This is not bitwise arithmetic identity. Sklearn receives float32 packed features; internal accumulation is library-dependent, so it is not labeled matched arithmetic. Float32 graph storage alone is never used as proof of precision matching.
+
+Primary cost: fresh preparedinput load/loglayer through representation, exhaustive graph, sharedcertificate, actualconsumer, graph+neighbor metadata serialization and cleanup. Include measured import/startup separately and in completeprimarytime. Exclude separately measured original-policy diagnosticconsumer/serialization, independent checks and optional factor-sidecar persistence from paired primary runtime; also report full processwall including all extras. Every method pays the same primary output requirements. Separate additive primary blocks from phase-qualified nested delegation timings. Native covariance/statistics cannot be perfectly split without changing source: report its inclusive block and nested spatial/selection/root timings honestly. CUDA synchronization is required at timing boundaries. No cachedfactor or cachedroot primary workers.
+
+Record per-run status/precision/settings, completeprimary/processwall/stage seconds, Windows peakworking set/privatecommit/peakpagefilecommit, Torch allocated/reservedGPU, NVMLwholedevice baseline/peak, representation bytes and savedartifact bytes. Native root/packed feature and compact factor inventories are diagnostic; use observed wholeprocess memory for comparisons. Twenty-millisecond monitoring plus Windows highwater counters is not allocation-by-allocation proof. OS cache unspecified/warm, laptop clocks unlocked, no thermal-control claim.
+
+## Resource limits and compatibility
+
+[resource_estimates.csv](settings/resource_estimates.csv) estimates every config-method-device before outcomes. Planned scaling allocations fit20GiB RSS,24GiB private and10GiB TorchCUDA budget; perworker30min/phase48h caps remain. If an estimate exceeds a cap, record resource-limited/notrun with estimate; do not launch intentionally to OOM, invent timing or include in paired speedup. Preserve stopped/failed runs and exclude incompatible or incomplete comparisons from qualified speedups. Any later amended setting gets a dated preserved amendment before executing that setting.
+
+The locked source/statistic/root/pair/graph tolerances in SECOND_INPUT_PROTOCOL remain unchanged. Independently check graph support/matchedweights, cutoff substitutions and actual global consumer IDs per configuration and policy. Report exactagreement, distance-equivalent ties, zero differences, numericalviolations and failures separately. Repeated rawoutputs must be inspected rather than assuming one compatible configuration implies all. Original-policy agreement is separate from shared-policy agreement. Qualified paired speedups require complete workers, passing numerical/index/persistence checks and equal consumer outputs under the compared policy; a tie-qualified but different consumer output stays separately reported, with no exact-equivalence speedup claim.
+
+## Reproduction and reporting
+
+```powershell
+& ..\.venv\Scripts\python.exe -B scripts/run_experiments.py --suite scaling
+& ..\.venv\Scripts\python.exe -B scripts/run_analyses.py --suite scaling
+& ..\.venv\Scripts\python.exe -B scripts/summarize_new_results.py
+```
+
+`scaling_runs.csv` retains one row/method/config/repetition including failures. `scaling_summary.csv` reports paired medians/min/max, memory ratios, raw configured-task speedup and compatibility-qualified speedup separately. At least three completepaired repetitions are required for the planned primary speedup summary. Missing/resource-limited comparisons carry blank timing/speedup fields. Plotting definitions and qualified claims are in RESULT_DATA_DICTIONARY; teammates make figures. No ANN/sketch, neural or biological prediction experiments.

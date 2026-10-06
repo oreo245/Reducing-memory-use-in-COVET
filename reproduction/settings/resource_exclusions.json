@@ -1,0 +1,10 @@
+{
+  "full_xenium_G243_native": {
+    "status": "resource_limited_not_run",
+    "n": 74132,
+    "g": 243,
+    "single_covariance_float64_bytes": 35019363744,
+    "rss_cap_bytes": 21474836480,
+    "reason": "Single covariance array alone is32.614GiB, above20GiB RSS budget; roots/workspace add more. No timing or speedup inferred. Whole-object G64 explicitly attempted instead."
+  }
+}

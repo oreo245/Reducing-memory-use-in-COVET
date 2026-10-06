@@ -1,0 +1,85 @@
+{
+  "repository": "musg-create/PRISM_Tutorial",
+  "commit": "bb68591a58f455d0b8be49be6feb94a5633fa24b",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/LICENSE",
+      "bytes": 1105,
+      "sha256": "b538678652843045af59b869051249fc71b0e7501531504de6a6ad432e2ed672"
+    },
+    {
+      "path": "PRISM/__init__.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/__init__.py",
+      "bytes": 4441,
+      "sha256": "6956d1774f858f86cd7429eb9da4ab40a3da7bffac2f2020cde20e30c98d131c"
+    },
+    {
+      "path": "PRISM/applications.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/applications.py",
+      "bytes": 35745,
+      "sha256": "305849427a90536d52ee7e62596b7af4e5a09fb9eab361b9ae3ce460b76d9c35"
+    },
+    {
+      "path": "PRISM/core.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/core.py",
+      "bytes": 51377,
+      "sha256": "b3aa4510469b19de0e7f26fca106ef052b15de44f393c20314ce5fbc1617ddcc"
+    },
+    {
+      "path": "PRISM/gat_conv.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/gat_conv.py",
+      "bytes": 10995,
+      "sha256": "6dc5f1769514eab87415e7c14dc182bc4249007c73da3bba493a774893ce7b2f"
+    },
+    {
+      "path": "PRISM/models.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/models.py",
+      "bytes": 13736,
+      "sha256": "d470f2fd01c63fef43a6f95f4148c85b9d9472808f20c6ba3ed5eefdc4470f19"
+    },
+    {
+      "path": "PRISM/preprocess.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/preprocess.py",
+      "bytes": 40205,
+      "sha256": "1efaa139e75d9e2a4a86f3afe1dc631007ed1ae8e417d097936ad2d5d4cb5693"
+    },
+    {
+      "path": "PRISM/prior.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/prior.py",
+      "bytes": 61822,
+      "sha256": "87a156c64bcecb939c42e2b8616cae43f86cf4cf1f14c0df76e22effa3095b0b"
+    },
+    {
+      "path": "PRISM/training.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/training.py",
+      "bytes": 31577,
+      "sha256": "ae722524a88723ffd4bdcb0c94b1298cf8c627b8d430e18c13a04c498d93a68a"
+    },
+    {
+      "path": "PRISM/validation.py",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/PRISM/validation.py",
+      "bytes": 112795,
+      "sha256": "8ccb0c3dfd29be0ec49f10eaa5582c17be12db195debb2600c777f3254e29487"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/README.md",
+      "bytes": 8733,
+      "sha256": "6c200651976a0f37ef25b9f04fa60395f9b09cd4c512ea5e1c69a7208ab97355"
+    },
+    {
+      "path": "pyproject.toml",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/pyproject.toml",
+      "bytes": 899,
+      "sha256": "57cb3419997634505e09f358d4c1741c63c99033af48575830276315c5a4972c"
+    },
+    {
+      "path": "requirements.txt",
+      "url": "https://raw.githubusercontent.com/musg-create/PRISM_Tutorial/bb68591a58f455d0b8be49be6feb94a5633fa24b/requirements.txt",
+      "bytes": 669,
+      "sha256": "4446a361c70776a8c3b895110bee6f0e96dd5bf9a9971600b32036a5b74e8406"
+    }
+  ],
+  "execution": "Source downloaded for reading only; no model run"
+}

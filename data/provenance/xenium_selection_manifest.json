@@ -1,0 +1,108 @@
+{
+  "created_utc": "2026-10-05T19:58:52.011703+00:00",
+  "selection_file": "selections.npz",
+  "selection_file_identity": {
+    "bytes": 312682,
+    "sha256": "0a79bb7d02ac2f3b2d06928c253014763cf10f543c45eacf38dbea15db10dc69"
+  },
+  "cell_seed": 20261005,
+  "cell_rule": "one default_rng(seed).permutation(74132); take prefix N; sort selected source row positions",
+  "nested_subsets": true,
+  "counts": {
+    "512": {
+      "row_key": "rows_n512",
+      "cell_ids_key": "cell_ids_n512",
+      "observed_key": "observed_n512",
+      "rows_identity": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64",
+        "sha256_contiguous_bytes": "ba876776489baef4e7c8be3105b04652a6d934010798be686b06f2fa229fb93c"
+      },
+      "observed_count": 457
+    },
+    "1024": {
+      "row_key": "rows_n1024",
+      "cell_ids_key": "cell_ids_n1024",
+      "observed_key": "observed_n1024",
+      "rows_identity": {
+        "shape": [
+          1024
+        ],
+        "dtype": "int64",
+        "sha256_contiguous_bytes": "54a614e37650f437c18af07013ab50a698c5dfff1fbd4f62dfdcf2c70d92e051"
+      },
+      "observed_count": 923
+    },
+    "2048": {
+      "row_key": "rows_n2048",
+      "cell_ids_key": "cell_ids_n2048",
+      "observed_key": "observed_n2048",
+      "rows_identity": {
+        "shape": [
+          2048
+        ],
+        "dtype": "int64",
+        "sha256_contiguous_bytes": "9f0f53ccd55c84d9efca59c95a155af04ae541e8af74187697df967338200d22"
+      },
+      "observed_count": 1857
+    },
+    "4096": {
+      "row_key": "rows_n4096",
+      "cell_ids_key": "cell_ids_n4096",
+      "observed_key": "observed_n4096",
+      "rows_identity": {
+        "shape": [
+          4096
+        ],
+        "dtype": "int64",
+        "sha256_contiguous_bytes": "1a8b9f031f2501d73e483e576f1ddd2a862a38bcebba11fb8a55bb872c46728d"
+      },
+      "observed_count": 3686
+    },
+    "8192": {
+      "row_key": "rows_n8192",
+      "cell_ids_key": "cell_ids_n8192",
+      "observed_key": "observed_n8192",
+      "rows_identity": {
+        "shape": [
+          8192
+        ],
+        "dtype": "int64",
+        "sha256_contiguous_bytes": "d34e9b36b2f0a66e482dc333c78f99f77a17b2cd760aba3da594584f75626955"
+      },
+      "observed_count": 7377
+    }
+  },
+  "gene_rule": "first G genes in source order; deterministic source-order panels, not fitted HVGs",
+  "gene_counts": [
+    64,
+    128,
+    243
+  ],
+  "genes": {
+    "64": {
+      "index_key": "genes_g64",
+      "id_key": "gene_ids_g64"
+    },
+    "128": {
+      "index_key": "genes_g128",
+      "id_key": "gene_ids_g128"
+    },
+    "243": {
+      "index_key": "genes_g243",
+      "id_key": "gene_ids_g243"
+    }
+  },
+  "spatial_neighbor_counts_available_for_focused_protocol": [
+    6,
+    12,
+    24,
+    48
+  ],
+  "target_observed_seed": 270927,
+  "target_rule": "for each N, independently reset default_rng(270927), random(N)>=0.1; positions within sorted selected-row order",
+  "statistics": "every configuration recomputes mean, ridge and spatial neighborhoods on its selected rows and genes",
+  "scope_note": "These deterministic subsets are scaling workloads, never complete sections."
+}

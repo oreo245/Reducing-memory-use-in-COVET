@@ -1,0 +1,256 @@
+{
+  "created_utc": "2026-10-05T19:58:52.011703+00:00",
+  "platform": "Xenium",
+  "input_role": "scaling_source_object",
+  "source": {
+    "record": "https://zenodo.org/records/10712720",
+    "url": "https://zenodo.org/api/records/10712720/files/XENIUM_data.h5ad/content",
+    "reported_whole_file_bytes": 4029209236,
+    "published_whole_file_md5": "md5:44c8044103ca626c05801ba3426b2429",
+    "whole_file_md5_locally_verified": false,
+    "license": "CC BY 4.0",
+    "freshly_downloaded": false,
+    "local_boundary": "../verification_2026-09-26/data/xenium",
+    "prior_manifest": "../verification_2026-09-26/sources/external_data_manifest.json",
+    "prior_manifest_identity": {
+      "bytes": 1916,
+      "sha256": "5ea0bd5ab1754ed7fd4f3fbfa661932354a6c3dc4f0c9e7f1b5cff564e6a0d00"
+    },
+    "freshly_verified_extracted_files": {
+      "coords.npy": {
+        "bytes": 1186240,
+        "sha256": "6efdde2abc6255f96c1b5b5856a15b4ab8605c41e0c1640d0b50e0d110eeb6de"
+      },
+      "metadata.npz": {
+        "bytes": 13353275,
+        "sha256": "26a59806a801cbd38a58a99448940ef87f87d37ca583d4f463d50eafbc44c605"
+      },
+      "type_codes.npy": {
+        "bytes": 74260,
+        "sha256": "ac916c1653ad39d514b559e6b755743b1db0fa0d4f26ff6d95bd3524bc10094d"
+      },
+      "X.npy": {
+        "bytes": 72056432,
+        "sha256": "5c7bb78621341e296a74d495277c48f581bb1879bca75fc9ca8e79731a181093"
+      }
+    },
+    "extraction": "previous checked HTTP byte ranges of source X/coordinates and metadata, not a locally complete H5AD download",
+    "extraction_schema": "../verification_2026-09-26/sources/external_schema.json",
+    "extraction_script": "../verification_2026-09-26/scripts/extract_external.py"
+  },
+  "complete_available_scope": "all 74132 rows of supplied object; source has no specimen or section field",
+  "biological_section_identified": false,
+  "source_obs_fields": [
+    "cell_type",
+    "cluster"
+  ],
+  "batch_annotation": "single_source_scope is a previous extraction placeholder for one available coordinate scope, not an observed specimen/section annotation",
+  "gene_order": "all 243 source var/_index genes in unchanged order; no inferred extra genes",
+  "source_hvg": "64-value source mask retained as metadata.hvg for provenance; scaling source-prefix panels do not use/refit it",
+  "cell_order": "all original extracted H5AD rows, no sorting by string cell ID; source_rows are positions 0..74131",
+  "coordinates": {
+    "source": "obsm/spatial",
+    "units": null,
+    "units_note": "No units in archived source spatial attributes/uns; not inferred to be micrometers.",
+    "minimum": [
+      5.230769230769231,
+      238.0
+    ],
+    "maximum": [
+      5438.855753846155,
+      5517.8894
+    ]
+  },
+  "expression": {
+    "shape": [
+      74132,
+      243
+    ],
+    "dtype": "float32",
+    "finite": true,
+    "minimum": 0.0,
+    "maximum": 93.0,
+    "integer_fraction": 1.0
+  },
+  "expression_boundary": "source X float32, nonnegative integer-valued (0..93); no raw-molecule provenance assertion",
+  "task_preprocessing": "selected X cast float64 then np.log1p exactly once; supplied log layer not reused; no total-count normalization",
+  "source_missingness": "all selected scaling cells observed; target observed mask is separate",
+  "metadata_arrays": {
+    "coords": {
+      "shape": [
+        74132,
+        2
+      ],
+      "dtype": "float64",
+      "sha256_contiguous_bytes": "cfe61dbe45cfe3ba88da5e023cead23a306ab05c815c4b34ae1109fd2edcfe6b"
+    },
+    "genes": {
+      "shape": [
+        243
+      ],
+      "dtype": "<U8",
+      "sha256_contiguous_bytes": "cf6593c0b63004951608ef786b2c2dec5e91147b5cebc24f5b8d95936fca0b0e"
+    },
+    "cell_ids": {
+      "shape": [
+        74132
+      ],
+      "dtype": "<U5",
+      "sha256_contiguous_bytes": "3598e8300f47a79e5f70a17f1dc4a5b5e78c8ba14f7e315d14e821ac942dbb82"
+    },
+    "types": {
+      "shape": [
+        74132
+      ],
+      "dtype": "<U17",
+      "sha256_contiguous_bytes": "baddae8f0510adb224843940607616f3276aab3ff31c5ef2f08021c96b13cfc7"
+    },
+    "batches": {
+      "shape": [
+        74132
+      ],
+      "dtype": "<U19",
+      "sha256_contiguous_bytes": "687fdb8403827245606b275374445b0564e7aa060cc867053d45b48230809008"
+    },
+    "hvg": {
+      "shape": [
+        243
+      ],
+      "dtype": "bool",
+      "sha256_contiguous_bytes": "daaee20afffc907101723c957dfd5a34f4126a30a0241d4b37a6200d894e1939"
+    },
+    "source_rows": {
+      "shape": [
+        74132
+      ],
+      "dtype": "int64",
+      "sha256_contiguous_bytes": "5100e2da6a5f408649f7ed91422debe3309c45445109a5931616b9959b7b3296"
+    }
+  },
+  "selections": {
+    "created_utc": "2026-10-05T19:58:52.011703+00:00",
+    "selection_file": "selections.npz",
+    "selection_file_identity": {
+      "bytes": 312682,
+      "sha256": "0a79bb7d02ac2f3b2d06928c253014763cf10f543c45eacf38dbea15db10dc69"
+    },
+    "cell_seed": 20261005,
+    "cell_rule": "one default_rng(seed).permutation(74132); take prefix N; sort selected source row positions",
+    "nested_subsets": true,
+    "counts": {
+      "512": {
+        "row_key": "rows_n512",
+        "cell_ids_key": "cell_ids_n512",
+        "observed_key": "observed_n512",
+        "rows_identity": {
+          "shape": [
+            512
+          ],
+          "dtype": "int64",
+          "sha256_contiguous_bytes": "ba876776489baef4e7c8be3105b04652a6d934010798be686b06f2fa229fb93c"
+        },
+        "observed_count": 457
+      },
+      "1024": {
+        "row_key": "rows_n1024",
+        "cell_ids_key": "cell_ids_n1024",
+        "observed_key": "observed_n1024",
+        "rows_identity": {
+          "shape": [
+            1024
+          ],
+          "dtype": "int64",
+          "sha256_contiguous_bytes": "54a614e37650f437c18af07013ab50a698c5dfff1fbd4f62dfdcf2c70d92e051"
+        },
+        "observed_count": 923
+      },
+      "2048": {
+        "row_key": "rows_n2048",
+        "cell_ids_key": "cell_ids_n2048",
+        "observed_key": "observed_n2048",
+        "rows_identity": {
+          "shape": [
+            2048
+          ],
+          "dtype": "int64",
+          "sha256_contiguous_bytes": "9f0f53ccd55c84d9efca59c95a155af04ae541e8af74187697df967338200d22"
+        },
+        "observed_count": 1857
+      },
+      "4096": {
+        "row_key": "rows_n4096",
+        "cell_ids_key": "cell_ids_n4096",
+        "observed_key": "observed_n4096",
+        "rows_identity": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int64",
+          "sha256_contiguous_bytes": "1a8b9f031f2501d73e483e576f1ddd2a862a38bcebba11fb8a55bb872c46728d"
+        },
+        "observed_count": 3686
+      },
+      "8192": {
+        "row_key": "rows_n8192",
+        "cell_ids_key": "cell_ids_n8192",
+        "observed_key": "observed_n8192",
+        "rows_identity": {
+          "shape": [
+            8192
+          ],
+          "dtype": "int64",
+          "sha256_contiguous_bytes": "d34e9b36b2f0a66e482dc333c78f99f77a17b2cd760aba3da594584f75626955"
+        },
+        "observed_count": 7377
+      }
+    },
+    "gene_rule": "first G genes in source order; deterministic source-order panels, not fitted HVGs",
+    "gene_counts": [
+      64,
+      128,
+      243
+    ],
+    "genes": {
+      "64": {
+        "index_key": "genes_g64",
+        "id_key": "gene_ids_g64"
+      },
+      "128": {
+        "index_key": "genes_g128",
+        "id_key": "gene_ids_g128"
+      },
+      "243": {
+        "index_key": "genes_g243",
+        "id_key": "gene_ids_g243"
+      }
+    },
+    "spatial_neighbor_counts_available_for_focused_protocol": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "target_observed_seed": 270927,
+    "target_rule": "for each N, independently reset default_rng(270927), random(N)>=0.1; positions within sorted selected-row order",
+    "statistics": "every configuration recomputes mean, ridge and spatial neighborhoods on its selected rows and genes",
+    "scope_note": "These deterministic subsets are scaling workloads, never complete sections."
+  },
+  "files": {
+    "X.npy": {
+      "bytes": 72056432,
+      "sha256": "5c7bb78621341e296a74d495277c48f581bb1879bca75fc9ca8e79731a181093"
+    },
+    "metadata.npz": {
+      "bytes": 1073037,
+      "sha256": "0c74bbdc8648cd73e940bc829e2f0308b012d433635fe698c34f4c354ae5f686"
+    },
+    "selections.npz": {
+      "bytes": 312682,
+      "sha256": "0a79bb7d02ac2f3b2d06928c253014763cf10f543c45eacf38dbea15db10dc69"
+    },
+    "selection_manifest.json": {
+      "bytes": 3247,
+      "sha256": "c31d974e975f528e955e8dd535291d03ee5c63d1854dcedec65a54d187d0082f"
+    }
+  }
+}

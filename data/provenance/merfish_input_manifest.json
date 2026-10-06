@@ -1,0 +1,304 @@
+{
+  "created_utc": "2026-10-05T19:58:52.011703+00:00",
+  "platform": "MERFISH",
+  "input_role": "second_complete_integration_input",
+  "source": {
+    "url": "https://dp-lab-data-public.s3.amazonaws.com/ENVI/st_data.h5ad",
+    "local_path": "../data/st_data.h5ad",
+    "receipt": "../sources/data_download.json",
+    "download_receipt_identity": {
+      "bytes": 893,
+      "sha256": "b5edddcfb3035b7eca8e38c99ddd1426d195c43045b00a427355baf2dc73a54b"
+    },
+    "recorded_identity": {
+      "bytes": 599645568,
+      "sha256": "5fb27f31971f1cb2b975276187bcd63e6db5ee1eb4d0c67bc8dce680bf893f9a"
+    },
+    "freshly_verified_identity": {
+      "bytes": 599645568,
+      "sha256": "5fb27f31971f1cb2b975276187bcd63e6db5ee1eb4d0c67bc8dce680bf893f9a"
+    },
+    "freshly_downloaded": false,
+    "full_source_sha256_freshly_verified": true,
+    "source_object_version_recorded": "p1qXI4yfyXFgShYTfu2KR248fh6iuvTT"
+  },
+  "selection_rule": "all source rows with obs['batch'] == 'mouse2_slice99'; np.flatnonzero source order",
+  "complete_selected_scope": "all 5235 cells of source slice_id mouse2_slice99, sample_id dataset2_sample5",
+  "portability_scope": "within-source new complete PRISM integration input; not an independent platform",
+  "prior_use": "This section was present in the earlier combined MERFISH retrieval evaluation; no prior complete PRISM integration on it is claimed.",
+  "source_row_identity": {
+    "shape": [
+      5235
+    ],
+    "dtype": "int64",
+    "sha256_contiguous_bytes": "d2d6b5ccd2027b87f0105bd4f583186accc2c77de860c3b8981db290f89e8fa8"
+  },
+  "cell_id_order": "exact H5AD obs/_index at source_rows; string IDs distinct from integer source positions",
+  "gene_order": "all 254 source var/_index values in unchanged order",
+  "gene_selection": "full panel for second-input comparison; supplied 64-HVG mask preserved without refit",
+  "coordinates": {
+    "source": "obsm/spatial",
+    "units": null,
+    "units_note": "No coordinate-unit annotation in inspected spatial attributes/uns; no units inferred from scale.",
+    "source_attrs": {
+      "encoding-type": "array",
+      "encoding-version": "0.2.0"
+    },
+    "minimum": [
+      -394.964488,
+      423.3117471
+    ],
+    "maximum": [
+      1613.892519,
+      3353.018068
+    ]
+  },
+  "source_obs_fields": [
+    "Depth",
+    "Layer_Depth",
+    "_index",
+    "batch",
+    "cell_id",
+    "cell_label",
+    "cell_type",
+    "center_x",
+    "center_y",
+    "class_label",
+    "fovID",
+    "fov_x",
+    "fov_y",
+    "label",
+    "sample_id",
+    "slice_id",
+    "subclass",
+    "volume"
+  ],
+  "source_uns_fields": [],
+  "actual_annotations": {
+    "batches": [
+      "mouse2_slice99"
+    ],
+    "sample_ids": [
+      "dataset2_sample5"
+    ],
+    "slice_ids": [
+      "mouse2_slice99"
+    ],
+    "fov_ids": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197
+    ]
+  },
+  "expression": {
+    "shape": [
+      5235,
+      254
+    ],
+    "dtype": "float64",
+    "finite": true,
+    "minimum": 0.0,
+    "maximum": 231.7296905517578,
+    "integer_fraction": 0.7086396077281171
+  },
+  "expression_boundary": "processed fractional nonnegative source X; not raw counts; stored without further transformation",
+  "task_preprocessing": "np.log1p(np.asarray(X,dtype=np.float64)) exactly once in explicit log layer; no normalization/HVG refit",
+  "source_missingness": "all selected cells observed; no source cells dropped",
+  "target_observed_rule": {
+    "seed": 270927,
+    "rule": "np.flatnonzero(default_rng(seed).random(n)>=0.1)",
+    "index_space": "prepared original-row IDs",
+    "observed_count": 4722,
+    "selection_file": "observed_ids.npy"
+  },
+  "metadata_arrays": {
+    "genes": {
+      "shape": [
+        254
+      ],
+      "dtype": "<U13",
+      "sha256_contiguous_bytes": "ac2b1c26e9d3287ac24486f5faadcec6b883bda4bd2335be12a33ee038ca2bc3"
+    },
+    "hvg": {
+      "shape": [
+        254
+      ],
+      "dtype": "bool",
+      "sha256_contiguous_bytes": "e12ead19152f2375fa8993b00d04360ba3c0f7f13b361f53afaf7e408fb10597"
+    },
+    "coords": {
+      "shape": [
+        5235,
+        2
+      ],
+      "dtype": "float64",
+      "sha256_contiguous_bytes": "1c20e757c5931b5764a85ac1d8ed40b0d2ed456b885fd5854377fb45bd525051"
+    },
+    "batches": {
+      "shape": [
+        5235
+      ],
+      "dtype": "<U15",
+      "sha256_contiguous_bytes": "b4e1a5180cd7fb273dcb28cde240dcaafd6c943ec455ff83e9f21dbce383cfa5"
+    },
+    "source_rows": {
+      "shape": [
+        5235
+      ],
+      "dtype": "int64",
+      "sha256_contiguous_bytes": "d2d6b5ccd2027b87f0105bd4f583186accc2c77de860c3b8981db290f89e8fa8"
+    },
+    "cell_ids": {
+      "shape": [
+        5235
+      ],
+      "dtype": "<U6",
+      "sha256_contiguous_bytes": "1d12ab5d286304a5c3b7fa44ed5f78c1cdbdd2ee8e21a9b6a649f7f5ef785594"
+    },
+    "sample_ids": {
+      "shape": [
+        5235
+      ],
+      "dtype": "<U16",
+      "sha256_contiguous_bytes": "1d0e7a6375e625c1d37a2085c05e1f9a10c4e8e2ebcb7b69fcf8472a36e82a7d"
+    },
+    "slice_ids": {
+      "shape": [
+        5235
+      ],
+      "dtype": "<U15",
+      "sha256_contiguous_bytes": "b4e1a5180cd7fb273dcb28cde240dcaafd6c943ec455ff83e9f21dbce383cfa5"
+    },
+    "fov_ids": {
+      "shape": [
+        5235
+      ],
+      "dtype": "int64",
+      "sha256_contiguous_bytes": "0ddf49998f007855dfd71c1c9ff2e98e2ad8b1cbec850e1f9887e8414b85de19"
+    }
+  },
+  "files": {
+    "X.npy": {
+      "bytes": 10637648,
+      "sha256": "f6c232cd94333f17e70eb85194c75d79b3b7c146aa3a96f996b36b063a35b812"
+    },
+    "metadata.npz": {
+      "bytes": 111961,
+      "sha256": "2f926c0fb5a902a5789a938765f6dae54c43d586575627595a1d36d035da306a"
+    },
+    "observed_ids.npy": {
+      "bytes": 37904,
+      "sha256": "9c715def5fd8eb978b7c31d118ed745cfc746d275aa228c9ec2142dd2ded069c"
+    }
+  }
+}

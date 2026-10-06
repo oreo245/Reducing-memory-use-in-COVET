@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "201_planned_scaling_terminal_sources": true,
+    "14_planned_second_terminal_sources": true,
+    "all_12_audits_current": true,
+    "audit_joins_match": true,
+    "all_54_summaries_recompute": true,
+    "215_attempts_retained": true,
+    "201_scaling_attempts_retained": true,
+    "402_scaling_policy_rows": true,
+    "29_second_rows_including_26_available_2_interrupted_1_exclusion": true,
+    "432_consumer_refinements_no_unmatched": true
+  },
+  "all_passed": true,
+  "row_counts": {
+    "worker_attempts.csv": 215,
+    "scaling_attempts.csv": 201,
+    "scaling_compatibility.csv": 402,
+    "second_input_compatibility.csv": 29,
+    "discrepancies.csv": 780,
+    "consumer_record_refinements.csv": 432,
+    "consumer_discrepancy_details.csv": 162
+  },
+  "audit_coverage": {
+    "xn0512_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn1024_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k06": {
+      "covered": true,
+      "result_records": 21,
+      "audited_artifact_sets": 21,
+      "artifact_failures": 0
+    },
+    "xn4096_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn8192_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g064_k06": {
+      "covered": true,
+      "result_records": 27,
+      "audited_artifact_sets": 27,
+      "artifact_failures": 0
+    },
+    "xn2048_g243_k06": {
+      "covered": true,
+      "result_records": 27,
+      "audited_artifact_sets": 27,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k12": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k24": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k48": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "second_xenium_g064": {
+      "covered": true,
+      "result_records": 5,
+      "audited_artifact_sets": 5,
+      "artifact_failures": 0
+    },
+    "second_merfish_g254": {
+      "covered": true,
+      "result_records": 8,
+      "audited_artifact_sets": 8,
+      "artifact_failures": 0
+    }
+  },
+  "audit_join_errors": [],
+  "full_preservation_hash_check_deferred_to_root": true
+}

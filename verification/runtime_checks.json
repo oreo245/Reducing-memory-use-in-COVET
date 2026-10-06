@@ -1,0 +1,62 @@
+{
+  "fresh_isolated_environment": true,
+  "regular_wheel_install": true,
+  "existing_machine": true,
+  "clean_machine_tested": false,
+  "fresh_cuda_tested": false,
+  "python": "3.12.10",
+  "platform": "Windows, CPU Torch",
+  "package_versions": {
+    "compact-covet": "0.1.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.7.1+cpu",
+    "anndata": "0.13.4",
+    "pandas": "3.0.6",
+    "scanpy": "1.12.4",
+    "pytest": "9.1.1",
+    "psutil": "7.2.2",
+    "h5py": "3.16.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "installation_commands": [
+    "python -m venv <external-environment>",
+    "python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu",
+    "python -m pip install \".[test,reproduce]\""
+  ],
+  "dependency_check": "No broken requirements found.",
+  "tests": {
+    "command": "python -B -m pytest <package>/tests -q -p no:cacheprovider",
+    "cwd": "external working directory",
+    "passed": 21,
+    "skipped": 1,
+    "seconds": 19.32,
+    "skip_reason": "Optional excluded archived MERFISH graph replay; COVET_CACHED_EVIDENCE was not set."
+  },
+  "example": {
+    "command": "python -B <package>/examples/run_example.py --output <external-output> --zero-policy",
+    "cwd": "external working directory",
+    "passed": true,
+    "summary": "example_summary.json",
+    "outputs_bundled": false
+  },
+  "script_help_exit_codes": {
+    "prepare_inputs.py": 0,
+    "benchmark_worker.py": 0,
+    "analyze_outputs.py": 0,
+    "run_guarded.py": 0,
+    "run_experiments.py": 0,
+    "run_analyses.py": 0,
+    "setup_workspace.py": 0,
+    "summarize_new_results.py": 0,
+    "refine_consumer_records.py": 0,
+    "record_analysis_scope.py": 0
+  },
+  "setup_workspace_smoke_passed": true,
+  "copied_settings_file_count": 64,
+  "scaling_grid_rerun": false,
+  "datasets_downloaded": false,
+  "data_preparation_executed": false,
+  "dependency_snapshot_note": "The local direct-URL line is replaced with compact-covet==0.1.0 to remove its private installation path; all other frozen package lines are retained."
+}

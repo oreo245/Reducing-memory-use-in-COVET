@@ -1,0 +1,5716 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-10-05T22:52:20.142032+00:00",
+  "checks": {
+    "required_files_exist": true,
+    "frozen_lock_has_expected_scope": true,
+    "frozen_plan_and_numerical_harness_unchanged": true,
+    "preservation_snapshot_has_expected_nonempty_scopes": true,
+    "preservation_anchor_manifests_unchanged": true,
+    "previous_evidence_and_numerical_sources_preserved": true,
+    "all_201_planned_scaling_rows_retained": true,
+    "all_scaling_jobs_have_evidenced_final_dispositions": true,
+    "all_14_second_input_jobs_have_evidenced_final_dispositions": true,
+    "all_12_configurations_have_current_independent_audits": true,
+    "aggregate_compatibility_flags_match_current_audits": true,
+    "all_54_planned_comparison_rows_retained": true,
+    "summary_measurements_and_qualified_ratios_match_valid_repetitions": true,
+    "handoff_local_links_resolve": true,
+    "no_new_figures": true
+  },
+  "all_checks_passed": true,
+  "tables": {
+    "scaling_runs.csv": {
+      "columns": [
+        "planned_order",
+        "evidence_block",
+        "suite",
+        "config_id",
+        "family",
+        "device",
+        "repeat",
+        "planned_tag",
+        "tag",
+        "attempt",
+        "recorded_attempts",
+        "n",
+        "g",
+        "k_spatial",
+        "k_env",
+        "k_top",
+        "policy",
+        "process_exit_code",
+        "cap_reason",
+        "error",
+        "worker_status",
+        "timing_valid_no_detected_suspend",
+        "consumer_error_original",
+        "consumer_error_certified",
+        "result_path",
+        "process_record_path",
+        "command",
+        "cpu_affinity",
+        "torch_threads",
+        "tf32_matmul",
+        "tf32_cudnn",
+        "host_memory_measurement_scope",
+        "gpu_memory_attribution",
+        "conditional_fallback",
+        "system_awake_elapsed_seconds",
+        "suspension_detected",
+        "guard_abort_interpretation",
+        "status",
+        "fixture_path",
+        "row_indices_file",
+        "gene_indices_file",
+        "root_ids_file",
+        "pairs_file",
+        "observed_ids_file",
+        "precision_input_dtype",
+        "precision_construction_dtype",
+        "precision_representation_dtype",
+        "precision_search_dtype",
+        "precision_graph_storage_dtype",
+        "precision_comparison_class",
+        "precision_qualification",
+        "complete_primary_seconds",
+        "compute_primary_seconds",
+        "complete_worker_seconds_before_report",
+        "diagnostic_extras_seconds",
+        "remaining_worker_overhead_seconds",
+        "primary_saved_artifact_bytes",
+        "primary_saved_graph_bytes",
+        "process_wall_seconds",
+        "peak_rss_bytes",
+        "peak_private_bytes",
+        "peak_windows_pagefile_commit_bytes",
+        "gpu_device_used_before_bytes",
+        "gpu_device_peak_used_bytes",
+        "estimated_system_suspend_seconds",
+        "complete_primary_process_seconds",
+        "startup_report_exit_residual_seconds",
+        "torch_primary_peak_allocated_bytes",
+        "torch_primary_peak_reserved_bytes",
+        "torch_full_worker_peak_allocated_bytes",
+        "torch_full_worker_peak_reserved_bytes",
+        "stage_imports_and_module_load_seconds",
+        "stage_cuda_initialization_seconds",
+        "stage_input_selection_and_log_layer_seconds",
+        "stage_representation_construction_seconds",
+        "stage_graph_search_remap_metadata_seconds",
+        "stage_equality_rule_seconds",
+        "stage_released_consumer_and_target_indexing_seconds",
+        "stage_primary_graph_metadata_serialization_seconds",
+        "stage_cleanup_seconds",
+        "diagnostic_original_consumer_and_serialization_seconds",
+        "diagnostic_contract_root_pair_and_reload_checks_seconds",
+        "diagnostic_optional_factor_sidecar_seconds",
+        "nested_construction___select_covet_expression",
+        "nested_construction__batch_knn",
+        "nested_construction__calculate_covariance_matrices",
+        "nested_construction__batch_matrix_sqrt",
+        "nested_graph__covet_sqrt_to_aot_features",
+        "nested_graph__build_aot_knn_graph",
+        "nested_graph___remap_subset_graph_to_original",
+        "nested_graph___save_aot_neighbor_index_matrix",
+        "nested_equality_rule___select_covet_expression",
+        "nested_equality_rule__batch_knn",
+        "nested_equality_rule___remap_subset_graph_to_original",
+        "nested_equality_rule___save_aot_neighbor_index_matrix",
+        "array_covariance_bytes",
+        "array_root_bytes",
+        "array_feature_work_array_bytes",
+        "array_feature_shape",
+        "array_zero_groups_bytes",
+        "array_unique_live_ref_and_representation_numpy_bytes_after_graph",
+        "representation_bytes",
+        "estimated_host_bytes",
+        "estimated_cuda_bytes",
+        "estimate_seconds_central",
+        "estimate_seconds_upper",
+        "original_analysis_available",
+        "original_qualified_compatibility",
+        "original_consumer_rows_exactly_equal",
+        "original_consumer_rows_differ",
+        "original_numerical_graph_compatibility",
+        "original_reference_contract_passed",
+        "original_fixed_sample_selection_identical",
+        "original_saved_consumer_replay_passed",
+        "original_neighbor_metadata_passed",
+        "original_sidecar_exact_access_passed",
+        "original_worker_graph_roundtrip_passed",
+        "original_baseline_validation_passed",
+        "original_baseline_tag",
+        "original_support_symmetric_difference",
+        "original_graph_max_tolerance_ratio",
+        "original_pair_max_tolerance_ratio",
+        "original_root_max_relative_error",
+        "original_meaningful_boundary_substitutions",
+        "certified_analysis_available",
+        "certified_qualified_compatibility",
+        "certified_consumer_rows_exactly_equal",
+        "certified_consumer_rows_differ",
+        "certified_numerical_graph_compatibility",
+        "certified_reference_contract_passed",
+        "certified_fixed_sample_selection_identical",
+        "certified_saved_consumer_replay_passed",
+        "certified_neighbor_metadata_passed",
+        "certified_sidecar_exact_access_passed",
+        "certified_worker_graph_roundtrip_passed",
+        "certified_baseline_validation_passed",
+        "certified_baseline_tag",
+        "certified_support_symmetric_difference",
+        "certified_graph_max_tolerance_ratio",
+        "certified_pair_max_tolerance_ratio",
+        "certified_root_max_relative_error",
+        "certified_meaningful_boundary_substitutions",
+        "timing_exclusion_reason",
+        "timing_eligible_for_comparison",
+        "array_factor_bytes",
+        "array_mean_bytes",
+        "array_stable_pair_evaluations",
+        "array_largest_cross_product_elements",
+        "array_factor_device_bytes",
+        "array_search_dtype",
+        "array_query_chunk",
+        "array_database_chunk",
+        "array_search",
+        "compact_construction_reference_gene_selection_seconds",
+        "compact_construction_spatial_neighbors_seconds",
+        "compact_construction_shared_statistics_seconds",
+        "compact_construction_factor_construction_seconds",
+        "compact_graph_exhaustive_search_seconds",
+        "compact_graph_graph_remap_metadata_seconds"
+      ],
+      "rows": 201,
+      "source_or_status_problems": [],
+      "statuses": {
+        "complete": 201
+      }
+    },
+    "scaling_summary.csv": {
+      "columns": [
+        "config_id",
+        "device",
+        "n",
+        "g",
+        "k_spatial",
+        "k_env",
+        "k_top",
+        "policy",
+        "baseline_family",
+        "compact_family",
+        "precision_comparison_class",
+        "planned_paired_repetitions",
+        "complete_valid_paired_repetitions",
+        "all_three_paired_repetitions_complete",
+        "all_three_pairs_certified_compatible",
+        "original_policy_all_pairs_exact_consumer_equal",
+        "original_policy_all_pairs_qualified",
+        "status",
+        "missing_or_invalid_repetitions",
+        "baseline_statuses",
+        "compact_statuses",
+        "host_memory_scope",
+        "complete_cost_definition",
+        "baseline_complete_primary_process_seconds_median",
+        "baseline_complete_primary_process_seconds_min",
+        "baseline_complete_primary_process_seconds_max",
+        "compact_complete_primary_process_seconds_median",
+        "compact_complete_primary_process_seconds_min",
+        "compact_complete_primary_process_seconds_max",
+        "baseline_complete_primary_seconds_median",
+        "baseline_complete_primary_seconds_min",
+        "baseline_complete_primary_seconds_max",
+        "compact_complete_primary_seconds_median",
+        "compact_complete_primary_seconds_min",
+        "compact_complete_primary_seconds_max",
+        "baseline_compute_primary_seconds_median",
+        "baseline_compute_primary_seconds_min",
+        "baseline_compute_primary_seconds_max",
+        "compact_compute_primary_seconds_median",
+        "compact_compute_primary_seconds_min",
+        "compact_compute_primary_seconds_max",
+        "baseline_process_wall_seconds_median",
+        "baseline_process_wall_seconds_min",
+        "baseline_process_wall_seconds_max",
+        "compact_process_wall_seconds_median",
+        "compact_process_wall_seconds_min",
+        "compact_process_wall_seconds_max",
+        "baseline_complete_worker_seconds_before_report_median",
+        "baseline_complete_worker_seconds_before_report_min",
+        "baseline_complete_worker_seconds_before_report_max",
+        "compact_complete_worker_seconds_before_report_median",
+        "compact_complete_worker_seconds_before_report_min",
+        "compact_complete_worker_seconds_before_report_max",
+        "baseline_diagnostic_extras_seconds_median",
+        "baseline_diagnostic_extras_seconds_min",
+        "baseline_diagnostic_extras_seconds_max",
+        "compact_diagnostic_extras_seconds_median",
+        "compact_diagnostic_extras_seconds_min",
+        "compact_diagnostic_extras_seconds_max",
+        "baseline_startup_report_exit_residual_seconds_median",
+        "baseline_startup_report_exit_residual_seconds_min",
+        "baseline_startup_report_exit_residual_seconds_max",
+        "compact_startup_report_exit_residual_seconds_median",
+        "compact_startup_report_exit_residual_seconds_min",
+        "compact_startup_report_exit_residual_seconds_max",
+        "baseline_remaining_worker_overhead_seconds_median",
+        "baseline_remaining_worker_overhead_seconds_min",
+        "baseline_remaining_worker_overhead_seconds_max",
+        "compact_remaining_worker_overhead_seconds_median",
+        "compact_remaining_worker_overhead_seconds_min",
+        "compact_remaining_worker_overhead_seconds_max",
+        "baseline_peak_rss_bytes_median",
+        "baseline_peak_rss_bytes_min",
+        "baseline_peak_rss_bytes_max",
+        "compact_peak_rss_bytes_median",
+        "compact_peak_rss_bytes_min",
+        "compact_peak_rss_bytes_max",
+        "baseline_peak_private_bytes_median",
+        "baseline_peak_private_bytes_min",
+        "baseline_peak_private_bytes_max",
+        "compact_peak_private_bytes_median",
+        "compact_peak_private_bytes_min",
+        "compact_peak_private_bytes_max",
+        "baseline_peak_windows_pagefile_commit_bytes_median",
+        "baseline_peak_windows_pagefile_commit_bytes_min",
+        "baseline_peak_windows_pagefile_commit_bytes_max",
+        "compact_peak_windows_pagefile_commit_bytes_median",
+        "compact_peak_windows_pagefile_commit_bytes_min",
+        "compact_peak_windows_pagefile_commit_bytes_max",
+        "baseline_torch_primary_peak_allocated_bytes_median",
+        "baseline_torch_primary_peak_allocated_bytes_min",
+        "baseline_torch_primary_peak_allocated_bytes_max",
+        "compact_torch_primary_peak_allocated_bytes_median",
+        "compact_torch_primary_peak_allocated_bytes_min",
+        "compact_torch_primary_peak_allocated_bytes_max",
+        "baseline_torch_primary_peak_reserved_bytes_median",
+        "baseline_torch_primary_peak_reserved_bytes_min",
+        "baseline_torch_primary_peak_reserved_bytes_max",
+        "compact_torch_primary_peak_reserved_bytes_median",
+        "compact_torch_primary_peak_reserved_bytes_min",
+        "compact_torch_primary_peak_reserved_bytes_max",
+        "baseline_torch_full_worker_peak_allocated_bytes_median",
+        "baseline_torch_full_worker_peak_allocated_bytes_min",
+        "baseline_torch_full_worker_peak_allocated_bytes_max",
+        "compact_torch_full_worker_peak_allocated_bytes_median",
+        "compact_torch_full_worker_peak_allocated_bytes_min",
+        "compact_torch_full_worker_peak_allocated_bytes_max",
+        "baseline_torch_full_worker_peak_reserved_bytes_median",
+        "baseline_torch_full_worker_peak_reserved_bytes_min",
+        "baseline_torch_full_worker_peak_reserved_bytes_max",
+        "compact_torch_full_worker_peak_reserved_bytes_median",
+        "compact_torch_full_worker_peak_reserved_bytes_min",
+        "compact_torch_full_worker_peak_reserved_bytes_max",
+        "baseline_gpu_device_used_before_bytes_median",
+        "baseline_gpu_device_used_before_bytes_min",
+        "baseline_gpu_device_used_before_bytes_max",
+        "compact_gpu_device_used_before_bytes_median",
+        "compact_gpu_device_used_before_bytes_min",
+        "compact_gpu_device_used_before_bytes_max",
+        "baseline_gpu_device_peak_used_bytes_median",
+        "baseline_gpu_device_peak_used_bytes_min",
+        "baseline_gpu_device_peak_used_bytes_max",
+        "compact_gpu_device_peak_used_bytes_median",
+        "compact_gpu_device_peak_used_bytes_min",
+        "compact_gpu_device_peak_used_bytes_max",
+        "baseline_primary_saved_artifact_bytes_median",
+        "baseline_primary_saved_artifact_bytes_min",
+        "baseline_primary_saved_artifact_bytes_max",
+        "compact_primary_saved_artifact_bytes_median",
+        "compact_primary_saved_artifact_bytes_min",
+        "compact_primary_saved_artifact_bytes_max",
+        "baseline_primary_saved_graph_bytes_median",
+        "baseline_primary_saved_graph_bytes_min",
+        "baseline_primary_saved_graph_bytes_max",
+        "compact_primary_saved_graph_bytes_median",
+        "compact_primary_saved_graph_bytes_min",
+        "compact_primary_saved_graph_bytes_max",
+        "baseline_representation_bytes_median",
+        "baseline_representation_bytes_min",
+        "baseline_representation_bytes_max",
+        "compact_representation_bytes_median",
+        "compact_representation_bytes_min",
+        "compact_representation_bytes_max",
+        "baseline_array_unique_live_ref_and_representation_numpy_bytes_after_graph_median",
+        "baseline_array_unique_live_ref_and_representation_numpy_bytes_after_graph_min",
+        "baseline_array_unique_live_ref_and_representation_numpy_bytes_after_graph_max",
+        "compact_array_unique_live_ref_and_representation_numpy_bytes_after_graph_median",
+        "compact_array_unique_live_ref_and_representation_numpy_bytes_after_graph_min",
+        "compact_array_unique_live_ref_and_representation_numpy_bytes_after_graph_max",
+        "baseline_stage_imports_and_module_load_seconds_median",
+        "baseline_stage_imports_and_module_load_seconds_min",
+        "baseline_stage_imports_and_module_load_seconds_max",
+        "compact_stage_imports_and_module_load_seconds_median",
+        "compact_stage_imports_and_module_load_seconds_min",
+        "compact_stage_imports_and_module_load_seconds_max",
+        "baseline_stage_cuda_initialization_seconds_median",
+        "baseline_stage_cuda_initialization_seconds_min",
+        "baseline_stage_cuda_initialization_seconds_max",
+        "compact_stage_cuda_initialization_seconds_median",
+        "compact_stage_cuda_initialization_seconds_min",
+        "compact_stage_cuda_initialization_seconds_max",
+        "baseline_stage_input_selection_and_log_layer_seconds_median",
+        "baseline_stage_input_selection_and_log_layer_seconds_min",
+        "baseline_stage_input_selection_and_log_layer_seconds_max",
+        "compact_stage_input_selection_and_log_layer_seconds_median",
+        "compact_stage_input_selection_and_log_layer_seconds_min",
+        "compact_stage_input_selection_and_log_layer_seconds_max",
+        "baseline_stage_representation_construction_seconds_median",
+        "baseline_stage_representation_construction_seconds_min",
+        "baseline_stage_representation_construction_seconds_max",
+        "compact_stage_representation_construction_seconds_median",
+        "compact_stage_representation_construction_seconds_min",
+        "compact_stage_representation_construction_seconds_max",
+        "baseline_stage_graph_search_remap_metadata_seconds_median",
+        "baseline_stage_graph_search_remap_metadata_seconds_min",
+        "baseline_stage_graph_search_remap_metadata_seconds_max",
+        "compact_stage_graph_search_remap_metadata_seconds_median",
+        "compact_stage_graph_search_remap_metadata_seconds_min",
+        "compact_stage_graph_search_remap_metadata_seconds_max",
+        "baseline_stage_equality_rule_seconds_median",
+        "baseline_stage_equality_rule_seconds_min",
+        "baseline_stage_equality_rule_seconds_max",
+        "compact_stage_equality_rule_seconds_median",
+        "compact_stage_equality_rule_seconds_min",
+        "compact_stage_equality_rule_seconds_max",
+        "baseline_stage_released_consumer_and_target_indexing_seconds_median",
+        "baseline_stage_released_consumer_and_target_indexing_seconds_min",
+        "baseline_stage_released_consumer_and_target_indexing_seconds_max",
+        "compact_stage_released_consumer_and_target_indexing_seconds_median",
+        "compact_stage_released_consumer_and_target_indexing_seconds_min",
+        "compact_stage_released_consumer_and_target_indexing_seconds_max",
+        "baseline_stage_primary_graph_metadata_serialization_seconds_median",
+        "baseline_stage_primary_graph_metadata_serialization_seconds_min",
+        "baseline_stage_primary_graph_metadata_serialization_seconds_max",
+        "compact_stage_primary_graph_metadata_serialization_seconds_median",
+        "compact_stage_primary_graph_metadata_serialization_seconds_min",
+        "compact_stage_primary_graph_metadata_serialization_seconds_max",
+        "baseline_stage_cleanup_seconds_median",
+        "baseline_stage_cleanup_seconds_min",
+        "baseline_stage_cleanup_seconds_max",
+        "compact_stage_cleanup_seconds_median",
+        "compact_stage_cleanup_seconds_min",
+        "compact_stage_cleanup_seconds_max",
+        "raw_complete_speedup",
+        "qualified_complete_speedup",
+        "paired_complete_ratio_median",
+        "paired_complete_ratio_min",
+        "paired_complete_ratio_max",
+        "raw_worker_primary_speedup",
+        "qualified_worker_primary_speedup",
+        "paired_worker_primary_ratio_median",
+        "paired_worker_primary_ratio_min",
+        "paired_worker_primary_ratio_max",
+        "raw_compute_speedup",
+        "qualified_compute_speedup",
+        "paired_compute_ratio_median",
+        "paired_compute_ratio_min",
+        "paired_compute_ratio_max",
+        "raw_full_process_speedup",
+        "qualified_full_process_speedup",
+        "paired_full_process_ratio_median",
+        "paired_full_process_ratio_min",
+        "paired_full_process_ratio_max",
+        "raw_rss_ratio_baseline_over_compact",
+        "qualified_rss_ratio_baseline_over_compact",
+        "rss_bytes_saved_by_compact",
+        "raw_private_ratio_baseline_over_compact",
+        "qualified_private_ratio_baseline_over_compact",
+        "private_bytes_saved_by_compact",
+        "raw_torch_allocated_ratio_baseline_over_compact",
+        "qualified_torch_allocated_ratio_baseline_over_compact",
+        "torch_allocated_bytes_saved_by_compact",
+        "raw_torch_reserved_ratio_baseline_over_compact",
+        "qualified_torch_reserved_ratio_baseline_over_compact",
+        "torch_reserved_bytes_saved_by_compact",
+        "raw_representation_ratio_baseline_over_compact",
+        "qualified_representation_ratio_baseline_over_compact",
+        "representation_bytes_saved_by_compact",
+        "compact_complete_runtime_reduction_percent",
+        "runtime_direction_descriptive",
+        "best_qualified_baseline_descriptive",
+        "is_best_qualified_baseline_descriptive",
+        "baseline_selection_note"
+      ],
+      "rows": 54,
+      "statuses": {
+        "qualified": 44,
+        "unqualified_compatibility": 10
+      }
+    },
+    "second_input_runs.csv": {
+      "columns": [
+        "planned_order",
+        "evidence_block",
+        "suite",
+        "config_id",
+        "family",
+        "device",
+        "repeat",
+        "planned_tag",
+        "tag",
+        "attempt",
+        "recorded_attempts",
+        "n",
+        "g",
+        "k_spatial",
+        "k_env",
+        "k_top",
+        "policy",
+        "process_exit_code",
+        "cap_reason",
+        "error",
+        "worker_status",
+        "timing_valid_no_detected_suspend",
+        "consumer_error_original",
+        "consumer_error_certified",
+        "result_path",
+        "process_record_path",
+        "command",
+        "cpu_affinity",
+        "torch_threads",
+        "tf32_matmul",
+        "tf32_cudnn",
+        "host_memory_measurement_scope",
+        "gpu_memory_attribution",
+        "conditional_fallback",
+        "system_awake_elapsed_seconds",
+        "suspension_detected",
+        "guard_abort_interpretation",
+        "status",
+        "fixture_path",
+        "row_indices_file",
+        "gene_indices_file",
+        "root_ids_file",
+        "pairs_file",
+        "observed_ids_file",
+        "precision_input_dtype",
+        "precision_construction_dtype",
+        "precision_representation_dtype",
+        "precision_search_dtype",
+        "precision_graph_storage_dtype",
+        "precision_comparison_class",
+        "precision_qualification",
+        "complete_primary_seconds",
+        "compute_primary_seconds",
+        "complete_worker_seconds_before_report",
+        "diagnostic_extras_seconds",
+        "remaining_worker_overhead_seconds",
+        "primary_saved_artifact_bytes",
+        "primary_saved_graph_bytes",
+        "process_wall_seconds",
+        "peak_rss_bytes",
+        "peak_private_bytes",
+        "peak_windows_pagefile_commit_bytes",
+        "gpu_device_used_before_bytes",
+        "gpu_device_peak_used_bytes",
+        "estimated_system_suspend_seconds",
+        "complete_primary_process_seconds",
+        "startup_report_exit_residual_seconds",
+        "torch_primary_peak_allocated_bytes",
+        "torch_primary_peak_reserved_bytes",
+        "torch_full_worker_peak_allocated_bytes",
+        "torch_full_worker_peak_reserved_bytes",
+        "stage_imports_and_module_load_seconds",
+        "stage_cuda_initialization_seconds",
+        "stage_input_selection_and_log_layer_seconds",
+        "stage_representation_construction_seconds",
+        "stage_graph_search_remap_metadata_seconds",
+        "stage_equality_rule_seconds",
+        "stage_released_consumer_and_target_indexing_seconds",
+        "stage_primary_graph_metadata_serialization_seconds",
+        "stage_cleanup_seconds",
+        "diagnostic_original_consumer_and_serialization_seconds",
+        "diagnostic_contract_root_pair_and_reload_checks_seconds",
+        "diagnostic_optional_factor_sidecar_seconds",
+        "nested_construction___select_covet_expression",
+        "nested_construction__batch_knn",
+        "nested_construction__calculate_covariance_matrices",
+        "nested_construction__batch_matrix_sqrt",
+        "nested_graph__covet_sqrt_to_aot_features",
+        "nested_graph__build_aot_knn_graph",
+        "nested_graph___remap_subset_graph_to_original",
+        "nested_graph___save_aot_neighbor_index_matrix",
+        "nested_equality_rule___select_covet_expression",
+        "nested_equality_rule__batch_knn",
+        "nested_equality_rule___remap_subset_graph_to_original",
+        "nested_equality_rule___save_aot_neighbor_index_matrix",
+        "array_covariance_bytes",
+        "array_root_bytes",
+        "array_feature_work_array_bytes",
+        "array_feature_shape",
+        "array_zero_groups_bytes",
+        "array_unique_live_ref_and_representation_numpy_bytes_after_graph",
+        "representation_bytes",
+        "estimated_host_bytes",
+        "estimated_cuda_bytes",
+        "estimate_seconds_central",
+        "estimate_seconds_upper",
+        "original_analysis_available",
+        "original_qualified_compatibility",
+        "original_consumer_rows_exactly_equal",
+        "original_consumer_rows_differ",
+        "original_numerical_graph_compatibility",
+        "original_reference_contract_passed",
+        "original_fixed_sample_selection_identical",
+        "original_saved_consumer_replay_passed",
+        "original_neighbor_metadata_passed",
+        "original_sidecar_exact_access_passed",
+        "original_worker_graph_roundtrip_passed",
+        "original_baseline_validation_passed",
+        "original_baseline_tag",
+        "original_support_symmetric_difference",
+        "original_graph_max_tolerance_ratio",
+        "original_pair_max_tolerance_ratio",
+        "original_root_max_relative_error",
+        "original_meaningful_boundary_substitutions",
+        "certified_analysis_available",
+        "certified_qualified_compatibility",
+        "certified_consumer_rows_exactly_equal",
+        "certified_consumer_rows_differ",
+        "certified_numerical_graph_compatibility",
+        "certified_reference_contract_passed",
+        "certified_fixed_sample_selection_identical",
+        "certified_saved_consumer_replay_passed",
+        "certified_neighbor_metadata_passed",
+        "certified_sidecar_exact_access_passed",
+        "certified_worker_graph_roundtrip_passed",
+        "certified_baseline_validation_passed",
+        "certified_baseline_tag",
+        "certified_support_symmetric_difference",
+        "certified_graph_max_tolerance_ratio",
+        "certified_pair_max_tolerance_ratio",
+        "certified_root_max_relative_error",
+        "certified_meaningful_boundary_substitutions",
+        "timing_exclusion_reason",
+        "timing_eligible_for_comparison",
+        "array_factor_bytes",
+        "array_mean_bytes",
+        "array_stable_pair_evaluations",
+        "array_largest_cross_product_elements",
+        "array_factor_device_bytes",
+        "array_search_dtype",
+        "array_query_chunk",
+        "array_database_chunk",
+        "array_search",
+        "compact_construction_reference_gene_selection_seconds",
+        "compact_construction_spatial_neighbors_seconds",
+        "compact_construction_shared_statistics_seconds",
+        "compact_construction_factor_construction_seconds",
+        "compact_graph_exhaustive_search_seconds",
+        "compact_graph_graph_remap_metadata_seconds"
+      ],
+      "rows": 14,
+      "source_or_status_problems": [],
+      "statuses": {
+        "complete": 13,
+        "interrupted_with_system_suspend": 1
+      }
+    },
+    "second_input_compatibility.csv": {
+      "columns": [
+        "config_id",
+        "tag",
+        "baseline_tag",
+        "policy",
+        "family",
+        "device",
+        "repeat",
+        "n",
+        "g",
+        "k_spatial",
+        "k_env",
+        "k_top",
+        "status",
+        "worker_status",
+        "reference_ids_identical",
+        "gene_ids_identical",
+        "cell_ids_identical",
+        "source_rows_identical",
+        "spatial_neighbor_ids_identical",
+        "zero_groups_identical",
+        "mean_max_absolute_difference",
+        "ridge_absolute_difference",
+        "reference_contract_passed",
+        "fixed_sample_selection_identical",
+        "root_sample_count",
+        "root_max_relative_error",
+        "float64_root_gate_applied",
+        "pair_count",
+        "pair_max_absolute_error",
+        "pair_max_tolerance_ratio",
+        "pair_precision_bound",
+        "sidecar_present",
+        "sidecar_exact_access_passed",
+        "graph_shape_ok",
+        "nnz_including_zeros",
+        "stored_zero_edges",
+        "every_row_has_k_stored_edges",
+        "self_edges",
+        "finite_nonnegative_weights",
+        "support_symmetric_difference",
+        "exact_support_equal_baseline",
+        "edge_recall_vs_baseline",
+        "matched_weight_max_absolute_difference",
+        "matched_weight_max_combined_bound_ratio",
+        "graph_max_absolute_error_vs_svd",
+        "graph_max_tolerance_ratio",
+        "meaningful_boundary_substitutions",
+        "weak_components",
+        "consumer_error",
+        "baseline_consumer_error",
+        "consumer_rows_differ",
+        "consumer_rows_exactly_equal",
+        "saved_consumer_replay_passed",
+        "neighbor_metadata_passed",
+        "frozen_observed_ids_identical",
+        "worker_graph_roundtrip_passed",
+        "baseline_is_released_reference",
+        "shared_rule_changes_only_certified_weights",
+        "numerical_graph_compatibility",
+        "qualified_compatibility",
+        "baseline_validation_passed",
+        "source_file",
+        "analysis_available",
+        "evidence",
+        "estimated_single_covariance_bytes"
+      ],
+      "rows": 29
+    },
+    "discrepancies.csv": {
+      "columns": [
+        "config_id",
+        "tag",
+        "baseline_tag",
+        "policy",
+        "kind",
+        "classification",
+        "query_id",
+        "query_cell_id",
+        "query_source_row",
+        "neighbor_id",
+        "neighbor_cell_id",
+        "baseline_stored",
+        "method_stored",
+        "baseline_weight",
+        "method_weight",
+        "baseline_selected",
+        "method_selected",
+        "independent_distance",
+        "exact_cutoff_distance",
+        "fixed_error_bound",
+        "certificate_equal",
+        "evidence",
+        "source_file",
+        "original_classification",
+        "original_evidence",
+        "refined_classification",
+        "consumer_refinement_available",
+        "consumer_discrepancy_type",
+        "baseline_rank",
+        "method_rank",
+        "is_membership_disagreement",
+        "is_order_change",
+        "is_unchanged_context",
+        "refinement_rationale",
+        "refinement_source_file"
+      ],
+      "rows": 780,
+      "classifications": {
+        "Distance-equivalent cutoff tie": 392,
+        "Zero-edge behavior": 208,
+        "Context: unchanged neighbor in reordered row": 108,
+        "Distance-equivalent rank-order tie": 72
+      }
+    }
+  },
+  "protocol_lock_checks": {
+    "SECOND_INPUT_PROTOCOL.md": true,
+    "SCALING_PROTOCOL.md": true,
+    "settings/configurations.json": true,
+    "settings/job_plan.json": true,
+    "settings/resource_estimates.csv": true,
+    "settings/resource_exclusions.json": true,
+    "scripts/benchmark_worker.py": true,
+    "scripts/analyze_outputs.py": true,
+    "scripts/prepare_new_inputs.py": true,
+    "scripts/record_phase_environment.py": true
+  },
+  "independent_audit_coverage": {
+    "xn0512_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn1024_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k06": {
+      "covered": true,
+      "result_records": 21,
+      "audited_artifact_sets": 21,
+      "artifact_failures": 0
+    },
+    "xn4096_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn8192_g128_k06": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g064_k06": {
+      "covered": true,
+      "result_records": 27,
+      "audited_artifact_sets": 27,
+      "artifact_failures": 0
+    },
+    "xn2048_g243_k06": {
+      "covered": true,
+      "result_records": 27,
+      "audited_artifact_sets": 27,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k12": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k24": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "xn2048_g128_k48": {
+      "covered": true,
+      "result_records": 18,
+      "audited_artifact_sets": 18,
+      "artifact_failures": 0
+    },
+    "second_xenium_g064": {
+      "covered": true,
+      "result_records": 5,
+      "audited_artifact_sets": 5,
+      "artifact_failures": 0
+    },
+    "second_merfish_g254": {
+      "covered": true,
+      "result_records": 8,
+      "audited_artifact_sets": 8,
+      "artifact_failures": 0
+    }
+  },
+  "aggregate_audit_join_errors": [],
+  "audit_identity_scope": "Small result JSON files are rehashed; complete graph/contract/index artifact hashes are reused from the independent audits, with presence and exact coverage checked here.",
+  "preservation_scope_counts": {
+    "integration_payload_checks": 679,
+    "stabilization_inventory_checks": 31,
+    "inherited_src_checks": 9,
+    "pinned_prism_checks": 13
+  },
+  "preservation_checks": [
+    {
+      "scope": "integration_payload_checks",
+      "path": "AMENDMENTS.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "CODEX_Verification_Prompt.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "COMMANDS.ps1",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "data/fixture_manifest.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "data/metadata.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "data/X.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "example_output/aot_distances.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "example_output/consumer_global_neighbors.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "example_output/summary.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/audit_sparse_indexing/audit_timed_outputs.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/audit_sparse_indexing/timed_output_audit.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/audit_sparse_indexing/timed_output_audit.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/benchmark_certified.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/certified_packed_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/certified_packed_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/certified_packed_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/certified_packed_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/certified_timing_suite.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "failures/certified_reporting_error/make_certified_worker.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/complete_costs_certified_zero.png",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/complete_costs_certified_zero.svg",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/complete_costs_original.png",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/complete_costs_original.svg",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/peak_memory.png",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/peak_memory.svg",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/zero_consumer_disagreement.png",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "figures/zero_consumer_disagreement.svg",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "INTEGRATION_PROTOCOL.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g254_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g254_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g254_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g64_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g64_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_factor64_g64_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g254_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g254_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g254_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g64_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g64_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_packed_g64_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_timing_suite.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/certified_zero_validation.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/contract_stress.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/environment_export.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g254_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g254_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g254_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g64_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g64_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor32_g64_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g254_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g254_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g254_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g64_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g64_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/factor64_g64_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/integrated_example.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g254_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g254_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g254_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g64_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g64_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/native_full_g64_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g254_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g254_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g254_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g64_cuda_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g64_cuda_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_g64_cuda_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_sklearn_g254_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_sklearn_g254_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_sklearn_g254_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_sklearn_g64_cpu_r0.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_sklearn_g64_cpu_r1.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/packed_sklearn_g64_cpu_r2.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/real_section_validation.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/released_workflow_smoke.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/summary.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/symmetry_api.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/timed_output_audit.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "logs/timing_suite.log",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "PORTABLE_OMISSIONS.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "PRISM_INTEGRATION_DECISION.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "README.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "requirements.integration.txt",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/allocation_inventory.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_dense_validation_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_dense_validation_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_dense_validation_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_dense_validation_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor32_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor32_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor32_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor32_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor64_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor64_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor64_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_factor64_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_native_full_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_native_full_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_native_full_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_native_full_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_packed_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_packed_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_packed_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g254_packed_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_dense_validation_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_dense_validation_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_dense_validation_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_dense_validation_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor32_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor32_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor32_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor32_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor64_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor64_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor64_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_factor64_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_native_full_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_native_full_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_native_full_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_native_full_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_packed_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_packed_cpu_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_packed_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/g64_packed_cuda0_consumer.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/groups_g254.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/groups_g64.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero/validation.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/certified_zero_compatibility.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/claim_to_evidence.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/all_edge_reference.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/contract.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/dense_validation_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor32_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/factor64_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/independent_pairs.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/metadata.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/native_full_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/oracle.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g254/packed_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/all_edge_reference.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/contract.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/dense_validation_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor32_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/factor64_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/independent_pairs.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/metadata.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/native_full_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/oracle.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cpu.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cpu_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cpu_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cpu_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cuda0.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cuda0_consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cuda0_sym_average.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compat_g64/packed_cuda0_sym_max.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/compatibility_gate.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/consumer_disagreements.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/complete_section_source_missing_uns_priority_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/complete_section_source_missing_uns_priority_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/constant_zero_distance_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/constant_zero_distance_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/contracts.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/duplicate_covariance_and_spatial_ties_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/duplicate_covariance_and_spatial_ties_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/missing_reference_model/factors.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/missing_reference_model/mean.npy",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/missing_reference_model/metadata.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/random_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/random_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/sparse_log_layer_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/sparse_log_layer_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/undersized_batch_fallback_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/undersized_batch_fallback_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/use_obsm_selection_factor64.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress/use_obsm_selection_native.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/contract_stress_complete.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/decision.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/final_consistency.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/graph_compatibility.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/numerical_compatibility.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/paired_cost_ratios.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/preservation_final.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/reference_contract.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/reusable_artifact_bytes.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/sidecar_compatibility.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/stage_time_summary.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/stage_times_all_runs.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/symmetry_api.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/task_cost_summary.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/task_costs_all_runs.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/timed_graph_audit.csv",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "results/timed_graph_audit.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g254_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_factor64_g64_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g254_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_packed_g64_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_timing_suite_complete.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/certified_zero_validation.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/contract_stress.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g254_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor32_g64_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g254_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/factor64_g64_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/integrated_example.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g254_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/native_full_g64_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g254_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_g64_cuda_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g254_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r0/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r0/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r0/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r0.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r1/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r1/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r1/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r1.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r2/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r2/indices.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r2/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/packed_sklearn_g64_cpu_r2.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/real_section_validation.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/released_workflow_smoke/consumer.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/released_workflow_smoke/graph.npz",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/released_workflow_smoke/result.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/released_workflow_smoke.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/symmetry_api.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/timed_output_audit.process.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "runs/timing_suite_complete.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/audit_timed_outputs.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/baseline_smoke.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/benchmark.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/benchmark_certified.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/check_preservation.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/common.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/example_integrated_workflow.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/final_consistency.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/keep_verification_awake.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/make_certified_worker.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/package_evidence.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/plot_zero_disagreement.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/prepare_fixture.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/prepare_replay.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/record_environment.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/run_certified_timings.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/run_guarded.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/run_timings.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/setup_phase.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/summarize_results.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/validate_api_branches.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/validate_contracts.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/validate_real.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/validate_zero_contract.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "scripts/write_decision.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "SOURCE_CONTRACT.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/certified_worker_derivation.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/environment.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/implementation_hashes.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/commit.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/LICENSE",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/manifest.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/__init__.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/applications.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/core.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/gat_conv.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/models.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/preprocess.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/prior.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/training.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/PRISM/validation.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/pyproject.toml",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/README.md",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/requirements.txt",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/tree.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/Tutorial2_1.ipynb",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/prism/Tutorial2_1_code.py.txt",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/source_checks.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "sources/verification_preservation_start.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/covet_compact/__init__.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/covet_compact/__main__.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/covet_compact/compat.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/covet_compact/core.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/covet_compact/cuda.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/covet_compact/search.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/prism_compact_adapter.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/prism_compact_io.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "src/prism_zero_contract.py",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "START.json",
+      "matches": true
+    },
+    {
+      "scope": "integration_payload_checks",
+      "path": "WORK_LOG.md",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "REPRODUCIBILITY.md",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "ZERO_DISTANCE_CONTRACT.md",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "NEXT_STEPS.md",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "tests/conftest.py",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "tests/test_zero_distance_contract.py",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "scripts/record_stabilization_manifest.py",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "baseline_snapshot.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "environment_manifest.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "requirements.current.freeze.txt",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "START.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/baseline_checks.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/stabilization_history.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/zero_regression_history.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/zero_regression_initial_junit.xml",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/zero_regression_initial_report.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/zero_regression_junit.xml",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "results/zero_regression_report.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "logs/baseline_capture.log",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "logs/stabilization_example.log",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "logs/zero_regression_initial_pytest.log",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "logs/zero_regression_pytest.log",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "runs/stabilization_example.process.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/aot_distances.npz",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/consumer_global_neighbors.npy",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/reference/contract.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/reference/contract.npz",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/reference/model/factors.npy",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/reference/model/mean.npy",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/reference/model/metadata.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "example_output/summary.json",
+      "matches": true
+    },
+    {
+      "scope": "stabilization_inventory_checks",
+      "path": "README.md",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/prism_compact_adapter.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/prism_compact_io.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/prism_zero_contract.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/covet_compact/compat.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/covet_compact/core.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/covet_compact/cuda.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/covet_compact/search.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/covet_compact/__init__.py",
+      "matches": true
+    },
+    {
+      "scope": "inherited_src_checks",
+      "path": "src/covet_compact/__main__.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "LICENSE",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/__init__.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/applications.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/core.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/gat_conv.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/models.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/preprocess.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/prior.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/training.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "PRISM/validation.py",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "README.md",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "pyproject.toml",
+      "matches": true
+    },
+    {
+      "scope": "pinned_prism_checks",
+      "path": "requirements.txt",
+      "matches": true
+    }
+  ],
+  "local_links": [
+    {
+      "document": "README.md",
+      "target": "../stabilization_2026-10-05/README.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "UPDATED_PROJECT_SUMMARY.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "SECOND_INPUT_VALIDATION.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "SECOND_INPUT_PROTOCOL.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "SCALING_PROTOCOL.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "settings/configurations.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "settings/job_plan.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "settings/resource_estimates.csv",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "settings/protocol_lock.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "environment_manifest.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "results/phase_completion_latest.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "scripts/verify_phase_completion.py",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "RESULT_DATA_DICTIONARY.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "scaling_runs.csv",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "scaling_summary.csv",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "second_input_compatibility.csv",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "discrepancies.csv",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "RESULT_DATA_DICTIONARY.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "results/scaling_interpretation.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "results/final_reporting_checks.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "SECOND_INPUT_PROTOCOL.md",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "settings/configurations.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "settings/job_plan.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "sources/preservation_start.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "environment_manifest.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "data/xenium_scaling/input_manifest.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "data/second_input/input_manifest.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/execution_second_20261005T220120495234Z.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/analysis_scope_second_xenium_g064.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/analysis_scope_second_merfish_g254.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "runs/second_xenium_g064__factor64__cpu__r0.process.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/execution_fallback_20261005T220428631685Z.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "AMENDMENTS_NEW.md",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/analysis_second_xenium_g064.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/compatibility_second_xenium_g064.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/discrepancies_second_xenium_g064.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/consumer_discrepancy_details.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/consumer_record_refinements.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/consumer_refinement_summary.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "AMENDMENTS_NEW.md",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/analysis_second_merfish_g254.json",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/compatibility_second_merfish_g254.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "results/discrepancies_second_merfish_g254.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "RESULT_DATA_DICTIONARY.md",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "scaling_summary.csv",
+      "exists": true
+    },
+    {
+      "document": "SECOND_INPUT_VALIDATION.md",
+      "target": "UPDATED_PROJECT_SUMMARY.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/phase_completion_latest.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "../prism_integration/PRISM_INTEGRATION_DECISION.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "../stabilization_2026-10-05/results/zero_regression_report.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "SECOND_INPUT_VALIDATION.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "sources/preservation_start.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/phase_completion_latest.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "scripts/verify_phase_completion.py",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "AMENDMENTS_NEW.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "data/second_input/input_manifest.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "data/xenium_scaling/input_manifest.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "second_input_compatibility.csv",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "SECOND_INPUT_VALIDATION.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "SECOND_INPUT_VALIDATION.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "SCALING_PROTOCOL.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "scaling_runs.csv",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "scaling_summary.csv",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/scaling_interpretation.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/scaling_interpretation.txt",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/final_reporting_checks.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "scaling_compatibility.csv",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "discrepancies.csv",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/consumer_discrepancy_details.csv",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "RESULT_DATA_DICTIONARY.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "../stabilization_2026-10-05/ZERO_DISTANCE_CONTRACT.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "../stabilization_2026-10-05/NEXT_STEPS.md",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "results/phase_completion_latest.json",
+      "exists": true
+    },
+    {
+      "document": "UPDATED_PROJECT_SUMMARY.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "SECOND_INPUT_PROTOCOL.md",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "SCALING_PROTOCOL.md",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "settings/configurations.json",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "settings/job_plan.json",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "scripts/analyze_outputs.py",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "results/aggregate_csv_schema.json",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "AMENDMENTS_NEW.md",
+      "exists": true
+    },
+    {
+      "document": "RESULT_DATA_DICTIONARY.md",
+      "target": "AMENDMENTS_NEW.md",
+      "exists": true
+    }
+  ],
+  "current_handoff_and_source_inventory": [
+    {
+      "path": "AMENDMENTS.md",
+      "bytes": 2646,
+      "sha256": "f222c541d427352298a2b8cc2a1e47b5969a0503f3b5d33960ac3892d30c2a4e"
+    },
+    {
+      "path": "AMENDMENTS_NEW.md",
+      "bytes": 7188,
+      "sha256": "f27be2fc777c7e25a5376067d42533a2d05bf1c0a042da80f2087fcc70439b72"
+    },
+    {
+      "path": "CODEX_EXECUTION_REQUEST.txt",
+      "bytes": 9708,
+      "sha256": "a964168edcfb70ed7acb09083baf45dcc08efc886b4a1d6c2e4e6e7673801119"
+    },
+    {
+      "path": "INTEGRATION_PROTOCOL.md",
+      "bytes": 10009,
+      "sha256": "ad64dded50a586fdc3345b43ab00ea8ae9f19b13effd795beb6cef03073129b8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4230,
+      "sha256": "e2d4c2cb5e1c4ee9a55b2839dfa831915b5545966294cc1765ef367fcfcf2036"
+    },
+    {
+      "path": "RESULT_DATA_DICTIONARY.md",
+      "bytes": 37103,
+      "sha256": "c6408bd895bd290b863f83f55473c67b99cdd7a3915abcef2d510f54f17630e3"
+    },
+    {
+      "path": "SCALING_PROTOCOL.md",
+      "bytes": 6670,
+      "sha256": "5c250e0ecc0e2aa599705b4fdd12f2c2ae10c69ed422f8668674573396d5ad63"
+    },
+    {
+      "path": "SECOND_INPUT_PROTOCOL.md",
+      "bytes": 7546,
+      "sha256": "c5d642c26bc5a01139dfee354872440af1fdd54870f5ccca648de95adc772ccf"
+    },
+    {
+      "path": "SECOND_INPUT_VALIDATION.md",
+      "bytes": 16817,
+      "sha256": "e9102717774e3c9c9c2c55c2621c6fa6dfaef6d5e66223905f06bbaacfd1dfcc"
+    },
+    {
+      "path": "SOURCE_CONTRACT.md",
+      "bytes": 5901,
+      "sha256": "446084a9bb81819292e06a2c7056e527988f199c0ec1b917559c47e8695247f2"
+    },
+    {
+      "path": "UPDATED_PROJECT_SUMMARY.md",
+      "bytes": 20827,
+      "sha256": "6f3a66fa590298d319a125a38d923d5f3af3c29cee22927fab8c4c020f7e2414"
+    },
+    {
+      "path": "WORK_LOG.md",
+      "bytes": 4656,
+      "sha256": "23ba43ca65350d677e41ea71994b1340e7345a7f50a807e8c0413120e1dc9197"
+    },
+    {
+      "path": "consumer_discrepancy_details.csv",
+      "bytes": 421573,
+      "sha256": "e810d69f8ee0ccff62bb2989fd74b1d530363e3a0b90eedb23e7a1ed89c35e8e"
+    },
+    {
+      "path": "consumer_record_refinements.csv",
+      "bytes": 165344,
+      "sha256": "df5cb6cc85252d2d1b6c3f7d51315581244e4a04200cb81314a7928e15a00546"
+    },
+    {
+      "path": "data/X.npy",
+      "bytes": 4832224,
+      "sha256": "2d1156051aa15a7e9b9ec24bac1a2301842cf8e07e4b14f64c8fbd87afc091f0"
+    },
+    {
+      "path": "data/fixture_manifest.json",
+      "bytes": 70003,
+      "sha256": "b7901ca2ce8d45f4f1f0f4f5062a8f94cdcedacf8096e9010a49d49ee3d404dc"
+    },
+    {
+      "path": "data/metadata.npz",
+      "bytes": 46938,
+      "sha256": "5ca0dfee678ddf088a3bd5c43bca03259ce1951d3f4012a555defb70b752d5cc"
+    },
+    {
+      "path": "data/second_input/X.npy",
+      "bytes": 10637648,
+      "sha256": "f6c232cd94333f17e70eb85194c75d79b3b7c146aa3a96f996b36b063a35b812"
+    },
+    {
+      "path": "data/second_input/input_manifest.json",
+      "bytes": 7243,
+      "sha256": "972c3c7a9ea914920db3e9d9aa1572304d893c6f22addbac43ea7e33cdc106ae"
+    },
+    {
+      "path": "data/second_input/metadata.npz",
+      "bytes": 111961,
+      "sha256": "2f926c0fb5a902a5789a938765f6dae54c43d586575627595a1d36d035da306a"
+    },
+    {
+      "path": "data/second_input/observed_ids.npy",
+      "bytes": 37904,
+      "sha256": "9c715def5fd8eb978b7c31d118ed745cfc746d275aa228c9ec2142dd2ded069c"
+    },
+    {
+      "path": "data/xenium_scaling/X.npy",
+      "bytes": 72056432,
+      "sha256": "5c7bb78621341e296a74d495277c48f581bb1879bca75fc9ca8e79731a181093"
+    },
+    {
+      "path": "data/xenium_scaling/input_manifest.json",
+      "bytes": 8797,
+      "sha256": "b0c443dca2866e84618af80f4e8901b0ac155dc4aaa247e9db891ee8b4bdc85c"
+    },
+    {
+      "path": "data/xenium_scaling/metadata.npz",
+      "bytes": 1073037,
+      "sha256": "0c74bbdc8648cd73e940bc829e2f0308b012d433635fe698c34f4c354ae5f686"
+    },
+    {
+      "path": "data/xenium_scaling/selection_manifest.json",
+      "bytes": 3247,
+      "sha256": "c31d974e975f528e955e8dd535291d03ee5c63d1854dcedec65a54d187d0082f"
+    },
+    {
+      "path": "data/xenium_scaling/selections.npz",
+      "bytes": 312682,
+      "sha256": "0a79bb7d02ac2f3b2d06928c253014763cf10f543c45eacf38dbea15db10dc69"
+    },
+    {
+      "path": "discrepancies.csv",
+      "bytes": 603249,
+      "sha256": "12f597d5c65b3fab2000043b4282cd6376220b29c90b5a9001fc57897a354e3b"
+    },
+    {
+      "path": "requirements.integration.txt",
+      "bytes": 175,
+      "sha256": "7222fb8411d59ef3f808fd9d7ad6ced3f8fe88768862b6e05f7ca324fad3e8bb"
+    },
+    {
+      "path": "requirements.phase.freeze.txt",
+      "bytes": 1493,
+      "sha256": "bdbbf635c3b01b87f152a448ff3f67076a8a520c8b0ec6a25e49c5cf1f69de20"
+    },
+    {
+      "path": "scaling_attempts.csv",
+      "bytes": 29674,
+      "sha256": "93210f4748a8344fd48585d645b53fe40e4f3be0a3cc17b18fb2a4c6fe6699d8"
+    },
+    {
+      "path": "scaling_compatibility.csv",
+      "bytes": 204702,
+      "sha256": "32131a84bc7ec0d275754827b238492af1f9f3b827aa52237745afcd95bd6557"
+    },
+    {
+      "path": "scaling_runs.csv",
+      "bytes": 531009,
+      "sha256": "f5f1a228b6625e1aad6a765cf52ebf979e3b1cc3dbc4f24464c4db0ff698f96a"
+    },
+    {
+      "path": "scaling_summary.csv",
+      "bytes": 226065,
+      "sha256": "b7768ac4ab73560b5d6cfd92a944272bd92172b9067cd080cf99fcab952ff07a"
+    },
+    {
+      "path": "scripts/analyze_outputs.py",
+      "bytes": 37424,
+      "sha256": "3108e0bd6d01bd95484a2b7d69ea44b32f6312d489f2f12b418d7f3a542d3601"
+    },
+    {
+      "path": "scripts/audit_timed_outputs.py",
+      "bytes": 5143,
+      "sha256": "6c236440f98ca0da0123a01f494e7916f2626e47699d0708e63de9102c65c5fe"
+    },
+    {
+      "path": "scripts/baseline_smoke.py",
+      "bytes": 1810,
+      "sha256": "c9737e3d2d09993601b605a696ad05fcfe7909e1f6f1578f1b2bec9d8bc7d336"
+    },
+    {
+      "path": "scripts/benchmark.py",
+      "bytes": 6738,
+      "sha256": "7d29469feb499b0f54ce38a8099b7760d74e2a2954ccc2be41a9f76b2d70a371"
+    },
+    {
+      "path": "scripts/benchmark_certified.py",
+      "bytes": 7451,
+      "sha256": "c5792cbf895d4b8bd3db9a17520ca8bf5a880a49b29b0669486e1f41da7ed0c9"
+    },
+    {
+      "path": "scripts/benchmark_worker.py",
+      "bytes": 23076,
+      "sha256": "51386ae889f8d5948bd66a2779230fae56cbb379c60bf74edb686a03504f39f6"
+    },
+    {
+      "path": "scripts/check_preservation.py",
+      "bytes": 1666,
+      "sha256": "1ffc4b189bb085b9a0c629f01c226efedd94eccfa43cffe12cfd1cd66928d76f"
+    },
+    {
+      "path": "scripts/common.py",
+      "bytes": 1285,
+      "sha256": "aa23498854a90d1ec113b8972433d2bcbf22e026704b0cbe3893a486eedd77e9"
+    },
+    {
+      "path": "scripts/describe_scaling_results.py",
+      "bytes": 14607,
+      "sha256": "14c885b9ce210ee414bdc6802942755ad08a508aec7800dea58bbd352fdebba8"
+    },
+    {
+      "path": "scripts/example_integrated_workflow.py",
+      "bytes": 2378,
+      "sha256": "1e124776282b0f0554738d4814153c1018004544970901896395680293bbaa78"
+    },
+    {
+      "path": "scripts/final_consistency.py",
+      "bytes": 2795,
+      "sha256": "2b27b8e415aaee3a97bc8667dd0d0005c06013639a9218b319ba0663d6c62a74"
+    },
+    {
+      "path": "scripts/keep_verification_awake.py",
+      "bytes": 1128,
+      "sha256": "35c9fb46e188ded4b7cbeaa70bd7ff2857f80e89277ed9cee03d56d2e01cefe5"
+    },
+    {
+      "path": "scripts/make_certified_worker.py",
+      "bytes": 1993,
+      "sha256": "25cf68eae5fc24b39eb717aa5bd470e8a71f35ba31a3c5a58316f8a6a01ad384"
+    },
+    {
+      "path": "scripts/package_evidence.py",
+      "bytes": 3062,
+      "sha256": "faebfb3d9ade96440048a40265eb06f32b6cb6c75d2b6e13f453ff182797a1ef"
+    },
+    {
+      "path": "scripts/plot_zero_disagreement.py",
+      "bytes": 1893,
+      "sha256": "12a417f27a91b01ea285a6c6a1612a6a4a60b6f77a26d05b7dfcb5126698cfe9"
+    },
+    {
+      "path": "scripts/prepare_execution_replay.py",
+      "bytes": 999,
+      "sha256": "af699f05a5539a2d441c38dab238e4f05067cde611570b8caa3023354a90f3b7"
+    },
+    {
+      "path": "scripts/prepare_fixture.py",
+      "bytes": 2085,
+      "sha256": "dfd6e64826e47dff548b9e29700500aa905f4ce21c5d40c7f5dd4ac6898cff3c"
+    },
+    {
+      "path": "scripts/prepare_new_inputs.py",
+      "bytes": 21989,
+      "sha256": "b211bbee6381905fe3824cf88697e0694dfde237bb7ba58a992037772a2ab4f0"
+    },
+    {
+      "path": "scripts/prepare_replay.py",
+      "bytes": 1456,
+      "sha256": "82f96723f2b474550919470675e0b6f4fb942dea0201e2ae3dd4cce98405f1d7"
+    },
+    {
+      "path": "scripts/record_analysis_scope.py",
+      "bytes": 10360,
+      "sha256": "7bb39819dcb38bc3c0f86217e0b9054be093a69902bbe07e90a47d24a47c427a"
+    },
+    {
+      "path": "scripts/record_environment.py",
+      "bytes": 1602,
+      "sha256": "77e5a8e3aa4caa1e4c0256340d9bce6197e408b3ca2d739a1a1fba30edbef9b6"
+    },
+    {
+      "path": "scripts/record_phase_environment.py",
+      "bytes": 12358,
+      "sha256": "79a5a86de4bd44969a07295d2cab123b742320390588b1e9d5c88f7ae9bad127"
+    },
+    {
+      "path": "scripts/refine_consumer_records.py",
+      "bytes": 14524,
+      "sha256": "66f3335c927654268e21ba8b77b56986234b3c1d379b7b2c897c705ccfcbed19"
+    },
+    {
+      "path": "scripts/run_analyses.py",
+      "bytes": 2602,
+      "sha256": "3f9a3c73079bb646310db08adc2a54879ad6ee355d9ffd6f4639385d379dd812"
+    },
+    {
+      "path": "scripts/run_certified_timings.py",
+      "bytes": 951,
+      "sha256": "6e14480e6d37e4d5287f0270715fbe5d1e96b259eeabe015cd5501e655050523"
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "bytes": 4438,
+      "sha256": "062a22288dbef4f997a9ae48c60d6262c418d7cf70e133c28dc41047cd5d484c"
+    },
+    {
+      "path": "scripts/run_guarded.py",
+      "bytes": 5421,
+      "sha256": "3fa76ea40e4aaef5bb1154fc16ad520027b060248146de60002512f2395c3e5e"
+    },
+    {
+      "path": "scripts/run_timings.py",
+      "bytes": 1210,
+      "sha256": "474094b8a8756dfe330321cd19e64489ee2c3af1819faf527d92ef2474f508d7"
+    },
+    {
+      "path": "scripts/setup_phase.py",
+      "bytes": 3962,
+      "sha256": "aa9006daa37b0d6f18aa6aed063aeb1282bc676a29b7dee1f03c99dbf5374112"
+    },
+    {
+      "path": "scripts/summarize_new_results.py",
+      "bytes": 34059,
+      "sha256": "d7cc223a84dadc5675fd5469f17f6f3a20131a72972f933033f43c133eeab548"
+    },
+    {
+      "path": "scripts/summarize_results.py",
+      "bytes": 6989,
+      "sha256": "252270c22cfaff6d338c43c311cdd2b3222dceae2d527239a84165b7df44967b"
+    },
+    {
+      "path": "scripts/validate_api_branches.py",
+      "bytes": 1731,
+      "sha256": "24a1be415534f7798ebcc43d0d649213516c4e7846c17bf3110dbb78ec5552d9"
+    },
+    {
+      "path": "scripts/validate_contracts.py",
+      "bytes": 6986,
+      "sha256": "0ea6fb5b3ad9fb6f456cb053d2cca240ab32271e0b5ac8fbca1e45795d1f8c3f"
+    },
+    {
+      "path": "scripts/validate_real.py",
+      "bytes": 10647,
+      "sha256": "9b6852b985782aba060b210307ef5c2df13c031e24fb31e83ef506c11e4c8bf4"
+    },
+    {
+      "path": "scripts/validate_zero_contract.py",
+      "bytes": 6943,
+      "sha256": "683f73072d71792bc1db138ad41435e437434baa202501b0c66eaf695427e874"
+    },
+    {
+      "path": "scripts/verify_phase_completion.py",
+      "bytes": 18516,
+      "sha256": "930e081b23678bfa13c71a7ccef5bd4cf093d613f4d37a2025db049beb92c5d5"
+    },
+    {
+      "path": "scripts/write_decision.py",
+      "bytes": 18405,
+      "sha256": "a3419f8c3b1294ced39564257d771b491bd937ab4ad6570d6166eb8e20d9d351"
+    },
+    {
+      "path": "second_input_compatibility.csv",
+      "bytes": 16351,
+      "sha256": "f76c89311c965925dd31e85c9fbd1c63e55ab7bb8c322c196c3ec9634fc1cc3c"
+    },
+    {
+      "path": "second_input_runs.csv",
+      "bytes": 41268,
+      "sha256": "d08ab55f6226840cf5eee9b805de38bd6b3bb402bbe9ed4952ee6c74380c9e4f"
+    },
+    {
+      "path": "settings/configurations.json",
+      "bytes": 30676,
+      "sha256": "1c55344f7ce5916c06102ec28d6962dbe66525a0cfc887aaec97c9c07b37e6ad"
+    },
+    {
+      "path": "settings/job_plan.json",
+      "bytes": 43469,
+      "sha256": "4b947c55b0ebfca86c5c25111fcd179df5bed1a860e0fccf859d79f27e806c51"
+    },
+    {
+      "path": "settings/protocol_lock.json",
+      "bytes": 1526,
+      "sha256": "0ad7ecc006edddde8f5568a176edcb4469377c224b4cd4cf98c4fb14dab4a104"
+    },
+    {
+      "path": "settings/resource_estimates.csv",
+      "bytes": 24536,
+      "sha256": "1b95f6a4c7d28a54198e6565b8de36ca047449a698fc0a9ff14ec5555d6e977b"
+    },
+    {
+      "path": "settings/resource_exclusions.json",
+      "bytes": 383,
+      "sha256": "1183c2f0e5dc388402b8c9c7af2b38b1e75bbdbf6eb1042c867fb87be78b64ba"
+    },
+    {
+      "path": "settings/selections/merfish_genes_g254.npy",
+      "bytes": 2160,
+      "sha256": "319642fac7b4eef2752d0cdac77af48205388e05e8aa5565db0b6c98a756e7a7"
+    },
+    {
+      "path": "settings/selections/merfish_rows_n5235.npy",
+      "bytes": 42008,
+      "sha256": "26b32fa9270df852a7acfa033d9b1dba44a62c0735e68d9d46bfccb3959c713d"
+    },
+    {
+      "path": "settings/selections/second_merfish_g254_identities.npz",
+      "bytes": 28346,
+      "sha256": "b89dd4de42b87a95870f0782fbb400a2d7f4a2d324a473de8fda570da725004f"
+    },
+    {
+      "path": "settings/selections/second_merfish_g254_observed_ids.npy",
+      "bytes": 37904,
+      "sha256": "9c715def5fd8eb978b7c31d118ed745cfc746d275aa228c9ec2142dd2ded069c"
+    },
+    {
+      "path": "settings/selections/second_merfish_g254_pairs.npy",
+      "bytes": 32896,
+      "sha256": "10aea60498e41755a372336a3e97d7be57597cfc7c00512dbb49f5d6194f07ca"
+    },
+    {
+      "path": "settings/selections/second_merfish_g254_root_ids.npy",
+      "bytes": 400,
+      "sha256": "16a44bc93bbfe3192c67bb57a9d3c988e96eb4da39078aa842dfec9f03813e08"
+    },
+    {
+      "path": "settings/selections/second_xenium_g064_identities.npz",
+      "bytes": 269271,
+      "sha256": "28f985013e6d63ee2831ff112e153eebb991e1207f8cb7c33b594acb7b410ee2"
+    },
+    {
+      "path": "settings/selections/second_xenium_g064_observed_ids.npy",
+      "bytes": 533744,
+      "sha256": "41f9d62e9d9d7b764c69804a9d2f0cb8a88b453df49c397f540a417898ffd04f"
+    },
+    {
+      "path": "settings/selections/second_xenium_g064_pairs.npy",
+      "bytes": 32896,
+      "sha256": "537cd44ed890883e93d0dca1bcc19b3a4145c38e54b9924ddbcf69de6f110c12"
+    },
+    {
+      "path": "settings/selections/second_xenium_g064_root_ids.npy",
+      "bytes": 400,
+      "sha256": "417a41a6259a5ba65f1931a7afd1f881c17c5d9e24bdaa13a0b9f0cac0d93cd0"
+    },
+    {
+      "path": "settings/selections/xenium_genes_g064.npy",
+      "bytes": 640,
+      "sha256": "e59dc1dc4abcdbb6428e92a71180ae5aeb2747a990654bf1608a8a94ee96b5bd"
+    },
+    {
+      "path": "settings/selections/xenium_genes_g128.npy",
+      "bytes": 1152,
+      "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+    },
+    {
+      "path": "settings/selections/xenium_genes_g243.npy",
+      "bytes": 2072,
+      "sha256": "5a8ee00b14c464fbd4c2c49d2bcec79bb76e3b5667dcdb4543cbc8660c33fe0a"
+    },
+    {
+      "path": "settings/selections/xenium_rows_n1024.npy",
+      "bytes": 8320,
+      "sha256": "f84e1a84263be39b491464fca7a0a551114e75a2947fe7123bd43a144839f25c"
+    },
+    {
+      "path": "settings/selections/xenium_rows_n2048.npy",
+      "bytes": 16512,
+      "sha256": "1f3a62deb7d9cb5fbd6438c6162c9042378cb67bbc51b737725d0a084d444658"
+    },
+    {
+      "path": "settings/selections/xenium_rows_n4096.npy",
+      "bytes": 32896,
+      "sha256": "68bab33ccc6fceed7a1c7f468dd743330de353492332c2c458f86d43b2ec4b34"
+    },
+    {
+      "path": "settings/selections/xenium_rows_n512.npy",
+      "bytes": 4224,
+      "sha256": "951f16a456caebc1e4e6fee67b87750cec40ccaea6c8bb1a88cb641d8bb0a999"
+    },
+    {
+      "path": "settings/selections/xenium_rows_n74132.npy",
+      "bytes": 593184,
+      "sha256": "5979d5e87e4fa4e8ea88e3801587e0deac15795d68dabdc8a893e3187bf64a8f"
+    },
+    {
+      "path": "settings/selections/xenium_rows_n8192.npy",
+      "bytes": 65664,
+      "sha256": "a43d57990eab4a7fe7eb766be01cc1145d8c94c11462e5c9503eba8fd707503f"
+    },
+    {
+      "path": "settings/selections/xn0512_g128_k06_identities.npz",
+      "bytes": 4227,
+      "sha256": "3c726a679df2c5fb9c6576632e8040c562a7a42bfdabd260c4e8ee2ce8343f97"
+    },
+    {
+      "path": "settings/selections/xn0512_g128_k06_observed_ids.npy",
+      "bytes": 3784,
+      "sha256": "e4872fe0678ba57231fcc0143d920a4620ffc466595585f7d01ebae59af7e3ce"
+    },
+    {
+      "path": "settings/selections/xn0512_g128_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "ea1bc87f25dac499abd648296befbb991fba19a52bf6760e698c99ab9cfe31e7"
+    },
+    {
+      "path": "settings/selections/xn0512_g128_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "dd7ca2b97a6d7f4e8cdf0337b247e820fadc23303645e101e6ddf480583e56a0"
+    },
+    {
+      "path": "settings/selections/xn1024_g128_k06_identities.npz",
+      "bytes": 6534,
+      "sha256": "5c9dbd3ef6b73712cb926492346ac9e1a55dc85ba8a5f788e0a3a9fca88ebf2b"
+    },
+    {
+      "path": "settings/selections/xn1024_g128_k06_observed_ids.npy",
+      "bytes": 7512,
+      "sha256": "fd00c8fc9dcb671026aefb0d0651ab14cab3b5107566cb79a4235640de3a9ff3"
+    },
+    {
+      "path": "settings/selections/xn1024_g128_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "6208a4bfcd951ad7547bb0b315fc3698fcf9b66a6a8edf1cb632210c855ce02c"
+    },
+    {
+      "path": "settings/selections/xn1024_g128_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "b2234a42291dcf7183dd5870c6a8ec1f2950389a964167cf9501aa60f3378525"
+    },
+    {
+      "path": "settings/selections/xn2048_g064_k06_identities.npz",
+      "bytes": 10472,
+      "sha256": "6b24e0a36d0d2ffe19cd700412a24a629c0ad4849a70b93af5d8accb0b698ef3"
+    },
+    {
+      "path": "settings/selections/xn2048_g064_k06_observed_ids.npy",
+      "bytes": 14984,
+      "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+    },
+    {
+      "path": "settings/selections/xn2048_g064_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+    },
+    {
+      "path": "settings/selections/xn2048_g064_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k06_identities.npz",
+      "bytes": 10844,
+      "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k06_observed_ids.npy",
+      "bytes": 14984,
+      "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k12_identities.npz",
+      "bytes": 10844,
+      "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k12_observed_ids.npy",
+      "bytes": 14984,
+      "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k12_pairs.npy",
+      "bytes": 32896,
+      "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k12_root_ids.npy",
+      "bytes": 400,
+      "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k24_identities.npz",
+      "bytes": 10844,
+      "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k24_observed_ids.npy",
+      "bytes": 14984,
+      "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k24_pairs.npy",
+      "bytes": 32896,
+      "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k24_root_ids.npy",
+      "bytes": 400,
+      "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k48_identities.npz",
+      "bytes": 10844,
+      "sha256": "e6de36d0c0ebb395d04dc852297088b1e722fa536be21233d115a4d0ea445faa"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k48_observed_ids.npy",
+      "bytes": 14984,
+      "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k48_pairs.npy",
+      "bytes": 32896,
+      "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+    },
+    {
+      "path": "settings/selections/xn2048_g128_k48_root_ids.npy",
+      "bytes": 400,
+      "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+    },
+    {
+      "path": "settings/selections/xn2048_g243_k06_identities.npz",
+      "bytes": 11497,
+      "sha256": "6fcae51a8bae42142ec18cd4e5418951795670215deefac420d212c714bcdd6a"
+    },
+    {
+      "path": "settings/selections/xn2048_g243_k06_observed_ids.npy",
+      "bytes": 14984,
+      "sha256": "83ab73976cd7d048843e6e53d0c7d1d3b5919bbbbbad708b1d65142c1fd6cbee"
+    },
+    {
+      "path": "settings/selections/xn2048_g243_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "e1abab30d5665db6d588bbbc3746496c35163d16c68ec8bc67d34a2cfab58226"
+    },
+    {
+      "path": "settings/selections/xn2048_g243_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "e7de5cd2d188e966422ccbb53156d502a6cd1137b673acd6648b4f15d289c076"
+    },
+    {
+      "path": "settings/selections/xn4096_g128_k06_identities.npz",
+      "bytes": 19072,
+      "sha256": "44a4b9b4e5a9b72d13a651a4f47f250930bc4527bc1b4d4647fc44672321350c"
+    },
+    {
+      "path": "settings/selections/xn4096_g128_k06_observed_ids.npy",
+      "bytes": 29616,
+      "sha256": "a54da896c2d72ffe7249fda2d9c6128f961d90b6812ebf6e6518a9b487d703fd"
+    },
+    {
+      "path": "settings/selections/xn4096_g128_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "cef96c585b36029a1ac435c82c8a3a35c2c078476ec03ee1ba96752b9bfac2eb"
+    },
+    {
+      "path": "settings/selections/xn4096_g128_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "a84537f1c2822dda6c25c86fc13c13f8c69321572df3e45eafbc636014567284"
+    },
+    {
+      "path": "settings/selections/xn8192_g128_k06_identities.npz",
+      "bytes": 35228,
+      "sha256": "68c3f21df198a7ab26c3f1d45f42cc1b1e1478e69823ac14463c367536d7cc56"
+    },
+    {
+      "path": "settings/selections/xn8192_g128_k06_observed_ids.npy",
+      "bytes": 59144,
+      "sha256": "c59ccd89110a112f19c2a239f2a29f594d5cceb24caa1ed49370573a26afa70b"
+    },
+    {
+      "path": "settings/selections/xn8192_g128_k06_pairs.npy",
+      "bytes": 32896,
+      "sha256": "82e9020669e23cbcae2f3365459f4c178a2df2301f7a1c1c9e462810df3ace9c"
+    },
+    {
+      "path": "settings/selections/xn8192_g128_k06_root_ids.npy",
+      "bytes": 400,
+      "sha256": "c44efff38f5c3763128b3116e75f4fab71f612234cbb7fb630757c8a765e85da"
+    },
+    {
+      "path": "sources/prism/LICENSE",
+      "bytes": 1105,
+      "sha256": "b538678652843045af59b869051249fc71b0e7501531504de6a6ad432e2ed672"
+    },
+    {
+      "path": "sources/prism/PRISM/__init__.py",
+      "bytes": 4441,
+      "sha256": "6956d1774f858f86cd7429eb9da4ab40a3da7bffac2f2020cde20e30c98d131c"
+    },
+    {
+      "path": "sources/prism/PRISM/applications.py",
+      "bytes": 35745,
+      "sha256": "305849427a90536d52ee7e62596b7af4e5a09fb9eab361b9ae3ce460b76d9c35"
+    },
+    {
+      "path": "sources/prism/PRISM/core.py",
+      "bytes": 51377,
+      "sha256": "b3aa4510469b19de0e7f26fca106ef052b15de44f393c20314ce5fbc1617ddcc"
+    },
+    {
+      "path": "sources/prism/PRISM/gat_conv.py",
+      "bytes": 10995,
+      "sha256": "6dc5f1769514eab87415e7c14dc182bc4249007c73da3bba493a774893ce7b2f"
+    },
+    {
+      "path": "sources/prism/PRISM/models.py",
+      "bytes": 13736,
+      "sha256": "d470f2fd01c63fef43a6f95f4148c85b9d9472808f20c6ba3ed5eefdc4470f19"
+    },
+    {
+      "path": "sources/prism/PRISM/preprocess.py",
+      "bytes": 40205,
+      "sha256": "1efaa139e75d9e2a4a86f3afe1dc631007ed1ae8e417d097936ad2d5d4cb5693"
+    },
+    {
+      "path": "sources/prism/PRISM/prior.py",
+      "bytes": 61822,
+      "sha256": "87a156c64bcecb939c42e2b8616cae43f86cf4cf1f14c0df76e22effa3095b0b"
+    },
+    {
+      "path": "sources/prism/PRISM/training.py",
+      "bytes": 31577,
+      "sha256": "ae722524a88723ffd4bdcb0c94b1298cf8c627b8d430e18c13a04c498d93a68a"
+    },
+    {
+      "path": "sources/prism/PRISM/validation.py",
+      "bytes": 112795,
+      "sha256": "8ccb0c3dfd29be0ec49f10eaa5582c17be12db195debb2600c777f3254e29487"
+    },
+    {
+      "path": "sources/prism/README.md",
+      "bytes": 8733,
+      "sha256": "6c200651976a0f37ef25b9f04fa60395f9b09cd4c512ea5e1c69a7208ab97355"
+    },
+    {
+      "path": "sources/prism/Tutorial2_1.ipynb",
+      "bytes": 1954315,
+      "sha256": "aba4ec4e9561c2b617fa0c141a885f0c17b5f4b3d4ecb4f8fd3a71ff127480c4"
+    },
+    {
+      "path": "sources/prism/Tutorial2_1_code.py.txt",
+      "bytes": 4901,
+      "sha256": "4c0c4f730ef43e3acd8820006bd277d13cab91c78e65aa1c89ed1016c292a864"
+    },
+    {
+      "path": "sources/prism/commit.json",
+      "bytes": 3166,
+      "sha256": "5c6add431764e343011ca236902410551ecd7ec1eeff982ab6ad81104d1f9d2c"
+    },
+    {
+      "path": "sources/prism/manifest.json",
+      "bytes": 3977,
+      "sha256": "15095a143af90fc8a2e91e8742f674bee040d4873eaa916ec6b8e9daae8c39f9"
+    },
+    {
+      "path": "sources/prism/pyproject.toml",
+      "bytes": 899,
+      "sha256": "57cb3419997634505e09f358d4c1741c63c99033af48575830276315c5a4972c"
+    },
+    {
+      "path": "sources/prism/requirements.txt",
+      "bytes": 669,
+      "sha256": "4446a361c70776a8c3b895110bee6f0e96dd5bf9a9971600b32036a5b74e8406"
+    },
+    {
+      "path": "sources/prism/tree.json",
+      "bytes": 15329,
+      "sha256": "8a2aaab1f1c8a7c127c09303afe8dba927c76bd2293c19925427149c3f15a86f"
+    },
+    {
+      "path": "src/covet_compact/__init__.py",
+      "bytes": 290,
+      "sha256": "477855c642fd4ba824991c144dbe36c78afedd7a16d95c3f90a59857fc8492dd"
+    },
+    {
+      "path": "src/covet_compact/__main__.py",
+      "bytes": 1035,
+      "sha256": "ca528f52286d29e8066b9eda171d3b4b9a03bca4bbf7677fe6aca65f5ab4a721"
+    },
+    {
+      "path": "src/covet_compact/compat.py",
+      "bytes": 2693,
+      "sha256": "60fa8437976a6c805b8368ce980cf1c38bc78c6687a332ca14765a378ffc9a5c"
+    },
+    {
+      "path": "src/covet_compact/core.py",
+      "bytes": 8183,
+      "sha256": "199b1b3c4bf553fdcdf3e52ec84fe1bd286f0b1378766727254e40e8c279003d"
+    },
+    {
+      "path": "src/covet_compact/cuda.py",
+      "bytes": 2320,
+      "sha256": "7be46c4de961b2fd2321bce41cb8d822d4d2fb9b55b350176ae0ac0dd7d6b23e"
+    },
+    {
+      "path": "src/covet_compact/search.py",
+      "bytes": 2728,
+      "sha256": "a651489cf30026a00eee25cb8ffa9ed5edd7cfd2ba34f1fcec973ff6f861c00d"
+    },
+    {
+      "path": "src/prism_compact_adapter.py",
+      "bytes": 8912,
+      "sha256": "775f43aefd8abf47e1658d5e935e8958a0c7aa39153e514e4e164f59181af14d"
+    },
+    {
+      "path": "src/prism_compact_io.py",
+      "bytes": 3017,
+      "sha256": "6334bdd3166c69f84a57c01da2c32884074986dddf0958efa8e1bf25736936dd"
+    },
+    {
+      "path": "src/prism_zero_contract.py",
+      "bytes": 3449,
+      "sha256": "21ab1d51aa4daed56fe830d092a4e67e6f55f06e7a7303cbd975ba9db19309fd"
+    },
+    {
+      "path": "worker_attempts.csv",
+      "bytes": 32006,
+      "sha256": "abfdcd9229770b89ecf1287cc5654e52799e06b5c76c14ce17c0e988a6ab3a7a"
+    }
+  ],
+  "own_git_commit": null,
+  "identity_method": "SHA256 snapshots; historical own Git history unavailable"
+}

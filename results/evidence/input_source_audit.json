@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-10-05T19:58:52.011703+00:00",
+  "executable": "python",
+  "action": "local read-only provenance verification and new prepared-input/selection freeze; no numerical comparisons",
+  "prior_sources_modified": false,
+  "new_downloads": false,
+  "second_input": {
+    "shape": [
+      5235,
+      254
+    ],
+    "source_sha256_freshly_verified": true,
+    "manifest": "data/second_input/input_manifest.json",
+    "scope": "all 5235 cells of source slice_id mouse2_slice99, sample_id dataset2_sample5"
+  },
+  "xenium": {
+    "shape": [
+      74132,
+      243
+    ],
+    "all_four_extracted_hashes_match": true,
+    "manifest": "data/xenium_scaling/input_manifest.json",
+    "section_ids_available": false,
+    "coordinate_units": null
+  },
+  "selection_manifest": "data/xenium_scaling/selection_manifest.json",
+  "configuration_manifest": "settings/configurations.json",
+  "configuration_manifest_identity": {
+    "bytes": 30676,
+    "sha256": "1c55344f7ce5916c06102ec28d6962dbe66525a0cfc887aaec97c9c07b37e6ad"
+  },
+  "configuration_count": 12,
+  "preparation_script_identity": {
+    "bytes": 21989,
+    "sha256": "b211bbee6381905fe3824cf88697e0694dfde237bb7ba58a992037772a2ab4f0"
+  },
+  "output_manifests": {
+    "second_input": {
+      "bytes": 7243,
+      "sha256": "972c3c7a9ea914920db3e9d9aa1572304d893c6f22addbac43ea7e33cdc106ae"
+    },
+    "xenium_scaling": {
+      "bytes": 8797,
+      "sha256": "b0c443dca2866e84618af80f4e8901b0ac155dc4aaa247e9db891ee8b4bdc85c"
+    }
+  }
+}

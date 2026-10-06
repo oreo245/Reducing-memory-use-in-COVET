@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "xn0512_g128_k06__packed__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  },
+  {
+    "tag": "xn0512_g128_k06__factor64__cpu__r0",
+    "action": "fresh",
+    "exit_code": 0,
+    "status": "complete",
+    "cap_reason": null
+  }
+]

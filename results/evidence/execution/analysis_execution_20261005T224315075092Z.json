@@ -1,0 +1,62 @@
+[
+  {
+    "config_id": "xn0512_g128_k06",
+    "tag": "audit_xn0512_g128_k06_20261005T224020791100Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn1024_g128_k06",
+    "tag": "audit_xn1024_g128_k06_20261005T224029686306Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn2048_g128_k06",
+    "tag": "audit_xn2048_g128_k06_20261005T224040332229Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn4096_g128_k06",
+    "tag": "audit_xn4096_g128_k06_20261005T224054322796Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn8192_g128_k06",
+    "tag": "audit_xn8192_g128_k06_20261005T224112989613Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn2048_g064_k06",
+    "tag": "audit_xn2048_g064_k06_20261005T224143283407Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn2048_g243_k06",
+    "tag": "audit_xn2048_g243_k06_20261005T224154296454Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn2048_g128_k12",
+    "tag": "audit_xn2048_g128_k12_20261005T224230958188Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn2048_g128_k24",
+    "tag": "audit_xn2048_g128_k24_20261005T224245199232Z",
+    "exit_code": 0,
+    "cap_reason": null
+  },
+  {
+    "config_id": "xn2048_g128_k48",
+    "tag": "audit_xn2048_g128_k48_20261005T224259759975Z",
+    "exit_code": 0,
+    "cap_reason": null
+  }
+]

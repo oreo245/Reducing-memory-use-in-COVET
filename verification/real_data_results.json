@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "current_real_data_example": {
+    "schema_version": 1,
+    "created_utc": "2026-10-06T00:33:32.104038+00:00",
+    "configuration": {
+      "id": "example_merfish_mouse1_g254",
+      "suite": "real_data_example",
+      "fixture_path": "../data/original_merfish",
+      "n": 2378,
+      "g": 254,
+      "k": 6,
+      "k_env": 30,
+      "k_top": 5,
+      "row_indices": "settings/selections/rows.npy",
+      "gene_indices": "settings/selections/genes.npy",
+      "root_ids": "settings/selections/roots.npy",
+      "pairs": "settings/selections/pairs.npy",
+      "observed_ids": "settings/selections/observed.npy",
+      "selected_identities": "settings/selections/identities.npz",
+      "root_count": 34,
+      "pair_count": 2050,
+      "observed_count": 2142,
+      "selection_scope": "New complete-section CPU check; not a frozen scaling repetition."
+    },
+    "prepared_input": {
+      "platform": "merfish",
+      "created_utc": "2026-10-06T00:31:58.444797+00:00",
+      "prepared_files": {
+        "X.npy": {
+          "bytes": 4832224,
+          "sha256": "2d1156051aa15a7e9b9ec24bac1a2301842cf8e07e4b14f64c8fbd87afc091f0"
+        },
+        "metadata.npz": {
+          "bytes": 46938,
+          "sha256": "5ca0dfee678ddf088a3bd5c43bca03259ce1951d3f4012a555defb70b752d5cc"
+        }
+      },
+      "source_verification": {
+        "mode": "complete locally supplied H5AD",
+        "source_identity": {
+          "bytes": 599645568,
+          "sha256": "5fb27f31971f1cb2b975276187bcd63e6db5ee1eb4d0c67bc8dce680bf893f9a"
+        },
+        "selected_section": "mouse1_slice1",
+        "complete_selected_cells": 2378,
+        "full_source_sha256_verified": true
+      },
+      "archived_boundary_manifest_sha256": "fccf57c393efb09250577dd90f22cdeb6c3e369868983b996caf77c4321ba66f",
+      "expression_npy_archive_identical": true,
+      "metadata_arrays_archive_identical": true,
+      "metadata_npz_archive_identical": true,
+      "container_note": "A different NPZ checksum is acceptable only when every archived metadata array, dtype, shape, and order agrees exactly.",
+      "preprocessing": "Workers select frozen rows/genes, cast X to float64, and apply np.log1p once; no normalization or HVG refit."
+    },
+    "imports_relative_to_environment": {
+      "covet_compact": "Lib/site-packages/covet_compact/__init__.py",
+      "prism_compact_adapter": "Lib/site-packages/prism_compact_adapter.py",
+      "prism_compact_io": "Lib/site-packages/prism_compact_io.py",
+      "prism_zero_contract": "Lib/site-packages/prism_zero_contract.py"
+    },
+    "worker_checks": {
+      "packed_sklearn": {
+        "exit_code": 0,
+        "cap_reason": null
+      },
+      "factor64": {
+        "exit_code": 0,
+        "cap_reason": null
+      }
+    },
+    "independent_analysis": {
+      "config_id": "example_merfish_mouse1_g254",
+      "timestamp_utc": "2026-10-06T00:33:31.544736+00:00",
+      "runs_analyzed": 2,
+      "policy_rows": 4,
+      "discrepancy_records": 0,
+      "artifact_incomplete_runs": 0,
+      "all_original_consumers_equal": true,
+      "all_certified_consumers_equal": true,
+      "all_certified_qualified": true,
+      "independent_root_bytes": 1227352384,
+      "independent_union_edges": 71340,
+      "exact_boundary_queries": 0,
+      "reference_anchor": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+      "baselines_by_device": {
+        "cpu": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0"
+      },
+      "input_mean_max_difference": 3.3306690738754696e-15,
+      "input_ridge_absolute_difference": 5.293955920339377e-23,
+      "fixed_seed": 270927,
+      "numerical_bounds": {
+        "mean_rtol": 1e-12,
+        "mean_atol": 1e-14,
+        "root64_relative": 1e-08,
+        "pair64": "1e-10*max(energy,1)+1e-8*abs(d)",
+        "float32_and_saved_graph": "2e-5*max(energy,1)+2e-4*abs(d)"
+      },
+      "source": "Independent SciPy gesvd roots and direct Frobenius differences; actual released sparse consumer",
+      "analysis_runtime_excluded_from_worker_timings": true
+    },
+    "policy_checks": [
+      {
+        "config_id": "example_merfish_mouse1_g254",
+        "tag": "example_merfish_mouse1_g254__factor64__cpu__r0",
+        "baseline_tag": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+        "policy": "original",
+        "family": "factor64",
+        "device": "cpu",
+        "repeat": "0",
+        "n": "2378",
+        "g": "254",
+        "k_spatial": "6",
+        "k_env": "30",
+        "k_top": "5",
+        "status": "completed",
+        "worker_status": "complete",
+        "reference_ids_identical": "True",
+        "gene_ids_identical": "True",
+        "cell_ids_identical": "True",
+        "source_rows_identical": "True",
+        "spatial_neighbor_ids_identical": "True",
+        "zero_groups_identical": "True",
+        "mean_max_absolute_difference": "0.0",
+        "ridge_absolute_difference": "0.0",
+        "reference_contract_passed": "True",
+        "fixed_sample_selection_identical": "True",
+        "root_sample_count": "34",
+        "root_max_relative_error": "3.1303629257506013e-15",
+        "float64_root_gate_applied": "True",
+        "pair_count": "2050",
+        "pair_max_absolute_error": "2.8705926524708048e-12",
+        "pair_max_tolerance_ratio": "1.3527737032639899e-06",
+        "pair_precision_bound": "float64",
+        "sidecar_present": "True",
+        "sidecar_exact_access_passed": "True",
+        "graph_shape_ok": "True",
+        "nnz_including_zeros": "71340",
+        "stored_zero_edges": "0",
+        "every_row_has_k_stored_edges": "True",
+        "self_edges": "0",
+        "finite_nonnegative_weights": "True",
+        "support_symmetric_difference": "0",
+        "exact_support_equal_baseline": "True",
+        "edge_recall_vs_baseline": "1.0",
+        "matched_weight_max_absolute_difference": "3.0517578125e-05",
+        "matched_weight_max_combined_bound_ratio": "0.0005000527584886483",
+        "graph_max_absolute_error_vs_svd": "7.629069244785569e-06",
+        "graph_max_tolerance_ratio": "0.00025839617183804394",
+        "meaningful_boundary_substitutions": "0",
+        "weak_components": "1",
+        "consumer_error": "",
+        "baseline_consumer_error": "",
+        "consumer_rows_differ": "0",
+        "consumer_rows_exactly_equal": "True",
+        "saved_consumer_replay_passed": "True",
+        "neighbor_metadata_passed": "True",
+        "frozen_observed_ids_identical": "True",
+        "worker_graph_roundtrip_passed": "True",
+        "baseline_is_released_reference": "True",
+        "shared_rule_changes_only_certified_weights": "",
+        "numerical_graph_compatibility": "True",
+        "qualified_compatibility": "True",
+        "baseline_validation_passed": "True"
+      },
+      {
+        "config_id": "example_merfish_mouse1_g254",
+        "tag": "example_merfish_mouse1_g254__factor64__cpu__r0",
+        "baseline_tag": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+        "policy": "certified",
+        "family": "factor64",
+        "device": "cpu",
+        "repeat": "0",
+        "n": "2378",
+        "g": "254",
+        "k_spatial": "6",
+        "k_env": "30",
+        "k_top": "5",
+        "status": "completed",
+        "worker_status": "complete",
+        "reference_ids_identical": "True",
+        "gene_ids_identical": "True",
+        "cell_ids_identical": "True",
+        "source_rows_identical": "True",
+        "spatial_neighbor_ids_identical": "True",
+        "zero_groups_identical": "True",
+        "mean_max_absolute_difference": "0.0",
+        "ridge_absolute_difference": "0.0",
+        "reference_contract_passed": "True",
+        "fixed_sample_selection_identical": "True",
+        "root_sample_count": "34",
+        "root_max_relative_error": "3.1303629257506013e-15",
+        "float64_root_gate_applied": "True",
+        "pair_count": "2050",
+        "pair_max_absolute_error": "2.8705926524708048e-12",
+        "pair_max_tolerance_ratio": "1.3527737032639899e-06",
+        "pair_precision_bound": "float64",
+        "sidecar_present": "True",
+        "sidecar_exact_access_passed": "True",
+        "graph_shape_ok": "True",
+        "nnz_including_zeros": "71340",
+        "stored_zero_edges": "2",
+        "every_row_has_k_stored_edges": "True",
+        "self_edges": "0",
+        "finite_nonnegative_weights": "True",
+        "support_symmetric_difference": "0",
+        "exact_support_equal_baseline": "True",
+        "edge_recall_vs_baseline": "1.0",
+        "matched_weight_max_absolute_difference": "3.0517578125e-05",
+        "matched_weight_max_combined_bound_ratio": "0.0005000527584886483",
+        "graph_max_absolute_error_vs_svd": "7.629069244785569e-06",
+        "graph_max_tolerance_ratio": "0.00025839617183804394",
+        "meaningful_boundary_substitutions": "0",
+        "weak_components": "1",
+        "consumer_error": "",
+        "baseline_consumer_error": "",
+        "consumer_rows_differ": "0",
+        "consumer_rows_exactly_equal": "True",
+        "saved_consumer_replay_passed": "True",
+        "neighbor_metadata_passed": "True",
+        "frozen_observed_ids_identical": "True",
+        "worker_graph_roundtrip_passed": "True",
+        "baseline_is_released_reference": "True",
+        "shared_rule_changes_only_certified_weights": "True",
+        "numerical_graph_compatibility": "True",
+        "qualified_compatibility": "True",
+        "baseline_validation_passed": "True"
+      },
+      {
+        "config_id": "example_merfish_mouse1_g254",
+        "tag": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+        "baseline_tag": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+        "policy": "original",
+        "family": "packed_sklearn",
+        "device": "cpu",
+        "repeat": "0",
+        "n": "2378",
+        "g": "254",
+        "k_spatial": "6",
+        "k_env": "30",
+        "k_top": "5",
+        "status": "completed",
+        "worker_status": "complete",
+        "reference_ids_identical": "True",
+        "gene_ids_identical": "True",
+        "cell_ids_identical": "True",
+        "source_rows_identical": "True",
+        "spatial_neighbor_ids_identical": "True",
+        "zero_groups_identical": "True",
+        "mean_max_absolute_difference": "0.0",
+        "ridge_absolute_difference": "0.0",
+        "reference_contract_passed": "True",
+        "fixed_sample_selection_identical": "True",
+        "root_sample_count": "34",
+        "root_max_relative_error": "2.5948329092858492e-08",
+        "float64_root_gate_applied": "False",
+        "pair_count": "2050",
+        "pair_max_absolute_error": "9.062936214832007e-07",
+        "pair_max_tolerance_ratio": "2.1310741150070936e-05",
+        "pair_precision_bound": "float32",
+        "sidecar_present": "False",
+        "sidecar_exact_access_passed": "",
+        "graph_shape_ok": "True",
+        "nnz_including_zeros": "71340",
+        "stored_zero_edges": "0",
+        "every_row_has_k_stored_edges": "True",
+        "self_edges": "0",
+        "finite_nonnegative_weights": "True",
+        "support_symmetric_difference": "0",
+        "exact_support_equal_baseline": "True",
+        "edge_recall_vs_baseline": "1.0",
+        "matched_weight_max_absolute_difference": "0.0",
+        "matched_weight_max_combined_bound_ratio": "0.0",
+        "graph_max_absolute_error_vs_svd": "2.327979078131648e-05",
+        "graph_max_tolerance_ratio": "0.0007767796958938505",
+        "meaningful_boundary_substitutions": "0",
+        "weak_components": "1",
+        "consumer_error": "",
+        "baseline_consumer_error": "",
+        "consumer_rows_differ": "0",
+        "consumer_rows_exactly_equal": "True",
+        "saved_consumer_replay_passed": "True",
+        "neighbor_metadata_passed": "True",
+        "frozen_observed_ids_identical": "True",
+        "worker_graph_roundtrip_passed": "True",
+        "baseline_is_released_reference": "True",
+        "shared_rule_changes_only_certified_weights": "",
+        "numerical_graph_compatibility": "True",
+        "qualified_compatibility": "True",
+        "baseline_validation_passed": "True"
+      },
+      {
+        "config_id": "example_merfish_mouse1_g254",
+        "tag": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+        "baseline_tag": "example_merfish_mouse1_g254__packed_sklearn__cpu__r0",
+        "policy": "certified",
+        "family": "packed_sklearn",
+        "device": "cpu",
+        "repeat": "0",
+        "n": "2378",
+        "g": "254",
+        "k_spatial": "6",
+        "k_env": "30",
+        "k_top": "5",
+        "status": "completed",
+        "worker_status": "complete",
+        "reference_ids_identical": "True",
+        "gene_ids_identical": "True",
+        "cell_ids_identical": "True",
+        "source_rows_identical": "True",
+        "spatial_neighbor_ids_identical": "True",
+        "zero_groups_identical": "True",
+        "mean_max_absolute_difference": "0.0",
+        "ridge_absolute_difference": "0.0",
+        "reference_contract_passed": "True",
+        "fixed_sample_selection_identical": "True",
+        "root_sample_count": "34",
+        "root_max_relative_error": "2.5948329092858492e-08",
+        "float64_root_gate_applied": "False",
+        "pair_count": "2050",
+        "pair_max_absolute_error": "9.062936214832007e-07",
+        "pair_max_tolerance_ratio": "2.1310741150070936e-05",
+        "pair_precision_bound": "float32",
+        "sidecar_present": "False",
+        "sidecar_exact_access_passed": "",
+        "graph_shape_ok": "True",
+        "nnz_including_zeros": "71340",
+        "stored_zero_edges": "2",
+        "every_row_has_k_stored_edges": "True",
+        "self_edges": "0",
+        "finite_nonnegative_weights": "True",
+        "support_symmetric_difference": "0",
+        "exact_support_equal_baseline": "True",
+        "edge_recall_vs_baseline": "1.0",
+        "matched_weight_max_absolute_difference": "0.0",
+        "matched_weight_max_combined_bound_ratio": "0.0",
+        "graph_max_absolute_error_vs_svd": "2.327979078131648e-05",
+        "graph_max_tolerance_ratio": "0.0007767796958938505",
+        "meaningful_boundary_substitutions": "0",
+        "weak_components": "1",
+        "consumer_error": "",
+        "baseline_consumer_error": "",
+        "consumer_rows_differ": "0",
+        "consumer_rows_exactly_equal": "True",
+        "saved_consumer_replay_passed": "True",
+        "neighbor_metadata_passed": "True",
+        "frozen_observed_ids_identical": "True",
+        "worker_graph_roundtrip_passed": "True",
+        "baseline_is_released_reference": "True",
+        "shared_rule_changes_only_certified_weights": "True",
+        "numerical_graph_compatibility": "True",
+        "qualified_compatibility": "True",
+        "baseline_validation_passed": "True"
+      }
+    ],
+    "consumer_id_exports": {
+      "original": {
+        "consumer_shape": [
+          2378,
+          5
+        ],
+        "cell_id_mapping_verified": true,
+        "source_row_mapping_verified": true,
+        "graph_shape": [
+          2378,
+          2378
+        ],
+        "stored_edges": 71340
+      },
+      "certified": {
+        "consumer_shape": [
+          2378,
+          5
+        ],
+        "cell_id_mapping_verified": true,
+        "source_row_mapping_verified": true,
+        "graph_shape": [
+          2378,
+          2378
+        ],
+        "stored_edges": 71340
+      }
+    },
+    "requested_original_input_pairs": [
+      [
+        0,
+        2377
+      ],
+      [
+        458,
+        1540
+      ]
+    ],
+    "requested_certified_distances": [
+      229.48547789994257,
+      0.0
+    ],
+    "requested_raw_distances": [
+      229.48547789994257,
+      1.7192399304868936e-28
+    ],
+    "sidecar_requested_distances_passed": true,
+    "complete_real_data_workflow_passed": true,
+    "original_downstream_agreement": true,
+    "shared_policy_downstream_agreement": true,
+    "timing_claim": "This is a new reproduction check, not a replacement for any historical benchmark."
+  },
+  "public_report_note": "All generated graphs, factors, numerical arrays and full worker/guard records remain outside the upload payload. This report summarizes that executed check.",
+  "acquisition_receipt": "source_acquisition.json",
+  "run_artifact_hashes": {
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\result.json": "ac030b91b0e7d5a6024ff37f3b3bc82f146366097ced4a47c2b6a6f90bafbebd",
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\contract.npz": "e2b48b55114bd7b6da25c9644aeaaaf24fd2639a292e78bd4e1fb22686f1e708",
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\root_checks.npz": "6df7695116402fff29f203eed2e192348d2601996cf9f60652b2eb42fcb3416f",
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\graph_original.npz": "ea98b00f84caa8735727248397cac5a24600c8ecfffc6270fead292c3f9afb36",
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\graph_certified.npz": "87921591607d6c22ade10ed96077b011637ca702922696dc5fd22c6523c9340c",
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\indices_original.npz": "eecc79f5aac8132c73abd178adb8f48ae512807e449e401e104813e7afcd7249",
+    "runs\\example_merfish_mouse1_g254__factor64__cpu__r0\\indices_certified.npz": "fe6f553744c50191ac2c4d625fcdee48a515aedbeec7f3e9380e596865fb075c",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\result.json": "776558b4c09d2da2f48ae1f60bea349b2abf173c05338750f382b8312d3cd3df",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\contract.npz": "e2b48b55114bd7b6da25c9644aeaaaf24fd2639a292e78bd4e1fb22686f1e708",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\root_checks.npz": "1b04bd03263ee59acec1e3c6d1b958151b6543d1871de0fa62233e3705e164df",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\graph_original.npz": "6a7a5899dc5bfdbe50a390365c059467a2fd093ccb624f508b96528677f0a4f0",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\graph_certified.npz": "3cd7ee8bb1ca6f7d01f3782a064a06b9618df4be4b875ba4c67772ff63519792",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\indices_original.npz": "c1c9968e00ff58b88caf862bc3b0049593269cce447ada71aaf75db66312cfc4",
+    "runs\\example_merfish_mouse1_g254__packed_sklearn__cpu__r0\\indices_certified.npz": "c15909080c73b19342ea0a3ef1782ea13b44d5e63334df96fdf01c92105ed3dc"
+  },
+  "discrepancy_records": 0,
+  "external_workspace_layout": "WORKSPACE/real_data_example/{runs,logs,results}; prepared source at WORKSPACE/data/original_merfish.",
+  "no_original_project_runtime_dependency": true,
+  "shared_policy_new_check_qualifying": true,
+  "historical_evidence_modified": false,
+  "original_to_shared_consumer_changes": {
+    "packed_sklearn": {
+      "changed_query_input_positions": [
+        458,
+        1540
+      ],
+      "query_cell_ids": [
+        "52702",
+        "181206"
+      ],
+      "query_source_rows": [
+        51984,
+        178736
+      ],
+      "original_ordered_positions": [
+        [
+          1540,
+          1398,
+          1155,
+          1651,
+          1547
+        ],
+        [
+          458,
+          1398,
+          1155,
+          1651,
+          1547
+        ]
+      ],
+      "shared_ordered_positions": [
+        [
+          1398,
+          1155,
+          1651,
+          1547,
+          176
+        ],
+        [
+          1398,
+          1155,
+          1651,
+          1547,
+          176
+        ]
+      ],
+      "changed_rows": 2
+    },
+    "factor64": {
+      "changed_query_input_positions": [
+        458,
+        1540
+      ],
+      "query_cell_ids": [
+        "52702",
+        "181206"
+      ],
+      "query_source_rows": [
+        51984,
+        178736
+      ],
+      "original_ordered_positions": [
+        [
+          1540,
+          1398,
+          1155,
+          1651,
+          1547
+        ],
+        [
+          458,
+          1398,
+          1155,
+          1651,
+          1547
+        ]
+      ],
+      "shared_ordered_positions": [
+        [
+          1398,
+          1155,
+          1651,
+          1547,
+          176
+        ],
+        [
+          1398,
+          1155,
+          1651,
+          1547,
+          176
+        ]
+      ],
+      "changed_rows": 2
+    }
+  },
+  "additional_graph_roundtrip_checks": {
+    "packed_sklearn/original": {
+      "shape": [
+        2378,
+        2378
+      ],
+      "nnz": 71340,
+      "indptr_indices_data_exact": true
+    },
+    "packed_sklearn/certified": {
+      "shape": [
+        2378,
+        2378
+      ],
+      "nnz": 71340,
+      "indptr_indices_data_exact": true
+    },
+    "factor64/original": {
+      "shape": [
+        2378,
+        2378
+      ],
+      "nnz": 71340,
+      "indptr_indices_data_exact": true
+    },
+    "factor64/certified": {
+      "shape": [
+        2378,
+        2378
+      ],
+      "nnz": 71340,
+      "indptr_indices_data_exact": true
+    }
+  }
+}

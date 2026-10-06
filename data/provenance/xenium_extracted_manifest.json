@@ -1,0 +1,85 @@
+{
+  "shape": [
+    74132,
+    243
+  ],
+  "finite_X": true,
+  "minimum": 0.0,
+  "maximum": 93.0,
+  "integer_fraction": 1.0,
+  "log_layer_head_max_abs_vs_log1p_X": 1.1920928955078125e-07,
+  "finite_coords": true,
+  "coordinate_limits": [
+    [
+      5.230769230769231,
+      238.0
+    ],
+    [
+      5438.855753846155,
+      5517.8894
+    ]
+  ],
+  "unique_cell_ids": 74132,
+  "id_examples": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+  ],
+  "types": {
+    "Astrocyte": 9302,
+    "Endothelial": 7585,
+    "Excitatory Neuron": 15180,
+    "Fibroblast": 2290,
+    "Immune": 4626,
+    "Inhibitory Neuron": 20900,
+    "Oligodendrocyte": 8673,
+    "Tumor": 5576
+  },
+  "obs_fields": [
+    "cell_type",
+    "cluster"
+  ],
+  "no_specimen_or_section_field": true,
+  "schema": "sources/external_schema.json",
+  "source_url": "https://zenodo.org/api/records/10712720/files/XENIUM_data.h5ad/content",
+  "source_record": "https://zenodo.org/records/10712720",
+  "source_size": 4029209236,
+  "source_md5_not_locally_verified": "md5:44c8044103ca626c05801ba3426b2429",
+  "license": "CC BY 4.0",
+  "extraction_seconds": 116.94432150000648,
+  "extracted_files": {
+    "coords.npy": {
+      "bytes": 1186240,
+      "sha256": "6efdde2abc6255f96c1b5b5856a15b4ab8605c41e0c1640d0b50e0d110eeb6de"
+    },
+    "metadata.npz": {
+      "bytes": 13353275,
+      "sha256": "26a59806a801cbd38a58a99448940ef87f87d37ca583d4f463d50eafbc44c605"
+    },
+    "type_codes.npy": {
+      "bytes": 74260,
+      "sha256": "ac916c1653ad39d514b559e6b755743b1db0fa0d4f26ff6d95bd3524bc10094d"
+    },
+    "X.npy": {
+      "bytes": 72056432,
+      "sha256": "5c7bb78621341e296a74d495277c48f581bb1879bca75fc9ca8e79731a181093"
+    }
+  }
+}

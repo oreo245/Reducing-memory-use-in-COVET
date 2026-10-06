@@ -1,0 +1,29 @@
+{
+  "input": "deterministic synthetic counts; log1p float64 layer",
+  "seed": 20261005,
+  "n_cells": 48,
+  "n_genes": 12,
+  "spatial_coordinate_units": "arbitrary synthetic units",
+  "factor_shape": [
+    48,
+    12,
+    6
+  ],
+  "factor_dtype": "float64",
+  "search_device": "cpu",
+  "search_dtype": "torch.float64",
+  "graph_dtype": "float32",
+  "alpha": 2.554597307304994e-07,
+  "consumer_shape": [
+    48,
+    3
+  ],
+  "zero_policy": "certified_identical_centered_outer_terms_v1",
+  "zero_weights_changed": 0,
+  "sidecar_roundtrip": "roots and pair distances exactly equal",
+  "import_paths": {
+    "covet_compact": "Lib/site-packages/covet_compact/__init__.py",
+    "adapter": "Lib/site-packages/prism_compact_adapter.py",
+    "prior": "Lib/site-packages/covet_compact/_vendor/prism/prior.py"
+  }
+}

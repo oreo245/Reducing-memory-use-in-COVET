@@ -1,0 +1,104 @@
+{
+  "recorded_utc": "2026-10-05T23:44:51.312459+00:00",
+  "source_path_root": "Project directory",
+  "authorship_basis": "No reliable authorship evidence was available for these modules; comments use a practical research-code style.",
+  "owned_source_modules": [
+    {
+      "packaged_path": "src/covet_compact/__init__.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/__init__.py",
+      "source_sha256": "477855c642fd4ba824991c144dbe36c78afedd7a16d95c3f90a59857fc8492dd",
+      "packaged_sha256": "931550a8fe0aa0706ac8e4aed75a1bdc4c45bab2956f1780c768d615d517805e",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/covet_compact/__main__.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/__main__.py",
+      "source_sha256": "ca528f52286d29e8066b9eda171d3b4b9a03bca4bbf7677fe6aca65f5ab4a721",
+      "packaged_sha256": "a75ebf5cbc1d3f69d7e01dfcf16ef6f2d2545f485ac97193f65e456e8c97b6bd",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/covet_compact/compat.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/compat.py",
+      "source_sha256": "60fa8437976a6c805b8368ce980cf1c38bc78c6687a332ca14765a378ffc9a5c",
+      "packaged_sha256": "040fb95779d20e11e871e3668b42dd4967fd86a920fe6f67653a727c38c0276f",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/covet_compact/core.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/core.py",
+      "source_sha256": "199b1b3c4bf553fdcdf3e52ec84fe1bd286f0b1378766727254e40e8c279003d",
+      "packaged_sha256": "93ed13074e370fd9197728879cb36abf3e0f35d55495f0fb6d4259e3111c7451",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/covet_compact/cuda.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/cuda.py",
+      "source_sha256": "7be46c4de961b2fd2321bce41cb8d822d4d2fb9b55b350176ae0ac0dd7d6b23e",
+      "packaged_sha256": "11c59b8deebceb8103cb23770e20342f0f0559913870896a022c043487e00dce",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/covet_compact/search.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/covet_compact/search.py",
+      "source_sha256": "a651489cf30026a00eee25cb8ffa9ed5edd7cfd2ba34f1fcec973ff6f861c00d",
+      "packaged_sha256": "1f0517c3edf327cb283fe3658a15cbe8f2cbd8d32f2fbb865e402b2c7db290d5",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/prism_compact_adapter.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/prism_compact_adapter.py",
+      "source_sha256": "775f43aefd8abf47e1658d5e935e8958a0c7aa39153e514e4e164f59181af14d",
+      "packaged_sha256": "89c72460738415c18a8f9f053c19099dad1a946f9f7ef689133b0a31d31839f0",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/prism_compact_io.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/prism_compact_io.py",
+      "source_sha256": "6334bdd3166c69f84a57c01da2c32884074986dddf0958efa8e1bf25736936dd",
+      "packaged_sha256": "8ac389377bf4dcef1ac68ec6a46b0f84c482afb49fa38655743ef5e28ed4649d",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    },
+    {
+      "packaged_path": "src/prism_zero_contract.py",
+      "source_path": "covet_compact/validation_scaling_2026-10-05/src/prism_zero_contract.py",
+      "source_sha256": "21ab1d51aa4daed56fe830d092a4e67e6f55f06e7a7303cbd975ba9db19309fd",
+      "packaged_sha256": "c34e7a1f9e753be89636276e786c7c16fda149e93052fcc1d2f563fd988affe4",
+      "change_type": "formatting, comments, and docstrings only",
+      "ast_equal_excluding_docstrings": true,
+      "ast_comparison": "Python ast.dump(include_attributes=False), after removing leading module/class/function docstrings"
+    }
+  ],
+  "new_files": [
+    {
+      "path": "src/covet_compact/prism.py",
+      "sha256": "b31beb797d6249d5ad2b04e726ac57f87ab29528f272f4499eb5c74ed00cf113",
+      "source_path": null,
+      "change_type": "new installation-relative loader for unchanged vendored PRISM prior"
+    },
+    {
+      "path": "examples/run_example.py",
+      "sha256": "af6ef35a58b297216ee9f696e146d74091f7e85af20b615168c902ce31348b58",
+      "source_path": null,
+      "change_type": "new deterministic synthetic example with released consumer and factor sidecar roundtrip"
+    }
+  ],
+  "vendored_prior_unchanged": true,
+  "vendored_license_unchanged": true
+}
