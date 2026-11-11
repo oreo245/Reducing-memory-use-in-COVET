@@ -2,7 +2,7 @@
 
 The complete original MERFISH example passed from a fresh source download: all 2,378 cells and 254 genes. Compact and packed-sklearn CPU outputs agree under both original and shared-zero policies. [real_data_results.json](real_data_results.json) records the checks, and [source_acquisition.json](source_acquisition.json) records the fresh fetch.
 
-The [pre-upload review](../docs/PACKAGE_REVIEW.md) records the latest full-file checks and corrections. [REAL_DATA_REPRODUCTION.md](../docs/REAL_DATA_REPRODUCTION.md) gives the exact acquisition, preparation and comparison commands. The [documentation review](docs_review.json) lists every document read and the new wording hashes. Earlier records below describe the initial packaging check; they do not claim the real-data check had already run.
+The [current repository review](../docs/REPOSITORY_REVIEW.md) records the November presentation update and checks. [REAL_DATA_REPRODUCTION.md](../docs/REAL_DATA_REPRODUCTION.md) gives the historical acquisition, preparation and comparison commands. The preserved [package review receipt](review_package_checks.json) records the earlier full-file check. Earlier records below describe the initial packaging check; they do not claim the real-data check had already run.
 
 ## Initial packaging check
 
@@ -38,7 +38,15 @@ inventories omitted generated evidence and records known historical hashes.
 
 ## Check a downloaded copy
 
-To check the packaged folder after downloading it:
+For an evolving Git checkout, use the current structural checker:
+
+```text
+python -B scripts/check_repository.py
+```
+
+The command below is the historical upload-folder check. It checks old byte
+inventories and rejects Git metadata, so it is not expected to pass after
+documentation changes or inside a live Git checkout:
 
 ```text
 python -B scripts/verify_package.py --check-installed
