@@ -3,6 +3,12 @@
 Reviewed 11 November 2026 against the supplied proposal, current source,
 published results and external raw experiment artifacts.
 
+The subsequent [agreement and precision follow-up](AGREEMENT_AND_PRECISION.md)
+resolves the observed Xenium support and consumer differences with an optional
+independent float64 row postprocess. It checks all candidates for 37 disputed
+rows and passes 73 installed-package tests. The original fast-path outcomes
+and earlier 51-test wheel below retain their own scope and receipts.
+
 **The proposal-sized investigation is mainly finished.** Its three aims,
 fresh CUDA setup, complete Xenium runs, automatic selection and paired-data
 PRISM training have evidence. This review found three API bugs and several
@@ -49,7 +55,7 @@ hashes remain historical; the current wheel has a separate receipt.
   preprocessing were checked independently. The
   [CPU replay script](../scripts/audit_prism_integrity.py) records numerical
   tolerances; PCA can differ slightly across BLAS thread settings.
-- **Current installation:** a regular wheel built from the corrected source
+- **Boundary-fix installation:** a regular wheel built from the corrected source
   passes **51 tests** in **6.86 seconds**, with no skips, including three CUDA
   selector tests and the external archived-graph fixture. All ten checked
   module imports resolve to the installed package and match source hashes.
@@ -66,14 +72,15 @@ scaling grid.
 
 ## Remaining scientific limits
 
-1. **Exact neighbors still differ on complete Xenium inputs.** The new compact
+1. **Unrefined neighbors differ on complete Xenium inputs.** The new compact
    and automatic runs differ from bounded dense on one consumer query at G64
    and four at G243. Released CUDA replays also retain differences. A universal
-   drop-in equivalence claim would be incorrect.
-2. **Full G243 validation is sampled.** The original native allocator remains
-   excluded by the 20 GiB host guard. Bounded dense execution does not establish
-   that the original allocator fits, and no exhaustive G243 cutoff oracle was
-   run.
+   drop-in equivalence claim would be incorrect. The subsequent optional
+   refinement closes these observed disagreements under its declared policy.
+2. **G243 lacks an all-query numerical oracle.** Default validation samples
+   numerical outputs; the follow-up additionally scans all candidates for ten
+   disputed G243 rows. The original native allocator remains excluded by the
+   20 GiB host guard. Bounded dense execution does not establish that it fits.
 3. **Biological scope is one paired section.** Three training seeds and one
    same-seed control establish the reported S1 result. Identical model inputs
    and CUDA variation prevent ranking backend prediction accuracy. Other

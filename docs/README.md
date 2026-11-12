@@ -11,6 +11,7 @@ Start with the [README](../README.md) for installation and a runnable example.
 | [Automatic selection](AUTOMATIC_SELECTION.md) | Fixed compact/dense modes, pilots and memory estimates. |
 | [Methods](methods.md) | Compact roots, distances, storage and search complexity. |
 | [Numerical contract](numerical_contract.md) | Precision, zeros, ties and index conventions. |
+| [Neighbor agreement and precision](AGREEMENT_AND_PRECISION.md) | Diagnose rounding versus exact ties, refine affected rows, and compare float32/64. |
 
 ## Experiments
 

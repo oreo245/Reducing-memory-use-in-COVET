@@ -59,7 +59,7 @@ The refresh receipt and evidence hashes are recorded separately in the JSON. Pub
 
 This record establishes the fresh runtime, original baseline, and finalized selector installation. Full PRISM training and larger Xenium runs are separate validations; these small checks do not establish full-workflow speed or biological accuracy.
 
-## Current corrected wheel
+## Boundary-fix wheel
 
 The later independent review corrected small-reference/batch boundaries and
 unsupported integer storage. A new regular wheel installed into this same
@@ -70,3 +70,11 @@ installed-source hashes are in the separate [runtime receipt](../verification/in
 The earlier wheel hashes and 35-test receipt above describe their original
 measured snapshot. See the [current review](REPOSITORY_REVIEW.md) for fixes and
 independent experiment audits.
+
+A subsequent regular wheel adds the optional independent float64 row refiner.
+Its **73 installed-package tests** pass, including all 22 new refinement cases,
+actual CUDA cases and the archived MERFISH fixture. The separate
+[runtime receipt](../results/agreement_precision_20261112/runtime_audit.json)
+binds the wheel and 11 installed/source module hashes. The
+[agreement and precision guide](AGREEMENT_AND_PRECISION.md) distinguishes this
+CPU postprocess from the original CUDA graph timings.

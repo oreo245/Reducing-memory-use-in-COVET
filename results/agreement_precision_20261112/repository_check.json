@@ -1,0 +1,297 @@
+{
+  "all_checks_passed": true,
+  "scope": "Repository structure and recorded data; no runtime or numerical recomputation.",
+  "counts": {
+    "python_files_parsed": 48,
+    "svg_files_parsed": 5,
+    "markdown_documents": 23,
+    "local_links": 280,
+    "anchor_links": 6,
+    "configurations": 12,
+    "frozen_selection_files": 59,
+    "selection_references": 72,
+    "csv_tables": {
+      "reproduction/settings/resource_estimates.csv": {
+        "rows": 108,
+        "columns": 14
+      },
+      "results/consumer_discrepancy_details.csv": {
+        "rows": 162,
+        "columns": 19
+      },
+      "results/consumer_record_refinements.csv": {
+        "rows": 432,
+        "columns": 16
+      },
+      "results/discrepancies.csv": {
+        "rows": 780,
+        "columns": 35
+      },
+      "results/scaling_attempts.csv": {
+        "rows": 201,
+        "columns": 12
+      },
+      "results/scaling_compatibility.csv": {
+        "rows": 402,
+        "columns": 62
+      },
+      "results/scaling_runs.csv": {
+        "rows": 201,
+        "columns": 159
+      },
+      "results/scaling_summary.csv": {
+        "rows": 54,
+        "columns": 243
+      },
+      "results/second_input_compatibility.csv": {
+        "rows": 29,
+        "columns": 65
+      },
+      "results/second_input_runs.csv": {
+        "rows": 14,
+        "columns": 159
+      },
+      "results/worker_attempts.csv": {
+        "rows": 215,
+        "columns": 12
+      },
+      "results/cuda_replay_20261111/released_compatibility.csv": {
+        "rows": 10,
+        "columns": 61
+      },
+      "results/cuda_replay_20261111/released_discrepancies.csv": {
+        "rows": 216,
+        "columns": 22
+      },
+      "results/cuda_replay_20261111/released_replay.csv": {
+        "rows": 5,
+        "columns": 37
+      },
+      "results/evidence/compatibility_second_merfish_g254.csv": {
+        "rows": 16,
+        "columns": 61
+      },
+      "results/evidence/compatibility_second_xenium_g064.csv": {
+        "rows": 10,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn0512_g128_k06.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn1024_g128_k06.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn2048_g064_k06.csv": {
+        "rows": 54,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn2048_g128_k06.csv": {
+        "rows": 42,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn2048_g128_k12.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn2048_g128_k24.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn2048_g128_k48.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn2048_g243_k06.csv": {
+        "rows": 54,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn4096_g128_k06.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/compatibility_xn8192_g128_k06.csv": {
+        "rows": 36,
+        "columns": 61
+      },
+      "results/evidence/discrepancies_second_merfish_g254.csv": {
+        "rows": 16,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_second_xenium_g064.csv": {
+        "rows": 248,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn0512_g128_k06.csv": {
+        "rows": 0,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn1024_g128_k06.csv": {
+        "rows": 48,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn2048_g064_k06.csv": {
+        "rows": 120,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn2048_g128_k06.csv": {
+        "rows": 48,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn2048_g128_k12.csv": {
+        "rows": 0,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn2048_g128_k24.csv": {
+        "rows": 0,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn2048_g128_k48.csv": {
+        "rows": 0,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn2048_g243_k06.csv": {
+        "rows": 84,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn4096_g128_k06.csv": {
+        "rows": 48,
+        "columns": 22
+      },
+      "results/evidence/discrepancies_xn8192_g128_k06.csv": {
+        "rows": 168,
+        "columns": 22
+      },
+      "results/prism_workflow_20261111/auto_seed2024_learning.csv": {
+        "rows": 209,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/auto_seed2024_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/auto_seed2025_learning.csv": {
+        "rows": 385,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/auto_seed2025_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/auto_seed2026_learning.csv": {
+        "rows": 348,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/auto_seed2026_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/compact_seed2024_learning.csv": {
+        "rows": 247,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/compact_seed2024_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/compact_seed2025_learning.csv": {
+        "rows": 386,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/compact_seed2025_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/compact_seed2026_learning.csv": {
+        "rows": 251,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/compact_seed2026_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/comparison.csv": {
+        "rows": 12,
+        "columns": 20
+      },
+      "results/prism_workflow_20261111/dense_seed2024_learning.csv": {
+        "rows": 332,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/dense_seed2024_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/dense_seed2025_learning.csv": {
+        "rows": 267,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/dense_seed2025_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/dense_seed2026_learning.csv": {
+        "rows": 325,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/dense_seed2026_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/native_seed2024_learning.csv": {
+        "rows": 349,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/native_seed2024_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/native_seed2025_learning.csv": {
+        "rows": 317,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/native_seed2025_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/native_seed2026_learning.csv": {
+        "rows": 421,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/native_seed2026_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/prism_workflow_20261111/paired_differences.csv": {
+        "rows": 12,
+        "columns": 6
+      },
+      "results/prism_workflow_20261111/summary.csv": {
+        "rows": 4,
+        "columns": 17
+      },
+      "results/prism_workflow_20261111/repeat_validation/native_seed2024_repeat_learning.csv": {
+        "rows": 222,
+        "columns": 3
+      },
+      "results/prism_workflow_20261111/repeat_validation/native_seed2024_repeat_per_feature.csv": {
+        "rows": 31,
+        "columns": 5
+      },
+      "results/selection_20261111/comparisons.csv": {
+        "rows": 33,
+        "columns": 28
+      }
+    },
+    "study": {
+      "scaling_runs": 201,
+      "numerical_checks_passed": 402,
+      "paired_comparisons": 54,
+      "qualified_comparisons": 44,
+      "qualified_faster": 39,
+      "qualified_slower": 5
+    }
+  },
+  "errors": []
+}

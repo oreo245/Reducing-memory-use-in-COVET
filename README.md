@@ -110,6 +110,12 @@ differ from bounded dense on **four consumer queries at G243** and **one at G64*
 The bounded dense implementation avoids the original native allocator's memory
 limit. These results do not establish exact interchangeability with native PRISM.
 
+A later [float64 refinement](docs/AGREEMENT_AND_PRECISION.md) resolves the observed
+support and consumer differences by rescanning affected rows against every
+candidate and using certified covariance classes for ties. The corrected G64
+and G243 graphs agree across all tested paths. It adds a separate CPU postprocess;
+the fast-mode timings and original outcomes above remain their recorded results.
+
 Three repeated small-input regimes test the selector's crossover behavior:
 
 | N=2,048 · median pipeline time | Bounded dense | Compact | Automatic | Choice |

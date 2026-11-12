@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-11-12T02:07:25.391222+00:00",
+  "scope": "Optional independent float64 graph-row refinement installed as a regular wheel into the verified CUDA environment; no historical benchmark retraining or retiming",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "wheel": {
+    "filename": "compact_covet-0.1.0-py3-none-any.whl",
+    "sha256": "904775a5d58aba77f6ec87b56ec4662948524564f7f29986464eac603083fe4a",
+    "bytes": 54574
+  },
+  "installed_modules": [
+    {
+      "module": "covet_compact",
+      "installed_path_relative": "Lib/site-packages/covet_compact/__init__.py",
+      "sha256": "931550a8fe0aa0706ac8e4aed75a1bdc4c45bab2956f1780c768d615d517805e"
+    },
+    {
+      "module": "covet_compact.core",
+      "installed_path_relative": "Lib/site-packages/covet_compact/core.py",
+      "sha256": "2341a286fedfc17d3fbf271951f45744f34cbf8b086746a60837dccc15ed619d"
+    },
+    {
+      "module": "covet_compact.compat",
+      "installed_path_relative": "Lib/site-packages/covet_compact/compat.py",
+      "sha256": "040fb95779d20e11e871e3668b42dd4967fd86a920fe6f67653a727c38c0276f"
+    },
+    {
+      "module": "covet_compact.cuda",
+      "installed_path_relative": "Lib/site-packages/covet_compact/cuda.py",
+      "sha256": "11c59b8deebceb8103cb23770e20342f0f0559913870896a022c043487e00dce"
+    },
+    {
+      "module": "covet_compact.search",
+      "installed_path_relative": "Lib/site-packages/covet_compact/search.py",
+      "sha256": "1f0517c3edf327cb283fe3658a15cbe8f2cbd8d32f2fbb865e402b2c7db290d5"
+    },
+    {
+      "module": "covet_compact.prism",
+      "installed_path_relative": "Lib/site-packages/covet_compact/prism.py",
+      "sha256": "ecd9550be59f61773a94cbc032a70bef5bcb89fe831fdd3615aa6cfeff9ee909"
+    },
+    {
+      "module": "covet_compact.selection",
+      "installed_path_relative": "Lib/site-packages/covet_compact/selection.py",
+      "sha256": "671bdfa674e3dbcfc40a9cdff44d3d22451ebecfda9998aa597607a2ee50a288"
+    },
+    {
+      "module": "covet_compact.refinement",
+      "installed_path_relative": "Lib/site-packages/covet_compact/refinement.py",
+      "sha256": "6e5ca8ca58232782828b461b2b261a1d1f1f934a5e3ba35f22fc16f1fbea2840"
+    },
+    {
+      "module": "prism_compact_adapter",
+      "installed_path_relative": "Lib/site-packages/prism_compact_adapter.py",
+      "sha256": "aae915e1663df490137fed43dc85f4fc4adc6e58330c31cc79eb31da295548d9"
+    },
+    {
+      "module": "prism_compact_io",
+      "installed_path_relative": "Lib/site-packages/prism_compact_io.py",
+      "sha256": "465c1b1d68bdfd7b8b74e645f0cfac2293fe97f1286e64d34e755e6478426689"
+    },
+    {
+      "module": "prism_zero_contract",
+      "installed_path_relative": "Lib/site-packages/prism_zero_contract.py",
+      "sha256": "06a0110f44049a4f90332169c3392d05875f95cf5468c32638d011a925ad7d09"
+    }
+  ],
+  "pytest": {
+    "tests": 73,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 5.38,
+    "external_archived_graph_fixture_supplied": true
+  },
+  "pip_check_passed": true,
+  "synthetic_cpu_cuda_graph_and_consumer_exact": true,
+  "logs": {
+    "build_wheel.log": "fabf23901499d489c1dfb7e4fac036a745c5b54eb0063ef46d6063172a082eeb",
+    "cpu_cuda_agreement.log": "e3db4dea1015860bf31bbd24b731908f40e993959fb2573928fa19d90ebc9d26",
+    "example_cpu.log": "12062e64e03e6867f5815ba94c6273ce3ced92e5e337fde6b590e3cac98b91f3",
+    "example_cuda.log": "2561b96019a33e1d84d04718fff38e04d0b47dec25c1e3d51170ad66ed4d99fd",
+    "final_tests.log": "a3106cb2c55f58485e578df84eff682edd7d1ba237053ff088fb9a5597e38ccf",
+    "install_wheel.log": "a7accba799aa0f1a9b9f9c418c463b76a2d8fdb73422b72d49250d3785b49b16",
+    "pip_check.log": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+  },
+  "historical_receipts_rewritten": false,
+  "features": [
+    "independent original-expression float64 full-candidate row refinement",
+    "certified equal-covariance class representatives and stable ID tie order",
+    "float64 corrected CSR weights; historical defaults retained"
+  ]
+}

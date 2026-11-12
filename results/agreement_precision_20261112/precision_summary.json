@@ -1,0 +1,1997 @@
+{
+  "arithmetic": {
+    "cancellation_handling": "Compact search retains a float64 fallback for cancellation-prone pairs",
+    "input_and_factor_construction": "float64 prepared expression and CPU float64 factor construction",
+    "new_selector_scope": "Not summarized here: its matched dense/compact experiments construct on CUDA in float64 and store/search in float32",
+    "public_fit_scope": "CompactCovet.fit casts centered input to its requested dtype before decomposition; its dtype semantics are not the historical adapter's storage-only choice",
+    "saved_graph_weights": "float32 for both methods",
+    "summarized_experiments": "Original scaling study and released-path replay",
+    "varied_precision": "factor storage and search arithmetic: float32 versus float64"
+  },
+  "description": "Aggregation of saved precision experiments; no numerical kernels or new benchmark timings were run",
+  "historical_scaling": {
+    "config_device_groups": 20,
+    "configurations": [
+      {
+        "config_id": "xn0512_g128_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 5.712287699687295,
+            "median": 5.512013400089927,
+            "min": 4.916281699901447
+          },
+          "peak_private_bytes": {
+            "max": 1223450624.0,
+            "median": 1220583424.0,
+            "min": 1220562944.0
+          },
+          "peak_rss_bytes": {
+            "max": 629100544.0,
+            "median": 628363264.0,
+            "min": 628133888.0
+          },
+          "representation_bytes": {
+            "max": 1572864.0,
+            "median": 1572864.0,
+            "min": 1572864.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.903765699826181,
+            "median": 5.576463299919851,
+            "min": 5.572108099935576
+          },
+          "peak_private_bytes": {
+            "max": 1236582400.0,
+            "median": 1231785984.0,
+            "min": 1230864384.0
+          },
+          "peak_rss_bytes": {
+            "max": 643858432.0,
+            "median": 643510272.0,
+            "min": 642772992.0
+          },
+          "representation_bytes": {
+            "max": 3145728.0,
+            "median": 3145728.0,
+            "min": 3145728.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 512,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.4042656872092125,
+            "median": 1.0116926239382642,
+            "min": 0.9754599895661081
+          },
+          "peak_private_bytes": {
+            "max": 1.013124645540607,
+            "median": 1.0091780371416874,
+            "min": 1.006059713285168
+          },
+          "peak_rss_bytes": {
+            "max": 1.024659570168634,
+            "median": 1.0244794689376797,
+            "min": 1.0217333272565092
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn0512_g128_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.059129800065421,
+            "median": 5.9889671000419185,
+            "min": 5.949341099942103
+          },
+          "peak_private_bytes": {
+            "max": 2364551168.0,
+            "median": 2354053120.0,
+            "min": 2353192960.0
+          },
+          "peak_rss_bytes": {
+            "max": 1337798656.0,
+            "median": 1328648192.0,
+            "min": 1323200512.0
+          },
+          "representation_bytes": {
+            "max": 1572864.0,
+            "median": 1572864.0,
+            "min": 1572864.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 12290560.0,
+            "median": 12290560.0,
+            "min": 12290560.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 5.923528800019994,
+            "median": 5.86222149990499,
+            "min": 5.858129999949597
+          },
+          "peak_private_bytes": {
+            "max": 2341433344.0,
+            "median": 2338922496.0,
+            "min": 2328014848.0
+          },
+          "peak_rss_bytes": {
+            "max": 1318973440.0,
+            "median": 1316245504.0,
+            "min": 1313513472.0
+          },
+          "representation_bytes": {
+            "max": 3145728.0,
+            "median": 3145728.0,
+            "min": 3145728.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 16053760.0,
+            "median": 16053760.0,
+            "min": 16053760.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 512,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 0.9890735248785277,
+            "median": 0.9853564287920958,
+            "min": 0.9668269525908401
+          },
+          "peak_private_bytes": {
+            "max": 0.9950026979512976,
+            "median": 0.989161295239943,
+            "min": 0.9889389615812918
+          },
+          "peak_rss_bytes": {
+            "max": 0.9947437988899448,
+            "median": 0.988608933432395,
+            "min": 0.9859282142977426
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.3061862112059988,
+            "median": 1.3061862112059988,
+            "min": 1.3061862112059988
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn1024_g128_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 5.780872700037435,
+            "median": 5.766772800125182,
+            "min": 5.68708920001518
+          },
+          "peak_private_bytes": {
+            "max": 1236512768.0,
+            "median": 1236123648.0,
+            "min": 1232969728.0
+          },
+          "peak_rss_bytes": {
+            "max": 643448832.0,
+            "median": 642990080.0,
+            "min": 642314240.0
+          },
+          "representation_bytes": {
+            "max": 3145728.0,
+            "median": 3145728.0,
+            "min": 3145728.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 5.862833399907686,
+            "median": 5.786758400034159,
+            "min": 5.749927600030787
+          },
+          "peak_private_bytes": {
+            "max": 1253916672.0,
+            "median": 1244209152.0,
+            "min": 1238843392.0
+          },
+          "peak_rss_bytes": {
+            "max": 654446592.0,
+            "median": 654442496.0,
+            "min": 653213696.0
+          },
+          "representation_bytes": {
+            "max": 6291456.0,
+            "median": 6291456.0,
+            "min": 6291456.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 1024,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0309023111316835,
+            "median": 1.001018133472596,
+            "min": 0.9970789207970828
+          },
+          "peak_private_bytes": {
+            "max": 1.0140749893170533,
+            "median": 1.0065410155473378,
+            "min": 1.0047638347208472
+          },
+          "peak_rss_bytes": {
+            "max": 1.0178111861383616,
+            "median": 1.0170918951951722,
+            "min": 1.0169690399515352
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn1024_g128_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 5.969876300077885,
+            "median": 5.942817000090145,
+            "min": 5.942236900096759
+          },
+          "peak_private_bytes": {
+            "max": 2336206848.0,
+            "median": 2332364800.0,
+            "min": 2324963328.0
+          },
+          "peak_rss_bytes": {
+            "max": 1308643328.0,
+            "median": 1307475968.0,
+            "min": 1302675456.0
+          },
+          "representation_bytes": {
+            "max": 3145728.0,
+            "median": 3145728.0,
+            "min": 3145728.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 16032256.0,
+            "median": 16032256.0,
+            "min": 16032256.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.199685200001113,
+            "median": 6.0870737999212,
+            "min": 6.0629162000259385
+          },
+          "peak_private_bytes": {
+            "max": 2375307264.0,
+            "median": 2341036032.0,
+            "min": 2338717696.0
+          },
+          "peak_rss_bytes": {
+            "max": 1351864320.0,
+            "median": 1320890368.0,
+            "min": 1319424000.0
+          },
+          "representation_bytes": {
+            "max": 6291456.0,
+            "median": 6291456.0,
+            "min": 6291456.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 23533056.0,
+            "median": 23533056.0,
+            "min": 23533056.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 1024,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0433251491370465,
+            "median": 1.0242741447076138,
+            "min": 1.0155848957786344
+          },
+          "peak_private_bytes": {
+            "max": 1.0167367097795614,
+            "median": 1.0069131000073994,
+            "min": 1.002723800324889
+          },
+          "peak_rss_bytes": {
+            "max": 1.0330273276722808,
+            "median": 1.0139826937830938,
+            "min": 1.0091382421493196
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.4678568006898094,
+            "median": 1.4678568006898094,
+            "min": 1.4678568006898094
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g064_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.14902999997139,
+            "median": 6.003330500097945,
+            "min": 5.983312999946065
+          },
+          "peak_private_bytes": {
+            "max": 1238237184.0,
+            "median": 1238077440.0,
+            "min": 1238040576.0
+          },
+          "peak_rss_bytes": {
+            "max": 645963776.0,
+            "median": 645947392.0,
+            "min": 645070848.0
+          },
+          "representation_bytes": {
+            "max": 3145728.0,
+            "median": 3145728.0,
+            "min": 3145728.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.258268899982795,
+            "median": 6.178107999963686,
+            "min": 6.118392399977893
+          },
+          "peak_private_bytes": {
+            "max": 1248567296.0,
+            "median": 1246183424.0,
+            "min": 1245126656.0
+          },
+          "peak_rss_bytes": {
+            "max": 649900032.0,
+            "median": 649080832.0,
+            "min": 648716288.0
+          },
+          "representation_bytes": {
+            "max": 6291456.0,
+            "median": 6291456.0,
+            "min": 6291456.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 64,
+        "k_spatial": 6,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0291134229346341,
+            "median": 1.0225760210159565,
+            "min": 1.0177652247609645
+          },
+          "peak_private_bytes": {
+            "max": 1.0085027261658992,
+            "median": 1.0065472350420988,
+            "min": 1.0055639356409443
+          },
+          "peak_rss_bytes": {
+            "max": 1.0062163466422838,
+            "median": 1.0061191360921231,
+            "min": 1.0042610934270098
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g064_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.118694300181232,
+            "median": 6.075995899969712,
+            "min": 6.043906899983995
+          },
+          "peak_private_bytes": {
+            "max": 2372349952.0,
+            "median": 2354728960.0,
+            "min": 2335105024.0
+          },
+          "peak_rss_bytes": {
+            "max": 1345531904.0,
+            "median": 1331302400.0,
+            "min": 1309138944.0
+          },
+          "representation_bytes": {
+            "max": 3145728.0,
+            "median": 3145728.0,
+            "min": 3145728.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 17342976.0,
+            "median": 17342976.0,
+            "min": 17342976.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.170198200037703,
+            "median": 6.125578899984248,
+            "min": 6.055592200020328
+          },
+          "peak_private_bytes": {
+            "max": 2373279744.0,
+            "median": 2338701312.0,
+            "min": 2338058240.0
+          },
+          "peak_rss_bytes": {
+            "max": 1346445312.0,
+            "median": 1315622912.0,
+            "min": 1315221504.0
+          },
+          "representation_bytes": {
+            "max": 6291456.0,
+            "median": 6291456.0,
+            "min": 6291456.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 25884160.0,
+            "median": 25884160.0,
+            "min": 25884160.0
+          }
+        },
+        "g": 64,
+        "k_spatial": 6,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.015504009814829,
+            "median": 1.0019334017266819,
+            "min": 1.0011251746639493
+          },
+          "peak_private_bytes": {
+            "max": 1.016348181177139,
+            "median": 0.9931934212929543,
+            "min": 0.9855452556773546
+          },
+          "peak_rss_bytes": {
+            "max": 1.0284968743546903,
+            "median": 0.9879209291592954,
+            "min": 0.9777716218314211
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.4924866412777138,
+            "median": 1.4924866412777138,
+            "min": 1.4924866412777138
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.256639799918048,
+            "median": 6.247762400074862,
+            "min": 6.215627399971709
+          },
+          "peak_private_bytes": {
+            "max": 1262706688.0,
+            "median": 1255444480.0,
+            "min": 1255157760.0
+          },
+          "peak_rss_bytes": {
+            "max": 665952256.0,
+            "median": 665309184.0,
+            "min": 657567744.0
+          },
+          "representation_bytes": {
+            "max": 6291456.0,
+            "median": 6291456.0,
+            "min": 6291456.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.661194399930537,
+            "median": 6.441715599969029,
+            "min": 6.33496359991841
+          },
+          "peak_private_bytes": {
+            "max": 1277542400.0,
+            "median": 1271554048.0,
+            "min": 1269223424.0
+          },
+          "peak_rss_bytes": {
+            "max": 678182912.0,
+            "median": 676999168.0,
+            "min": 674885632.0
+          },
+          "representation_bytes": {
+            "max": 12582912.0,
+            "median": 12582912.0,
+            "min": 12582912.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0716849597453117,
+            "median": 1.031043626097536,
+            "min": 1.012518508737132
+          },
+          "peak_private_bytes": {
+            "max": 1.0176016704458328,
+            "median": 1.0130631292117416,
+            "min": 1.005160926177022
+          },
+          "peak_rss_bytes": {
+            "max": 1.029550451915111,
+            "median": 1.0183656649404007,
+            "min": 1.0143939813703218
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.376023999997415,
+            "median": 6.225995499989949,
+            "min": 6.146052999887615
+          },
+          "peak_private_bytes": {
+            "max": 2361499648.0,
+            "median": 2346680320.0,
+            "min": 2345455616.0
+          },
+          "peak_rss_bytes": {
+            "max": 1342119936.0,
+            "median": 1328058368.0,
+            "min": 1326616576.0
+          },
+          "representation_bytes": {
+            "max": 6291456.0,
+            "median": 6291456.0,
+            "min": 6291456.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 23515648.0,
+            "median": 23515648.0,
+            "min": 23515648.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.181396899861284,
+            "median": 6.158773200004362,
+            "min": 6.145735900150612
+          },
+          "peak_private_bytes": {
+            "max": 2378330112.0,
+            "median": 2370473984.0,
+            "min": 2368315392.0
+          },
+          "peak_rss_bytes": {
+            "max": 1338195968.0,
+            "median": 1338023936.0,
+            "min": 1336971264.0
+          },
+          "representation_bytes": {
+            "max": 12582912.0,
+            "median": 12582912.0,
+            "min": 12582912.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 38491648.0,
+            "median": 38491648.0,
+            "min": 38491648.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 0.9999484059546819,
+            "median": 0.9928367117951278,
+            "min": 0.9659269162109269
+          },
+          "peak_private_bytes": {
+            "max": 1.0106667411778472,
+            "median": 1.0092194372687286,
+            "min": 1.0071270237174306
+          },
+          "peak_rss_bytes": {
+            "max": 1.0087285144852585,
+            "median": 1.007503862962746,
+            "min": 0.9961637765285382
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.6368525332578545,
+            "median": 1.6368525332578545,
+            "min": 1.6368525332578545
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k12",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 7.0934037999249995,
+            "median": 7.046367099974304,
+            "min": 7.03937410004437
+          },
+          "peak_private_bytes": {
+            "max": 1293131776.0,
+            "median": 1288777728.0,
+            "min": 1287987200.0
+          },
+          "peak_rss_bytes": {
+            "max": 695488512.0,
+            "median": 694644736.0,
+            "min": 693891072.0
+          },
+          "representation_bytes": {
+            "max": 12582912.0,
+            "median": 12582912.0,
+            "min": 12582912.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 7.594787399866618,
+            "median": 7.558681599912234,
+            "min": 7.507487199967727
+          },
+          "peak_private_bytes": {
+            "max": 1317572608.0,
+            "median": 1316122624.0,
+            "min": 1311301632.0
+          },
+          "peak_rss_bytes": {
+            "max": 723755008.0,
+            "median": 723582976.0,
+            "min": 723357696.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 12,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0778302197588192,
+            "median": 1.0737718286437696,
+            "min": 1.0583758392616962
+          },
+          "peak_private_bytes": {
+            "max": 1.0229702655430115,
+            "median": 1.0177791996351035,
+            "min": 1.017476950067219
+          },
+          "peak_rss_bytes": {
+            "max": 1.0427904395922247,
+            "median": 1.041334740640718,
+            "min": 1.0406426497523513
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k12",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.454614500049502,
+            "median": 6.126438700011931,
+            "min": 6.116674900054932
+          },
+          "peak_private_bytes": {
+            "max": 2400612352.0,
+            "median": 2383618048.0,
+            "min": 2369945600.0
+          },
+          "peak_rss_bytes": {
+            "max": 1368150016.0,
+            "median": 1344749568.0,
+            "min": 1340100608.0
+          },
+          "representation_bytes": {
+            "max": 12582912.0,
+            "median": 12582912.0,
+            "min": 12582912.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 43201024.0,
+            "median": 43201024.0,
+            "min": 43201024.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.532089300104417,
+            "median": 6.470862899906933,
+            "min": 6.364876300096512
+          },
+          "peak_private_bytes": {
+            "max": 2420551680.0,
+            "median": 2411241472.0,
+            "min": 2409537536.0
+          },
+          "peak_rss_bytes": {
+            "max": 1373114368.0,
+            "median": 1372569600.0,
+            "min": 1370603520.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 77862400.0,
+            "median": 77862400.0,
+            "min": 77862400.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 12,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0679150693534087,
+            "median": 1.05621931708781,
+            "min": 0.9860970473213696
+          },
+          "peak_private_bytes": {
+            "max": 1.0213532665053577,
+            "median": 1.0115888634184398,
+            "min": 1.003717878062472
+          },
+          "peak_rss_bytes": {
+            "max": 1.0246352846964755,
+            "median": 1.0206878906392778,
+            "min": 1.001793300421231
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.8023276485298125,
+            "median": 1.8023276485298125,
+            "min": 1.8023276485298125
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k24",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 10.430725199868903,
+            "median": 10.408858699956909,
+            "min": 10.374205600004643
+          },
+          "peak_private_bytes": {
+            "max": 1410023424.0,
+            "median": 1407021056.0,
+            "min": 1406914560.0
+          },
+          "peak_rss_bytes": {
+            "max": 812486656.0,
+            "median": 812367872.0,
+            "min": 812363776.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 14.813350699958391,
+            "median": 14.7382596997777,
+            "min": 14.716427100123838
+          },
+          "peak_private_bytes": {
+            "max": 1548910592.0,
+            "median": 1548165120.0,
+            "min": 1545416704.0
+          },
+          "peak_rss_bytes": {
+            "max": 943738880.0,
+            "median": 943099904.0,
+            "min": 942985216.0
+          },
+          "representation_bytes": {
+            "max": 50331648.0,
+            "median": 50331648.0,
+            "min": 50331648.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 24,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.4279021711264102,
+            "median": 1.4138367638888942,
+            "min": 1.4129659652008604
+          },
+          "peak_private_bytes": {
+            "max": 1.100927260287931,
+            "median": 1.1003141093007212,
+            "min": 1.0960220076457396
+          },
+          "peak_rss_bytes": {
+            "max": 1.1617195496417605,
+            "median": 1.1609271322832422,
+            "min": 1.1606162501701442
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k24",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.522732199984603,
+            "median": 6.396590700140223,
+            "min": 6.287886600126512
+          },
+          "peak_private_bytes": {
+            "max": 2474274816.0,
+            "median": 2449924096.0,
+            "min": 2440830976.0
+          },
+          "peak_rss_bytes": {
+            "max": 1387954176.0,
+            "median": 1370796032.0,
+            "min": 1369653248.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 109441536.0,
+            "median": 109441536.0,
+            "min": 109441536.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 7.530862099956721,
+            "median": 7.458662200020626,
+            "min": 7.372954900027253
+          },
+          "peak_private_bytes": {
+            "max": 2670608384.0,
+            "median": 2655162368.0,
+            "min": 2628726784.0
+          },
+          "peak_rss_bytes": {
+            "max": 1442418688.0,
+            "median": 1438916608.0,
+            "min": 1401085952.0
+          },
+          "representation_bytes": {
+            "max": 50331648.0,
+            "median": 50331648.0,
+            "min": 50331648.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 210343424.0,
+            "median": 210343424.0,
+            "min": 210343424.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 24,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.1725648646206357,
+            "median": 1.1660371203455493,
+            "min": 1.1545563835925226
+          },
+          "peak_private_bytes": {
+            "max": 1.0941390085013407,
+            "median": 1.0731073003007925,
+            "min": 1.0729829500807522
+          },
+          "peak_rss_bytes": {
+            "max": 1.050569996530976,
+            "median": 1.0392408574733811,
+            "min": 1.0220965915372595
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.9219706857915444,
+            "median": 1.9219706857915444,
+            "min": 1.9219706857915444
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k48",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 28.177943400107324,
+            "median": 28.079784799949266,
+            "min": 28.001607000012882
+          },
+          "peak_private_bytes": {
+            "max": 1753079808.0,
+            "median": 1658175488.0,
+            "min": 1658167296.0
+          },
+          "peak_rss_bytes": {
+            "max": 1153474560.0,
+            "median": 1054396416.0,
+            "min": 1054121984.0
+          },
+          "representation_bytes": {
+            "max": 50331648.0,
+            "median": 50331648.0,
+            "min": 50331648.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 40.41234580008313,
+            "median": 40.31457899988163,
+            "min": 40.116204300080426
+          },
+          "peak_private_bytes": {
+            "max": 2149040128.0,
+            "median": 2147659776.0,
+            "min": 2053160960.0
+          },
+          "peak_rss_bytes": {
+            "max": 1567465472.0,
+            "median": 1566343168.0,
+            "min": 1466609664.0
+          },
+          "representation_bytes": {
+            "max": 100663296.0,
+            "median": 100663296.0,
+            "min": 100663296.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 48,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.4432152340422655,
+            "median": 1.4307140314480185,
+            "min": 1.4286507031974442
+          },
+          "peak_private_bytes": {
+            "max": 1.2960269546572865,
+            "median": 1.2382109844723412,
+            "min": 1.2250781545708158
+          },
+          "peak_rss_bytes": {
+            "max": 1.4869867963971806,
+            "median": 1.3909471255258894,
+            "min": 1.3579347324313766
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g128_k48",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 7.181443899986334,
+            "median": 7.159147099941038,
+            "min": 7.137452600058168
+          },
+          "peak_private_bytes": {
+            "max": 2855272448.0,
+            "median": 2846760960.0,
+            "min": 2827296768.0
+          },
+          "peak_rss_bytes": {
+            "max": 1471799296.0,
+            "median": 1451491328.0,
+            "min": 1448325120.0
+          },
+          "representation_bytes": {
+            "max": 50331648.0,
+            "median": 50331648.0,
+            "min": 50331648.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 361198080.0,
+            "median": 361198080.0,
+            "min": 361198080.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 11.556202900013886,
+            "median": 11.441142799914815,
+            "min": 11.352735099964775
+          },
+          "peak_private_bytes": {
+            "max": 3309473792.0,
+            "median": 3306377216.0,
+            "min": 3301736448.0
+          },
+          "peak_rss_bytes": {
+            "max": 1528008704.0,
+            "median": 1523982336.0,
+            "min": 1521598464.0
+          },
+          "representation_bytes": {
+            "max": 100663296.0,
+            "median": 100663296.0,
+            "min": 100663296.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 713856512.0,
+            "median": 713856512.0,
+            "min": 713856512.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 48,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.6141871005987658,
+            "median": 1.5931535439463067,
+            "min": 1.5905864089202153
+          },
+          "peak_private_bytes": {
+            "max": 1.1694482352975264,
+            "median": 1.1598221608322183,
+            "min": 1.159074607510099
+          },
+          "peak_rss_bytes": {
+            "max": 1.0505917787299028,
+            "median": 1.0499424327253024,
+            "min": 1.0381909463829504
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.9763574380018853,
+            "median": 1.9763574380018853,
+            "min": 1.9763574380018853
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g243_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.733202700037509,
+            "median": 6.637216200004332,
+            "min": 6.635960699990392
+          },
+          "peak_private_bytes": {
+            "max": 1289293824.0,
+            "median": 1283358720.0,
+            "min": 1282260992.0
+          },
+          "peak_rss_bytes": {
+            "max": 687845376.0,
+            "median": 686854144.0,
+            "min": 686706688.0
+          },
+          "representation_bytes": {
+            "max": 11943936.0,
+            "median": 11943936.0,
+            "min": 11943936.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 7.058262699982151,
+            "median": 6.847016000072472,
+            "min": 6.846544099971652
+          },
+          "peak_private_bytes": {
+            "max": 1321771008.0,
+            "median": 1321205760.0,
+            "min": 1320493056.0
+          },
+          "peak_rss_bytes": {
+            "max": 721453056.0,
+            "median": 720842752.0,
+            "min": 720248832.0
+          },
+          "representation_bytes": {
+            "max": 23887872.0,
+            "median": 23887872.0,
+            "min": 23887872.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 243,
+        "k_spatial": 6,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.063437213327109,
+            "median": 1.03180478451031,
+            "min": 1.0168332077591413
+          },
+          "peak_private_bytes": {
+            "max": 1.0308127723189757,
+            "median": 1.029490616621984,
+            "min": 1.0241986980928872
+          },
+          "peak_rss_bytes": {
+            "max": 1.050373011944731,
+            "median": 1.0497098173012114,
+            "min": 1.0471086339032103
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn2048_g243_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 0,
+          "complete_primary_process_seconds": {
+            "max": 6.478160399827175,
+            "median": 6.264995099976659,
+            "min": 6.133570599835366
+          },
+          "peak_private_bytes": {
+            "max": 2395144192.0,
+            "median": 2393436160.0,
+            "min": 2318450688.0
+          },
+          "peak_rss_bytes": {
+            "max": 1361506304.0,
+            "median": 1361014784.0,
+            "min": 1360510976.0
+          },
+          "representation_bytes": {
+            "max": 11943936.0,
+            "median": 11943936.0,
+            "min": 11943936.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 35990016.0,
+            "median": 35990016.0,
+            "min": 35990016.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.354648999986239,
+            "median": 6.344361600000411,
+            "min": 6.307396500022151
+          },
+          "peak_private_bytes": {
+            "max": 2446598144.0,
+            "median": 2442268672.0,
+            "min": 2430717952.0
+          },
+          "peak_rss_bytes": {
+            "max": 1394188288.0,
+            "median": 1390759936.0,
+            "min": 1388662784.0
+          },
+          "representation_bytes": {
+            "max": 23887872.0,
+            "median": 23887872.0,
+            "min": 23887872.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 61146112.0,
+            "median": 61146112.0,
+            "min": 61146112.0
+          }
+        },
+        "g": 243,
+        "k_spatial": 6,
+        "n": 2048,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.036043996975727,
+            "median": 1.0126682461450047,
+            "min": 0.9736400630324652
+          },
+          "peak_private_bytes": {
+            "max": 1.048423399549139,
+            "median": 1.0222115738403483,
+            "min": 1.0196750075245573
+          },
+          "peak_rss_bytes": {
+            "max": 1.0243740952633178,
+            "median": 1.0222335288238056,
+            "min": 1.0199459083811926
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.6989742933151237,
+            "median": 1.6989742933151237,
+            "min": 1.6989742933151237
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn4096_g128_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 8.21389420016203,
+            "median": 8.173278599977493,
+            "min": 8.07001989998389
+          },
+          "peak_private_bytes": {
+            "max": 1307344896.0,
+            "median": 1304932352.0,
+            "min": 1297211392.0
+          },
+          "peak_rss_bytes": {
+            "max": 701091840.0,
+            "median": 700878848.0,
+            "min": 700567552.0
+          },
+          "representation_bytes": {
+            "max": 12582912.0,
+            "median": 12582912.0,
+            "min": 12582912.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 8.968129000044428,
+            "median": 8.960592900053598,
+            "min": 8.832154699950479
+          },
+          "peak_private_bytes": {
+            "max": 1330053120.0,
+            "median": 1328869376.0,
+            "min": 1322393600.0
+          },
+          "peak_rss_bytes": {
+            "max": 736739328.0,
+            "median": 735191040.0,
+            "min": 734945280.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 4096,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.0963278432816757,
+            "median": 1.0944402627765653,
+            "min": 1.0918242652635481
+          },
+          "peak_private_bytes": {
+            "max": 1.0194125708078887,
+            "median": 1.0183434980083934,
+            "min": 1.0173697270471465
+          },
+          "peak_rss_bytes": {
+            "max": 1.0511650196069264,
+            "median": 1.0490712535884048,
+            "min": 1.0486372798177197
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn4096_g128_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.462531899916939,
+            "median": 6.453661000006832,
+            "min": 6.390222299960442
+          },
+          "peak_private_bytes": {
+            "max": 2384621568.0,
+            "median": 2383437824.0,
+            "min": 2380156928.0
+          },
+          "peak_rss_bytes": {
+            "max": 1366728704.0,
+            "median": 1365000192.0,
+            "min": 1362448384.0
+          },
+          "representation_bytes": {
+            "max": 12582912.0,
+            "median": 12582912.0,
+            "min": 12582912.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 38482432.0,
+            "median": 38482432.0,
+            "min": 38482432.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 3,
+          "complete_primary_process_seconds": {
+            "max": 6.895359399961308,
+            "median": 6.748874699929729,
+            "min": 6.6948218998732045
+          },
+          "peak_private_bytes": {
+            "max": 2448388096.0,
+            "median": 2417307648.0,
+            "min": 2416254976.0
+          },
+          "peak_rss_bytes": {
+            "max": 1411747840.0,
+            "median": 1384738816.0,
+            "min": 1382408192.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 68408832.0,
+            "median": 68408832.0,
+            "min": 68408832.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 4096,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.079048439363994,
+            "median": 1.044308144926367,
+            "min": 1.0373680767964288
+          },
+          "peak_private_bytes": {
+            "max": 1.0272506676473723,
+            "median": 1.0156085170532083,
+            "min": 1.013265588311579
+          },
+          "peak_rss_bytes": {
+            "max": 1.0342473563549506,
+            "median": 1.0163605698841653,
+            "min": 1.011472275334608
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.7776639480581684,
+            "median": 1.7776639480581684,
+            "min": 1.7776639480581684
+          }
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn8192_g128_k06",
+        "device": "cpu",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 0,
+          "complete_primary_process_seconds": {
+            "max": 15.770822399994358,
+            "median": 15.720871999976225,
+            "min": 15.718213199987076
+          },
+          "peak_private_bytes": {
+            "max": 1363955712.0,
+            "median": 1360998400.0,
+            "min": 1356275712.0
+          },
+          "peak_rss_bytes": {
+            "max": 770433024.0,
+            "median": 770387968.0,
+            "min": 770330624.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 0,
+          "complete_primary_process_seconds": {
+            "max": 20.28378179995343,
+            "median": 19.428787000011653,
+            "min": 19.285772600094788
+          },
+          "peak_private_bytes": {
+            "max": 1401122816.0,
+            "median": 1400827904.0,
+            "min": 1395982336.0
+          },
+          "peak_rss_bytes": {
+            "max": 809222144.0,
+            "median": 808710144.0,
+            "min": 808591360.0
+          },
+          "representation_bytes": {
+            "max": 50331648.0,
+            "median": 50331648.0,
+            "min": 50331648.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 8192,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.2861587864917359,
+            "median": 1.236068422842593,
+            "min": 1.2267622686657556
+          },
+          "peak_private_bytes": {
+            "max": 1.0330663622471477,
+            "median": 1.0270332765760652,
+            "min": 1.0257046121435558
+          },
+          "peak_rss_bytes": {
+            "max": 1.050408596204867,
+            "median": 1.0498221397465823,
+            "min": 1.049528427275724
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": null
+        },
+        "repeats_per_family": 3
+      },
+      {
+        "config_id": "xn8192_g128_k06",
+        "device": "cuda",
+        "factor32": {
+          "certified_ordered_consumer_exact_workers": 0,
+          "complete_primary_process_seconds": {
+            "max": 7.654662099899724,
+            "median": 7.650629199924879,
+            "min": 7.621363700018264
+          },
+          "peak_private_bytes": {
+            "max": 2481991680.0,
+            "median": 2479644672.0,
+            "min": 2390589440.0
+          },
+          "peak_rss_bytes": {
+            "max": 1431932928.0,
+            "median": 1431261184.0,
+            "min": 1429794816.0
+          },
+          "representation_bytes": {
+            "max": 25165824.0,
+            "median": 25165824.0,
+            "min": 25165824.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 51089920.0,
+            "median": 51089920.0,
+            "min": 51089920.0
+          }
+        },
+        "factor64": {
+          "certified_ordered_consumer_exact_workers": 0,
+          "complete_primary_process_seconds": {
+            "max": 9.764178700046614,
+            "median": 9.179873700020835,
+            "min": 9.096121800132096
+          },
+          "peak_private_bytes": {
+            "max": 2575302656.0,
+            "median": 2500489216.0,
+            "min": 2489974784.0
+          },
+          "peak_rss_bytes": {
+            "max": 1501114368.0,
+            "median": 1486409728.0,
+            "min": 1461207040.0
+          },
+          "representation_bytes": {
+            "max": 50331648.0,
+            "median": 50331648.0,
+            "min": 50331648.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 94273024.0,
+            "median": 94273024.0,
+            "min": 94273024.0
+          }
+        },
+        "g": 128,
+        "k_spatial": 6,
+        "n": 8192,
+        "paired_float64_over_float32_ratios": {
+          "complete_primary_process_seconds": {
+            "max": 1.2755858550796806,
+            "median": 1.1998848016462451,
+            "min": 1.1935031784548344
+          },
+          "peak_private_bytes": {
+            "max": 1.0772668083064902,
+            "median": 1.0074526986327368,
+            "min": 1.004165964630597
+          },
+          "peak_rss_bytes": {
+            "max": 1.0483133243514602,
+            "median": 1.0385314327087907,
+            "min": 1.0219697425452128
+          },
+          "representation_bytes": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0
+          },
+          "torch_primary_peak_allocated_bytes": {
+            "max": 1.8452372601092348,
+            "median": 1.8452372601092348,
+            "min": 1.8452372601092348
+          }
+        },
+        "repeats_per_family": 3
+      }
+    ],
+    "families": {
+      "factor32": {
+        "certified_exact_workers_by_device": {
+          "cpu": 27,
+          "cuda": 24
+        },
+        "certified_ordered_consumer_exact_workers": 51,
+        "numerical_graph_checks_passed": 60,
+        "original_ordered_consumer_exact_workers": 36,
+        "per_worker_maximum_errors": {
+          "graph_max_absolute_error_vs_svd": {
+            "max": 0.0002537027600908459,
+            "median": 8.36780004771498e-05,
+            "min": 3.2350964591643105e-05
+          },
+          "pair_max_absolute_error": {
+            "max": 0.00010577073636852674,
+            "median": 4.7334076421989835e-05,
+            "min": 9.858095069148476e-06
+          },
+          "root_max_relative_error": {
+            "max": 8.993173938537263e-08,
+            "median": 5.906117577264637e-08,
+            "min": 5.625407838164177e-08
+          }
+        },
+        "workers": 60
+      },
+      "factor64": {
+        "certified_exact_workers_by_device": {
+          "cpu": 27,
+          "cuda": 27
+        },
+        "certified_ordered_consumer_exact_workers": 54,
+        "numerical_graph_checks_passed": 60,
+        "original_ordered_consumer_exact_workers": 36,
+        "per_worker_maximum_errors": {
+          "graph_max_absolute_error_vs_svd": {
+            "max": 3.8146318814824554e-06,
+            "median": 3.1962907200977497e-06,
+            "min": 9.470375630371564e-07
+          },
+          "pair_max_absolute_error": {
+            "max": 1.6484591469634324e-12,
+            "median": 4.902744876744691e-13,
+            "min": 1.8118839761882555e-13
+          },
+          "root_max_relative_error": {
+            "max": 2.1615951116950548e-14,
+            "median": 6.06968642772826e-15,
+            "min": 3.15485487279358e-15
+          }
+        },
+        "workers": 60
+      }
+    },
+    "matched_certified_ordered_consumer_outcomes": {
+      "both_exact": 51,
+      "float32_only_exact": 0,
+      "float64_only_exact": 3,
+      "neither_exact": 6
+    },
+    "matched_precision_pairs": 60,
+    "paired_ratios_by_device": {
+      "cpu": {
+        "complete_primary_process_seconds": {
+          "max": 1.4432152340422655,
+          "median": 1.0727283941945407,
+          "min": 0.9754599895661081
+        },
+        "peak_private_bytes": {
+          "max": 1.2960269546572865,
+          "median": 1.0180613488217485,
+          "min": 1.0047638347208472
+        },
+        "peak_rss_bytes": {
+          "max": 1.4869867963971806,
+          "median": 1.0449495367477175,
+          "min": 1.0042610934270098
+        },
+        "representation_bytes": {
+          "max": 2.0,
+          "median": 2.0,
+          "min": 2.0
+        },
+        "torch_primary_peak_allocated_bytes": null
+      },
+      "cuda": {
+        "complete_primary_process_seconds": {
+          "max": 1.6141871005987658,
+          "median": 1.0367060368860779,
+          "min": 0.9659269162109269
+        },
+        "peak_private_bytes": {
+          "max": 1.1694482352975264,
+          "median": 1.0144370526823936,
+          "min": 0.9855452556773546
+        },
+        "peak_rss_bytes": {
+          "max": 1.0505917787299028,
+          "median": 1.0213288165922454,
+          "min": 0.9777716218314211
+        },
+        "representation_bytes": {
+          "max": 2.0,
+          "median": 2.0,
+          "min": 2.0
+        },
+        "torch_primary_peak_allocated_bytes": {
+          "max": 1.9763574380018853,
+          "median": 1.7383191206866462,
+          "min": 1.3061862112059988
+        }
+      }
+    },
+    "ratio_direction": "float64 / float32; a runtime ratio above 1 means float64 is slower",
+    "repetitions_per_config_device_precision": 3,
+    "timing_definition": "complete_primary_process_seconds: guarded process wall time minus recorded diagnostic extras",
+    "workers": 120
+  },
+  "interpretation_limits": [
+    "Numerical root/distance accuracy is distinct from biological prediction accuracy; these precision runs do not establish better biological predictions.",
+    "Float64 arithmetic cannot restore precision absent from the prepared source data.",
+    "Twice the factor-storage bytes does not imply twice the process memory; host peaks include imports and diagnostic work.",
+    "Error summaries aggregate each worker's maximum checked error, not every cell or every possible pair.",
+    "Exact consumer counts are observations across repeated fixed configurations, not independent biological samples or a universal success probability.",
+    "Float64 reduces arithmetic error but does not guarantee exact neighbor order against a float32 legacy baseline, particularly at ties.",
+    "No timings or numerical results in the frozen source tables are rewritten by this summary."
+  ],
+  "released_whole_xenium_single_observations": {
+    "families": {
+      "factor32": {
+        "adjusted_primary_process_seconds": 137.68186830000195,
+        "graph_max_absolute_error_vs_svd": 6.182085714989682e-05,
+        "peak_host_private_commit_bytes": 2976030720,
+        "peak_host_working_set_bytes": 1918353408,
+        "sampled_pair_max_absolute_error": 2.818712838958959e-05,
+        "sampled_root_max_relative_error": 7.918896405901613e-08,
+        "shared_consumer_differing_rows": 4,
+        "shared_full_qualification_passed": false,
+        "shared_numerical_graph_passed": true,
+        "tag": "second_xenium_g064__factor32__cuda__r0",
+        "torch_primary_peak_allocated_bytes": 143736832
+      },
+      "factor64": {
+        "adjusted_primary_process_seconds": 214.32115769999655,
+        "graph_max_absolute_error_vs_svd": 9.536725791292611e-07,
+        "peak_host_private_commit_bytes": 3270500352,
+        "peak_host_working_set_bytes": 2066882560,
+        "sampled_pair_max_absolute_error": 6.110667527536862e-12,
+        "sampled_root_max_relative_error": 4.2246704605468753e-13,
+        "shared_consumer_differing_rows": 3,
+        "shared_full_qualification_passed": false,
+        "shared_numerical_graph_passed": true,
+        "tag": "second_xenium_g064__factor64__cuda__r0",
+        "torch_primary_peak_allocated_bytes": 279810048
+      }
+    },
+    "float64_over_float32_runtime_ratio": 1.5566403938752589,
+    "float64_over_float32_torch_peak_ratio": 1.9466830046734298,
+    "g": 64,
+    "k_spatial": 6,
+    "n": 74132,
+    "repetitions_per_family": 1,
+    "timing_interpretation": "Descriptive single observations, not repeated-study speed estimates"
+  },
+  "schema_version": 1,
+  "sources": {
+    "released_compatibility": {
+      "content_origin": "HEAD blob",
+      "git_blob_sha1": "971f3c33ec2571d1be616fe508422f5a9f640050",
+      "path": "results/cuda_replay_20261111/released_compatibility.csv",
+      "sha256": "30106267397f1510e193b54592a224f75053af6e3993a3f04f8e46c0e86423e2",
+      "working_copy_byte_identical_to_head": true,
+      "working_copy_equivalent_to_head_ignoring_line_endings": true
+    },
+    "released_runs": {
+      "content_origin": "HEAD blob",
+      "git_blob_sha1": "97f2460201a6f092e6c874def88b258e2636dd7e",
+      "path": "results/cuda_replay_20261111/released_replay.csv",
+      "sha256": "11f000e098a1df02daf112534e0bdfcec6142ee6e7329fa4790c92af531d9611",
+      "working_copy_byte_identical_to_head": true,
+      "working_copy_equivalent_to_head_ignoring_line_endings": true
+    },
+    "scaling_compatibility": {
+      "content_origin": "HEAD blob",
+      "git_blob_sha1": "ca8efc4eba03d56be11ed872c4fd3f89719af662",
+      "path": "results/scaling_compatibility.csv",
+      "sha256": "578624a3ece30af60defb06920b004fa2f6e05c98ed9b61139dae4355f152aba",
+      "working_copy_byte_identical_to_head": false,
+      "working_copy_equivalent_to_head_ignoring_line_endings": true
+    },
+    "scaling_runs": {
+      "content_origin": "HEAD blob",
+      "git_blob_sha1": "0a6b7b2396d8f826a1c9ce41060097625196e38b",
+      "path": "results/scaling_runs.csv",
+      "sha256": "15a888b759aabe6d5d1adb9a2e489db75b72c3d7bfdbba9f03bff3ff623abb5d",
+      "working_copy_byte_identical_to_head": false,
+      "working_copy_equivalent_to_head_ignoring_line_endings": true
+    }
+  }
+}

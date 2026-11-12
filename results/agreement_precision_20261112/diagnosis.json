@@ -1,0 +1,4613 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-12T01:52:14.233265+00:00",
+  "scope": "Only archived graph-support disagreement rows and ordered-consumer disagreement rows. Independent float64 SciPy thin-SVD roots for their queries and the union of their retained candidates. This does not scan omitted candidates or certify every full-input cutoff.",
+  "runtime": {
+    "python": "3.12.10",
+    "platform": "Windows",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "compact_covet": "0.1.0",
+    "device": "CPU; no CUDA calls or timed workers",
+    "threads": 4
+  },
+  "source_sha256": {
+    "scripts/diagnose_agreement.py": "16adc6774488520fc690829a85551eee29f825eebe2d1743fb26c3a8978f73db",
+    "covet_compact/core.py": "2341a286fedfc17d3fbf271951f45744f34cbf8b086746a60837dccc15ed619d",
+    "prism_zero_contract.py": "06a0110f44049a4f90332169c3392d05875f95cf5468c32638d011a925ad7d09"
+  },
+  "artifacts": {
+    "data/xenium_scaling/X.npy": {
+      "sha256": "5c7bb78621341e296a74d495277c48f581bb1879bca75fc9ca8e79731a181093",
+      "bytes": 72056432
+    },
+    "settings/selections/xenium_rows_n74132.npy": {
+      "sha256": "5979d5e87e4fa4e8ea88e3801587e0deac15795d68dabdc8a893e3187bf64a8f",
+      "bytes": 593184
+    },
+    "data/xenium_scaling/metadata.npz": {
+      "sha256": "0c74bbdc8648cd73e940bc829e2f0308b012d433635fe698c34f4c354ae5f686",
+      "bytes": 1073037
+    },
+    "settings/selections/xenium_genes_g064.npy": {
+      "sha256": "e59dc1dc4abcdbb6428e92a71180ae5aeb2747a990654bf1608a8a94ee96b5bd",
+      "bytes": 640
+    },
+    "selection_runs/second_xenium_g064__g64__dense__float32__cuda__r0/result.json": {
+      "sha256": "66256596584ecd5e0858c1b1e56593d4ff395ff45dfc00783fb1de52de8d83e0",
+      "bytes": 5920
+    },
+    "selection_runs/second_xenium_g064__g64__dense__float32__cuda__r0/graph.npz": {
+      "sha256": "0b9fdc0e38857b7a7355bafa663356172da16b24f35d6e1387e138296ed12f1f",
+      "bytes": 10949964
+    },
+    "selection_runs/second_xenium_g064__g64__dense__float32__cuda__r0/consumer.npy": {
+      "sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b",
+      "bytes": 2965408
+    },
+    "selection_runs/second_xenium_g064__g64__compact__float32__cuda__r0/result.json": {
+      "sha256": "27f60e470f4fe13a8d2faab3e6eb3e9cfb7e44b8b507df9a7c9b011aebfa5d1a",
+      "bytes": 5936
+    },
+    "selection_runs/second_xenium_g064__g64__compact__float32__cuda__r0/graph.npz": {
+      "sha256": "1c2d5f6881202325c1b0d7b9d0a962f4d3157a6e380053e84e8b86e764d6aeba",
+      "bytes": 11036682
+    },
+    "selection_runs/second_xenium_g064__g64__compact__float32__cuda__r0/consumer.npy": {
+      "sha256": "0521a64af05b9062708807f8bfdb26ab49b9a2aa1cfe3a8292aac0ae3a9345ba",
+      "bytes": 2965408
+    },
+    "selection_runs/second_xenium_g064__g64__auto__float32__cuda__r0/result.json": {
+      "sha256": "c270af7e6c28f71e61de00d8c8846528ff61a44a87c0f499e1d024d20e4e91ca",
+      "bytes": 13748
+    },
+    "selection_runs/second_xenium_g064__g64__auto__float32__cuda__r0/graph.npz": {
+      "sha256": "1c2d5f6881202325c1b0d7b9d0a962f4d3157a6e380053e84e8b86e764d6aeba",
+      "bytes": 11036682
+    },
+    "selection_runs/second_xenium_g064__g64__auto__float32__cuda__r0/consumer.npy": {
+      "sha256": "0521a64af05b9062708807f8bfdb26ab49b9a2aa1cfe3a8292aac0ae3a9345ba",
+      "bytes": 2965408
+    },
+    "settings/selections/xenium_genes_g243.npy": {
+      "sha256": "5a8ee00b14c464fbd4c2c49d2bcec79bb76e3b5667dcdb4543cbc8660c33fe0a",
+      "bytes": 2072
+    },
+    "selection_runs/second_xenium_g064__g243__dense__float32__cuda__r0/result.json": {
+      "sha256": "2c5a54cdced23996d43ec0047995ca0f950ebb69694f0824e49228d9fe85dc49",
+      "bytes": 5935
+    },
+    "selection_runs/second_xenium_g064__g243__dense__float32__cuda__r0/graph.npz": {
+      "sha256": "4a5d3f7bc6f92966ae9bc165eb8733bae31458d119ad2bb6b9ee46194ac0aa87",
+      "bytes": 10195590
+    },
+    "selection_runs/second_xenium_g064__g243__dense__float32__cuda__r0/consumer.npy": {
+      "sha256": "3d450d423d2ce26b220a9a5d237d507b4fd8982fdac2443eab820e2b7019edc0",
+      "bytes": 2965408
+    },
+    "selection_runs/second_xenium_g064__g243__compact__float32__cuda__r0/result.json": {
+      "sha256": "825fa5e8d91cf36316f0a00f275aec14c7382aec80db25a1ca5752aa61947623",
+      "bytes": 5945
+    },
+    "selection_runs/second_xenium_g064__g243__compact__float32__cuda__r0/graph.npz": {
+      "sha256": "02bc86c84326e855c3fb70e602cd346e85a3e15254ef9a7fa04570ffb9655827",
+      "bytes": 10344842
+    },
+    "selection_runs/second_xenium_g064__g243__compact__float32__cuda__r0/consumer.npy": {
+      "sha256": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad",
+      "bytes": 2965408
+    },
+    "selection_runs/second_xenium_g064__g243__auto__float32__cuda__r0/result.json": {
+      "sha256": "aad67a163e5418a0323ff0a5469d15796f6f030b3fb94be7cc3963f5eb75120d",
+      "bytes": 13752
+    },
+    "selection_runs/second_xenium_g064__g243__auto__float32__cuda__r0/graph.npz": {
+      "sha256": "525414864e87bdeacc29fa38be5552825642ff1262d612811de0021da5af2d13",
+      "bytes": 10344845
+    },
+    "selection_runs/second_xenium_g064__g243__auto__float32__cuda__r0/consumer.npy": {
+      "sha256": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad",
+      "bytes": 2965408
+    }
+  },
+  "checks": {
+    "g64_original_expression_identity_matches_all_three_modes": true,
+    "g64_dense_winner_matches_oracle_on_all_genuinely_unequal_disputed_pairs": true,
+    "g64_rebuilt_factor64_f64_accumulation_matches_oracle_disputed_pair_ordering": true,
+    "g64_rebuilt_factor32_f64_accumulation_matches_oracle_disputed_pair_ordering": true,
+    "g64_genuinely_unequal_disputed_pairs": 7,
+    "g243_original_expression_identity_matches_all_three_modes": true,
+    "g243_dense_winner_matches_oracle_on_all_genuinely_unequal_disputed_pairs": true,
+    "g243_rebuilt_factor64_f64_accumulation_matches_oracle_disputed_pair_ordering": true,
+    "g243_rebuilt_factor32_f64_accumulation_matches_oracle_disputed_pair_ordering": true,
+    "g243_genuinely_unequal_disputed_pairs": 6
+  },
+  "panels": {
+    "64": {
+      "expression_sha256": "ff2369497c44b19027690ed4842ba947bb91ae39e788f5670c2491acc7869404",
+      "alpha": 1.0527896683828129e-07,
+      "package_alpha": 1.0527896683828129e-07,
+      "ridge_absolute_difference": 0.0,
+      "consumer_queries": [
+        36216
+      ],
+      "support_queries": [
+        20458,
+        21558,
+        31935,
+        37482,
+        42106,
+        67096
+      ],
+      "independent_root_count": 218,
+      "nontrivial_certified_groups": [
+        [
+          7788,
+          8067
+        ],
+        [
+          60033,
+          60034
+        ]
+      ],
+      "queries": [
+        {
+          "query": 20458,
+          "query_group_members": [
+            20458
+          ],
+          "consumer_dense": [
+            20456,
+            20448,
+            20452,
+            20453,
+            20455
+          ],
+          "consumer_compact": [
+            20456,
+            20448,
+            20452,
+            20453,
+            20455
+          ],
+          "support_dense_only": [
+            18983
+          ],
+          "support_compact_only": [
+            20300
+          ],
+          "disputed_donors": [
+            18983,
+            20300
+          ],
+          "comparisons": [
+            {
+              "donor_a": 18983,
+              "donor_b": 20300,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                18983
+              ],
+              "donor_b_group_members": [
+                20300
+              ],
+              "max_covariance_absolute_difference": 1.2274147665520685,
+              "root_relative_difference": 0.6222129641459202,
+              "oracle_distance_a": 6.467014577498356,
+              "oracle_distance_b": 6.467019648948112,
+              "oracle_gap_b_minus_a": 5.071449756144375e-06,
+              "dense_weights": [
+                6.467014312744141,
+                null
+              ],
+              "compact_weights": [
+                null,
+                6.466999053955078
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              18983,
+              20300
+            ],
+            "factor64_distances": [
+              6.46701457749834,
+              6.467019648948124
+            ],
+            "factor32_distances": [
+              6.46701455686404,
+              6.467019664884763
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 20456,
+              "oracle": 3.2953339270268316,
+              "dense": 3.2953319549560547,
+              "compact": 3.2953262329101562
+            },
+            {
+              "id": 20448,
+              "oracle": 3.6695404868995016,
+              "dense": 3.669544219970703,
+              "compact": 3.6695289611816406
+            },
+            {
+              "id": 20452,
+              "oracle": 4.675706440783306,
+              "dense": 4.675708770751953,
+              "compact": 4.675693511962891
+            },
+            {
+              "id": 20453,
+              "oracle": 4.690938729710568,
+              "dense": 4.690938949584961,
+              "compact": 4.690944671630859
+            },
+            {
+              "id": 20455,
+              "oracle": 4.837409872540078,
+              "dense": 4.837411880493164,
+              "compact": 4.837409973144531
+            },
+            {
+              "id": 20450,
+              "oracle": 5.108044044224812,
+              "dense": 5.108043670654297,
+              "compact": 5.108041763305664
+            },
+            {
+              "id": 2294,
+              "oracle": 5.214404171100706,
+              "dense": 5.214405059814453,
+              "compact": 5.21440315246582
+            },
+            {
+              "id": 21907,
+              "oracle": 5.558186511257946,
+              "dense": 5.558183670043945,
+              "compact": 5.5581817626953125
+            },
+            {
+              "id": 20270,
+              "oracle": 5.607651466353229,
+              "dense": 5.607654571533203,
+              "compact": 5.6076507568359375
+            },
+            {
+              "id": 2024,
+              "oracle": 5.705199576612081,
+              "dense": 5.705198287963867,
+              "compact": 5.705188751220703
+            },
+            {
+              "id": 20262,
+              "oracle": 5.778411501390281,
+              "dense": 5.778413772583008,
+              "compact": 5.778423309326172
+            },
+            {
+              "id": 21906,
+              "oracle": 5.780186376745625,
+              "dense": 5.780189514160156,
+              "compact": 5.780181884765625
+            },
+            {
+              "id": 20459,
+              "oracle": 5.851121083130341,
+              "dense": 5.8511199951171875,
+              "compact": 5.851112365722656
+            },
+            {
+              "id": 21008,
+              "oracle": 5.927491253039948,
+              "dense": 5.927490234375,
+              "compact": 5.927494049072266
+            },
+            {
+              "id": 26658,
+              "oracle": 5.959464019710993,
+              "dense": 5.959465026855469,
+              "compact": 5.9594573974609375
+            },
+            {
+              "id": 2298,
+              "oracle": 6.0585656861289285,
+              "dense": 6.058567047119141,
+              "compact": 6.058555603027344
+            },
+            {
+              "id": 21592,
+              "oracle": 6.071645076881745,
+              "dense": 6.071647644042969,
+              "compact": 6.071636199951172
+            },
+            {
+              "id": 21801,
+              "oracle": 6.127553674585212,
+              "dense": 6.127555847167969,
+              "compact": 6.127557754516602
+            },
+            {
+              "id": 27381,
+              "oracle": 6.142568590306544,
+              "dense": 6.142570495605469,
+              "compact": 6.142570495605469
+            },
+            {
+              "id": 20467,
+              "oracle": 6.177635957777202,
+              "dense": 6.177633285522461,
+              "compact": 6.177633285522461
+            },
+            {
+              "id": 21781,
+              "oracle": 6.290090954235638,
+              "dense": 6.290090560913086,
+              "compact": 6.290090560913086
+            },
+            {
+              "id": 21825,
+              "oracle": 6.336114662584497,
+              "dense": 6.336116790771484,
+              "compact": 6.336111068725586
+            },
+            {
+              "id": 21791,
+              "oracle": 6.3647966385202235,
+              "dense": 6.364795684814453,
+              "compact": 6.364778518676758
+            },
+            {
+              "id": 46278,
+              "oracle": 6.391433600957891,
+              "dense": 6.391429901123047,
+              "compact": 6.391435623168945
+            },
+            {
+              "id": 21802,
+              "oracle": 6.392510110613602,
+              "dense": 6.392511367797852,
+              "compact": 6.392505645751953
+            },
+            {
+              "id": 2032,
+              "oracle": 6.425068921697248,
+              "dense": 6.425073623657227,
+              "compact": 6.4250640869140625
+            },
+            {
+              "id": 20284,
+              "oracle": 6.4441240620267815,
+              "dense": 6.444126129150391,
+              "compact": 6.444118499755859
+            },
+            {
+              "id": 21615,
+              "oracle": 6.460373011501096,
+              "dense": 6.460376739501953,
+              "compact": 6.460369110107422
+            },
+            {
+              "id": 1945,
+              "oracle": 6.463882130359339,
+              "dense": 6.463884353637695,
+              "compact": 6.463878631591797
+            },
+            {
+              "id": 18983,
+              "oracle": 6.467014577498356,
+              "dense": 6.467014312744141,
+              "compact": null
+            },
+            {
+              "id": 20300,
+              "oracle": 6.467019648948112,
+              "dense": null,
+              "compact": 6.466999053955078
+            }
+          ]
+        },
+        {
+          "query": 21558,
+          "query_group_members": [
+            21558
+          ],
+          "consumer_dense": [
+            21564,
+            21563,
+            21559,
+            21552,
+            21555
+          ],
+          "consumer_compact": [
+            21564,
+            21563,
+            21559,
+            21552,
+            21555
+          ],
+          "support_dense_only": [
+            21546
+          ],
+          "support_compact_only": [
+            21544
+          ],
+          "disputed_donors": [
+            21544,
+            21546
+          ],
+          "comparisons": [
+            {
+              "donor_a": 21544,
+              "donor_b": 21546,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                21544
+              ],
+              "donor_b_group_members": [
+                21546
+              ],
+              "max_covariance_absolute_difference": 2.2423690961844462,
+              "root_relative_difference": 0.46876656351402235,
+              "oracle_distance_a": 9.375102730290912,
+              "oracle_distance_b": 9.37508138997806,
+              "oracle_gap_b_minus_a": -2.1340312851947374e-05,
+              "dense_weights": [
+                null,
+                9.375083923339844
+              ],
+              "compact_weights": [
+                9.37509536743164,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              21544,
+              21546
+            ],
+            "factor64_distances": [
+              9.375102730290997,
+              9.375081389978106
+            ],
+            "factor32_distances": [
+              9.375102661006359,
+              9.375081475575094
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 21564,
+              "oracle": 4.644360217874851,
+              "dense": 4.6443634033203125,
+              "compact": 4.6443634033203125
+            },
+            {
+              "id": 21563,
+              "oracle": 5.423491459157437,
+              "dense": 5.423496246337891,
+              "compact": 5.423503875732422
+            },
+            {
+              "id": 21559,
+              "oracle": 5.543641495445146,
+              "dense": 5.543643951416016,
+              "compact": 5.543666839599609
+            },
+            {
+              "id": 21566,
+              "oracle": 5.65712956619246,
+              "dense": 5.657131195068359,
+              "compact": 5.657127380371094
+            },
+            {
+              "id": 21552,
+              "oracle": 6.010479832699161,
+              "dense": 6.010478973388672,
+              "compact": 6.010478973388672
+            },
+            {
+              "id": 21562,
+              "oracle": 6.220152005959866,
+              "dense": 6.220149993896484,
+              "compact": 6.220146179199219
+            },
+            {
+              "id": 21555,
+              "oracle": 6.625674164847415,
+              "dense": 6.62567138671875,
+              "compact": 6.625675201416016
+            },
+            {
+              "id": 21557,
+              "oracle": 7.482344609339467,
+              "dense": 7.4823455810546875,
+              "compact": 7.482349395751953
+            },
+            {
+              "id": 21565,
+              "oracle": 7.829092791851165,
+              "dense": 7.8290863037109375,
+              "compact": 7.829093933105469
+            },
+            {
+              "id": 21574,
+              "oracle": 8.10453795633275,
+              "dense": 8.104537963867188,
+              "compact": 8.104541778564453
+            },
+            {
+              "id": 21556,
+              "oracle": 8.205346986628536,
+              "dense": 8.205352783203125,
+              "compact": 8.205341339111328
+            },
+            {
+              "id": 21325,
+              "oracle": 8.433327456555284,
+              "dense": 8.433326721191406,
+              "compact": 8.433319091796875
+            },
+            {
+              "id": 21550,
+              "oracle": 8.555358481496784,
+              "dense": 8.55535888671875,
+              "compact": 8.555351257324219
+            },
+            {
+              "id": 21553,
+              "oracle": 8.57228757369721,
+              "dense": 8.572284698486328,
+              "compact": 8.572288513183594
+            },
+            {
+              "id": 21560,
+              "oracle": 8.591878573304182,
+              "dense": 8.591880798339844,
+              "compact": 8.591888427734375
+            },
+            {
+              "id": 21579,
+              "oracle": 8.617367361848679,
+              "dense": 8.617366790771484,
+              "compact": 8.617355346679688
+            },
+            {
+              "id": 21338,
+              "oracle": 8.75618982222807,
+              "dense": 8.756187438964844,
+              "compact": 8.75619888305664
+            },
+            {
+              "id": 21551,
+              "oracle": 8.772256145189722,
+              "dense": 8.77225112915039,
+              "compact": 8.772247314453125
+            },
+            {
+              "id": 21577,
+              "oracle": 8.822116530273176,
+              "dense": 8.822124481201172,
+              "compact": 8.82211685180664
+            },
+            {
+              "id": 21341,
+              "oracle": 8.852099469169092,
+              "dense": 8.852100372314453,
+              "compact": 8.852104187011719
+            },
+            {
+              "id": 21803,
+              "oracle": 8.875307397967571,
+              "dense": 8.875312805175781,
+              "compact": 8.875297546386719
+            },
+            {
+              "id": 21567,
+              "oracle": 8.938524877424472,
+              "dense": 8.938526153564453,
+              "compact": 8.938533782958984
+            },
+            {
+              "id": 21333,
+              "oracle": 9.060562022189053,
+              "dense": 9.060565948486328,
+              "compact": 9.060569763183594
+            },
+            {
+              "id": 21331,
+              "oracle": 9.07307197120106,
+              "dense": 9.073074340820312,
+              "compact": 9.073074340820312
+            },
+            {
+              "id": 21538,
+              "oracle": 9.127676376967834,
+              "dense": 9.127677917480469,
+              "compact": 9.127681732177734
+            },
+            {
+              "id": 21572,
+              "oracle": 9.181751820581685,
+              "dense": 9.181751251220703,
+              "compact": 9.181755065917969
+            },
+            {
+              "id": 21578,
+              "oracle": 9.272671165680293,
+              "dense": 9.272674560546875,
+              "compact": 9.272655487060547
+            },
+            {
+              "id": 21336,
+              "oracle": 9.301398635364853,
+              "dense": 9.301403045654297,
+              "compact": 9.301410675048828
+            },
+            {
+              "id": 21540,
+              "oracle": 9.365191588559604,
+              "dense": 9.365188598632812,
+              "compact": 9.365188598632812
+            },
+            {
+              "id": 21546,
+              "oracle": 9.37508138997806,
+              "dense": 9.375083923339844,
+              "compact": null
+            },
+            {
+              "id": 21544,
+              "oracle": 9.375102730290912,
+              "dense": null,
+              "compact": 9.37509536743164
+            }
+          ]
+        },
+        {
+          "query": 31935,
+          "query_group_members": [
+            31935
+          ],
+          "consumer_dense": [
+            31938,
+            31944,
+            31940,
+            31936,
+            65839
+          ],
+          "consumer_compact": [
+            31938,
+            31944,
+            31940,
+            31936,
+            65839
+          ],
+          "support_dense_only": [
+            66079
+          ],
+          "support_compact_only": [
+            3708
+          ],
+          "disputed_donors": [
+            3708,
+            66079
+          ],
+          "comparisons": [
+            {
+              "donor_a": 3708,
+              "donor_b": 66079,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                3708
+              ],
+              "donor_b_group_members": [
+                66079
+              ],
+              "max_covariance_absolute_difference": 1.2167167480937153,
+              "root_relative_difference": 0.6874796985192447,
+              "oracle_distance_a": 7.240485196377701,
+              "oracle_distance_b": 7.240480876066316,
+              "oracle_gap_b_minus_a": -4.320311385086484e-06,
+              "dense_weights": [
+                null,
+                7.240477561950684
+              ],
+              "compact_weights": [
+                7.240477561950684,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              3708,
+              66079
+            ],
+            "factor64_distances": [
+              7.240485196377689,
+              7.240480876066304
+            ],
+            "factor32_distances": [
+              7.240485217326226,
+              7.240481032596126
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 31938,
+              "oracle": 4.298032461450132,
+              "dense": 4.298030853271484,
+              "compact": 4.298038482666016
+            },
+            {
+              "id": 31944,
+              "oracle": 4.873142997168648,
+              "dense": 4.873142242431641,
+              "compact": 4.873142242431641
+            },
+            {
+              "id": 31940,
+              "oracle": 5.4242053717826,
+              "dense": 5.424205780029297,
+              "compact": 5.424205780029297
+            },
+            {
+              "id": 31934,
+              "oracle": 5.901578187755915,
+              "dense": 5.901576995849609,
+              "compact": 5.901575088500977
+            },
+            {
+              "id": 31939,
+              "oracle": 6.23144667031969,
+              "dense": 6.231448173522949,
+              "compact": 6.231446266174316
+            },
+            {
+              "id": 31936,
+              "oracle": 6.281494447874946,
+              "dense": 6.281494140625,
+              "compact": 6.281497001647949
+            },
+            {
+              "id": 65839,
+              "oracle": 6.570142771093369,
+              "dense": 6.570141792297363,
+              "compact": 6.5701398849487305
+            },
+            {
+              "id": 65852,
+              "oracle": 6.6544133571622455,
+              "dense": 6.654413223266602,
+              "compact": 6.65440559387207
+            },
+            {
+              "id": 59782,
+              "oracle": 6.749767442979954,
+              "dense": 6.749767303466797,
+              "compact": 6.749772071838379
+            },
+            {
+              "id": 64859,
+              "oracle": 6.778588269478192,
+              "dense": 6.778587341308594,
+              "compact": 6.778591156005859
+            },
+            {
+              "id": 3711,
+              "oracle": 6.819117394402598,
+              "dense": 6.819116592407227,
+              "compact": 6.819117546081543
+            },
+            {
+              "id": 31937,
+              "oracle": 6.820193003090382,
+              "dense": 6.820192337036133,
+              "compact": 6.820186614990234
+            },
+            {
+              "id": 31942,
+              "oracle": 6.825529160847084,
+              "dense": 6.825527191162109,
+              "compact": 6.825525283813477
+            },
+            {
+              "id": 31933,
+              "oracle": 6.8583958478075875,
+              "dense": 6.858394622802734,
+              "compact": 6.858396530151367
+            },
+            {
+              "id": 59776,
+              "oracle": 6.986667552991705,
+              "dense": 6.986665725708008,
+              "compact": 6.986666679382324
+            },
+            {
+              "id": 64866,
+              "oracle": 7.00341158950879,
+              "dense": 7.003410339355469,
+              "compact": 7.003409385681152
+            },
+            {
+              "id": 69229,
+              "oracle": 7.038603810758776,
+              "dense": 7.038601875305176,
+              "compact": 7.038603782653809
+            },
+            {
+              "id": 32741,
+              "oracle": 7.046002042053264,
+              "dense": 7.046002388000488,
+              "compact": 7.046003341674805
+            },
+            {
+              "id": 64816,
+              "oracle": 7.055209576342756,
+              "dense": 7.055206298828125,
+              "compact": 7.055213928222656
+            },
+            {
+              "id": 59893,
+              "oracle": 7.074993144634818,
+              "dense": 7.074993133544922,
+              "compact": 7.074995040893555
+            },
+            {
+              "id": 69233,
+              "oracle": 7.085454912262838,
+              "dense": 7.085454940795898,
+              "compact": 7.085458755493164
+            },
+            {
+              "id": 65845,
+              "oracle": 7.103555452388791,
+              "dense": 7.103553771972656,
+              "compact": 7.103553771972656
+            },
+            {
+              "id": 32404,
+              "oracle": 7.128559228104553,
+              "dense": 7.128557205200195,
+              "compact": 7.128557205200195
+            },
+            {
+              "id": 59760,
+              "oracle": 7.129497465859563,
+              "dense": 7.129497528076172,
+              "compact": 7.129491806030273
+            },
+            {
+              "id": 71539,
+              "oracle": 7.131332187996513,
+              "dense": 7.1313323974609375,
+              "compact": 7.131330490112305
+            },
+            {
+              "id": 59922,
+              "oracle": 7.176996279594206,
+              "dense": 7.176996231079102,
+              "compact": 7.176996231079102
+            },
+            {
+              "id": 59988,
+              "oracle": 7.204289487202412,
+              "dense": 7.204290390014648,
+              "compact": 7.204290390014648
+            },
+            {
+              "id": 59941,
+              "oracle": 7.212753106892409,
+              "dense": 7.2127532958984375,
+              "compact": 7.21275520324707
+            },
+            {
+              "id": 59928,
+              "oracle": 7.22361405723942,
+              "dense": 7.223611831665039,
+              "compact": 7.223615646362305
+            },
+            {
+              "id": 66079,
+              "oracle": 7.240480876066316,
+              "dense": 7.240477561950684,
+              "compact": null
+            },
+            {
+              "id": 3708,
+              "oracle": 7.240485196377701,
+              "dense": null,
+              "compact": 7.240477561950684
+            }
+          ]
+        },
+        {
+          "query": 36216,
+          "query_group_members": [
+            36216
+          ],
+          "consumer_dense": [
+            36194,
+            36207,
+            36093,
+            36091,
+            23495
+          ],
+          "consumer_compact": [
+            36194,
+            36207,
+            36093,
+            36091,
+            23836
+          ],
+          "support_dense_only": [],
+          "support_compact_only": [],
+          "disputed_donors": [
+            23495,
+            23836
+          ],
+          "comparisons": [
+            {
+              "donor_a": 23495,
+              "donor_b": 23836,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                23495
+              ],
+              "donor_b_group_members": [
+                23836
+              ],
+              "max_covariance_absolute_difference": 0.46256559113324586,
+              "root_relative_difference": 0.8590088515990808,
+              "oracle_distance_a": 13.834951787589429,
+              "oracle_distance_b": 13.834952809377757,
+              "oracle_gap_b_minus_a": 1.021788328614548e-06,
+              "dense_weights": [
+                13.834951400756836,
+                13.834952354431152
+              ],
+              "compact_weights": [
+                13.834956169128418,
+                13.834953308105469
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              23495,
+              23836
+            ],
+            "factor64_distances": [
+              13.834951787589418,
+              13.834952809377754
+            ],
+            "factor32_distances": [
+              13.834951924339476,
+              13.834952828890467
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 36194,
+              "oracle": 10.746063772757594,
+              "dense": 10.746063232421875,
+              "compact": 10.746065139770508
+            },
+            {
+              "id": 36207,
+              "oracle": 11.608279551548184,
+              "dense": 11.6082763671875,
+              "compact": 11.608278274536133
+            },
+            {
+              "id": 36212,
+              "oracle": 11.776846087197672,
+              "dense": 11.776844024658203,
+              "compact": 11.776845932006836
+            },
+            {
+              "id": 36093,
+              "oracle": 12.434147333702732,
+              "dense": 12.4341459274292,
+              "compact": 12.434148788452148
+            },
+            {
+              "id": 36091,
+              "oracle": 13.094633706748887,
+              "dense": 13.094635009765625,
+              "compact": 13.09463119506836
+            },
+            {
+              "id": 23495,
+              "oracle": 13.834951787589429,
+              "dense": 13.834951400756836,
+              "compact": 13.834956169128418
+            },
+            {
+              "id": 23836,
+              "oracle": 13.834952809377757,
+              "dense": 13.834952354431152,
+              "compact": 13.834953308105469
+            },
+            {
+              "id": 50430,
+              "oracle": 13.971662174462093,
+              "dense": 13.971661567687988,
+              "compact": 13.971662521362305
+            },
+            {
+              "id": 15477,
+              "oracle": 13.975412490336488,
+              "dense": 13.975412368774414,
+              "compact": 13.975411415100098
+            },
+            {
+              "id": 36105,
+              "oracle": 14.04410807873774,
+              "dense": 14.044107437133789,
+              "compact": 14.044107437133789
+            },
+            {
+              "id": 4829,
+              "oracle": 14.044134342586489,
+              "dense": 14.044132232666016,
+              "compact": 14.044135093688965
+            },
+            {
+              "id": 69222,
+              "oracle": 14.073877697645555,
+              "dense": 14.07387638092041,
+              "compact": 14.073878288269043
+            },
+            {
+              "id": 9800,
+              "oracle": 14.099858788609083,
+              "dense": 14.099857330322266,
+              "compact": 14.099861145019531
+            },
+            {
+              "id": 27655,
+              "oracle": 14.241337945185464,
+              "dense": 14.241337776184082,
+              "compact": 14.241338729858398
+            },
+            {
+              "id": 66759,
+              "oracle": 14.253893608802954,
+              "dense": 14.25389289855957,
+              "compact": 14.253893852233887
+            },
+            {
+              "id": 4827,
+              "oracle": 14.307538135093141,
+              "dense": 14.307538032531738,
+              "compact": 14.307537078857422
+            },
+            {
+              "id": 4867,
+              "oracle": 14.314054716897774,
+              "dense": 14.314054489135742,
+              "compact": 14.314055442810059
+            },
+            {
+              "id": 36057,
+              "oracle": 14.32160569299862,
+              "dense": 14.32160472869873,
+              "compact": 14.321605682373047
+            },
+            {
+              "id": 51508,
+              "oracle": 14.327006931330452,
+              "dense": 14.327005386352539,
+              "compact": 14.327008247375488
+            },
+            {
+              "id": 65565,
+              "oracle": 14.337668410950535,
+              "dense": 14.337667465209961,
+              "compact": 14.337671279907227
+            },
+            {
+              "id": 31817,
+              "oracle": 14.341878296655292,
+              "dense": 14.341878890991211,
+              "compact": 14.341880798339844
+            },
+            {
+              "id": 23490,
+              "oracle": 14.342582519650879,
+              "dense": 14.342582702636719,
+              "compact": 14.342580795288086
+            },
+            {
+              "id": 50485,
+              "oracle": 14.352254959457138,
+              "dense": 14.352253913879395,
+              "compact": 14.352255821228027
+            },
+            {
+              "id": 50586,
+              "oracle": 14.361571016863824,
+              "dense": 14.361571311950684,
+              "compact": 14.361566543579102
+            },
+            {
+              "id": 36214,
+              "oracle": 14.362744758571239,
+              "dense": 14.362743377685547,
+              "compact": 14.362749099731445
+            },
+            {
+              "id": 66958,
+              "oracle": 14.38707569409111,
+              "dense": 14.387076377868652,
+              "compact": 14.387075424194336
+            },
+            {
+              "id": 36089,
+              "oracle": 14.40208686949887,
+              "dense": 14.402088165283203,
+              "compact": 14.402085304260254
+            },
+            {
+              "id": 3014,
+              "oracle": 14.404930395231057,
+              "dense": 14.404930114746094,
+              "compact": 14.404932022094727
+            },
+            {
+              "id": 51144,
+              "oracle": 14.405713853170386,
+              "dense": 14.40571403503418,
+              "compact": 14.405715942382812
+            },
+            {
+              "id": 50616,
+              "oracle": 14.417317905112318,
+              "dense": 14.417318344116211,
+              "compact": 14.417318344116211
+            }
+          ]
+        },
+        {
+          "query": 37482,
+          "query_group_members": [
+            37482
+          ],
+          "consumer_dense": [
+            37479,
+            37480,
+            37478,
+            67109,
+            43756
+          ],
+          "consumer_compact": [
+            37479,
+            37480,
+            37478,
+            67109,
+            43756
+          ],
+          "support_dense_only": [
+            24515
+          ],
+          "support_compact_only": [
+            44021
+          ],
+          "disputed_donors": [
+            24515,
+            44021
+          ],
+          "comparisons": [
+            {
+              "donor_a": 24515,
+              "donor_b": 44021,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                24515
+              ],
+              "donor_b_group_members": [
+                44021
+              ],
+              "max_covariance_absolute_difference": 0.588304662036105,
+              "root_relative_difference": 1.0671035718074933,
+              "oracle_distance_a": 8.183063160322991,
+              "oracle_distance_b": 8.18306467732677,
+              "oracle_gap_b_minus_a": 1.5170037794831615e-06,
+              "dense_weights": [
+                8.183062553405762,
+                null
+              ],
+              "compact_weights": [
+                null,
+                8.183060646057129
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              24515,
+              44021
+            ],
+            "factor64_distances": [
+              8.183063160322984,
+              8.18306467732676
+            ],
+            "factor32_distances": [
+              8.183063162156094,
+              8.183064694632767
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 37479,
+              "oracle": 6.253923212836495,
+              "dense": 6.253923416137695,
+              "compact": 6.25391960144043
+            },
+            {
+              "id": 37480,
+              "oracle": 6.830102881497391,
+              "dense": 6.830102920532227,
+              "compact": 6.83010196685791
+            },
+            {
+              "id": 37478,
+              "oracle": 6.926357369617548,
+              "dense": 6.926357269287109,
+              "compact": 6.92635440826416
+            },
+            {
+              "id": 67109,
+              "oracle": 6.999853137626033,
+              "dense": 6.99985408782959,
+              "compact": 6.999847412109375
+            },
+            {
+              "id": 43756,
+              "oracle": 7.209164636547784,
+              "dense": 7.209164619445801,
+              "compact": 7.209162712097168
+            },
+            {
+              "id": 15909,
+              "oracle": 7.275317495793571,
+              "dense": 7.275318145751953,
+              "compact": 7.2753190994262695
+            },
+            {
+              "id": 38472,
+              "oracle": 7.4632117231663315,
+              "dense": 7.463212013244629,
+              "compact": 7.4632110595703125
+            },
+            {
+              "id": 42306,
+              "oracle": 7.688618292881324,
+              "dense": 7.688615798950195,
+              "compact": 7.688619613647461
+            },
+            {
+              "id": 4454,
+              "oracle": 7.743185728816675,
+              "dense": 7.743184566497803,
+              "compact": 7.74318790435791
+            },
+            {
+              "id": 43569,
+              "oracle": 7.76605055093752,
+              "dense": 7.766050338745117,
+              "compact": 7.76605224609375
+            },
+            {
+              "id": 37416,
+              "oracle": 7.8127406002905015,
+              "dense": 7.812741279602051,
+              "compact": 7.812742233276367
+            },
+            {
+              "id": 66360,
+              "oracle": 7.856045039130738,
+              "dense": 7.856045722961426,
+              "compact": 7.856040000915527
+            },
+            {
+              "id": 37342,
+              "oracle": 7.8621016323408295,
+              "dense": 7.8621015548706055,
+              "compact": 7.862102508544922
+            },
+            {
+              "id": 743,
+              "oracle": 7.891035589052801,
+              "dense": 7.891034126281738,
+              "compact": 7.891033172607422
+            },
+            {
+              "id": 1786,
+              "oracle": 7.910238080226428,
+              "dense": 7.910238265991211,
+              "compact": 7.9102373123168945
+            },
+            {
+              "id": 43760,
+              "oracle": 7.940162980239906,
+              "dense": 7.9401631355285645,
+              "compact": 7.940160751342773
+            },
+            {
+              "id": 42302,
+              "oracle": 7.947113043671994,
+              "dense": 7.947112083435059,
+              "compact": 7.947113990783691
+            },
+            {
+              "id": 37477,
+              "oracle": 7.9828022545991875,
+              "dense": 7.98280143737793,
+              "compact": 7.9827985763549805
+            },
+            {
+              "id": 1782,
+              "oracle": 8.009244325553974,
+              "dense": 8.009245872497559,
+              "compact": 8.009243965148926
+            },
+            {
+              "id": 43741,
+              "oracle": 8.022219906782905,
+              "dense": 8.022221565246582,
+              "compact": 8.022216796875
+            },
+            {
+              "id": 42308,
+              "oracle": 8.053128330939636,
+              "dense": 8.053128242492676,
+              "compact": 8.05312728881836
+            },
+            {
+              "id": 15928,
+              "oracle": 8.087680845338637,
+              "dense": 8.087681770324707,
+              "compact": 8.087681770324707
+            },
+            {
+              "id": 24455,
+              "oracle": 8.092897666680889,
+              "dense": 8.09289836883545,
+              "compact": 8.0928955078125
+            },
+            {
+              "id": 38481,
+              "oracle": 8.10896174986881,
+              "dense": 8.108962059020996,
+              "compact": 8.10896110534668
+            },
+            {
+              "id": 10991,
+              "oracle": 8.117964675823275,
+              "dense": 8.117965698242188,
+              "compact": 8.117964744567871
+            },
+            {
+              "id": 43400,
+              "oracle": 8.135599731201214,
+              "dense": 8.135599136352539,
+              "compact": 8.135595321655273
+            },
+            {
+              "id": 38637,
+              "oracle": 8.137315790950481,
+              "dense": 8.137317657470703,
+              "compact": 8.137316703796387
+            },
+            {
+              "id": 38484,
+              "oracle": 8.16173989124849,
+              "dense": 8.161739349365234,
+              "compact": 8.161737442016602
+            },
+            {
+              "id": 61836,
+              "oracle": 8.170084204904807,
+              "dense": 8.170083999633789,
+              "compact": 8.170080184936523
+            },
+            {
+              "id": 24515,
+              "oracle": 8.183063160322991,
+              "dense": 8.183062553405762,
+              "compact": null
+            },
+            {
+              "id": 44021,
+              "oracle": 8.18306467732677,
+              "dense": null,
+              "compact": 8.183060646057129
+            }
+          ]
+        },
+        {
+          "query": 42106,
+          "query_group_members": [
+            42106
+          ],
+          "consumer_dense": [
+            1523,
+            42154,
+            1525,
+            42103,
+            1529
+          ],
+          "consumer_compact": [
+            1523,
+            42154,
+            1525,
+            42103,
+            1529
+          ],
+          "support_dense_only": [
+            65812
+          ],
+          "support_compact_only": [
+            42161
+          ],
+          "disputed_donors": [
+            42161,
+            65812
+          ],
+          "comparisons": [
+            {
+              "donor_a": 42161,
+              "donor_b": 65812,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                42161
+              ],
+              "donor_b_group_members": [
+                65812
+              ],
+              "max_covariance_absolute_difference": 0.5495895767191549,
+              "root_relative_difference": 0.9816938793786205,
+              "oracle_distance_a": 7.248923257292491,
+              "oracle_distance_b": 7.248920921920539,
+              "oracle_gap_b_minus_a": -2.3353719518226512e-06,
+              "dense_weights": [
+                null,
+                7.2489213943481445
+              ],
+              "compact_weights": [
+                7.24891996383667,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              42161,
+              65812
+            ],
+            "factor64_distances": [
+              7.248923257292495,
+              7.248920921920542
+            ],
+            "factor32_distances": [
+              7.248923240761914,
+              7.248920861202219
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 1523,
+              "oracle": 2.6691168293672014,
+              "dense": 2.6691179275512695,
+              "compact": 2.6691112518310547
+            },
+            {
+              "id": 42154,
+              "oracle": 3.3520567717222636,
+              "dense": 3.3520565032958984,
+              "compact": 3.352057456970215
+            },
+            {
+              "id": 1525,
+              "oracle": 4.437693052615351,
+              "dense": 4.437691688537598,
+              "compact": 4.437692642211914
+            },
+            {
+              "id": 42103,
+              "oracle": 4.69974575827808,
+              "dense": 4.69974422454834,
+              "compact": 4.699743270874023
+            },
+            {
+              "id": 1529,
+              "oracle": 5.675689700032729,
+              "dense": 5.675690650939941,
+              "compact": 5.675689697265625
+            },
+            {
+              "id": 1520,
+              "oracle": 5.936608672551403,
+              "dense": 5.93660831451416,
+              "compact": 5.9366044998168945
+            },
+            {
+              "id": 1527,
+              "oracle": 6.241745811738639,
+              "dense": 6.2417449951171875,
+              "compact": 6.24174690246582
+            },
+            {
+              "id": 50616,
+              "oracle": 6.323422676692091,
+              "dense": 6.323421478271484,
+              "compact": 6.323422431945801
+            },
+            {
+              "id": 65746,
+              "oracle": 6.3804072954849875,
+              "dense": 6.380406379699707,
+              "compact": 6.38040828704834
+            },
+            {
+              "id": 55378,
+              "oracle": 6.458311066038091,
+              "dense": 6.458312034606934,
+              "compact": 6.458308219909668
+            },
+            {
+              "id": 55381,
+              "oracle": 6.498593918406321,
+              "dense": 6.498594284057617,
+              "compact": 6.498590469360352
+            },
+            {
+              "id": 50873,
+              "oracle": 6.511047478657024,
+              "dense": 6.51104736328125,
+              "compact": 6.51104736328125
+            },
+            {
+              "id": 42093,
+              "oracle": 6.528035582158212,
+              "dense": 6.5280351638793945,
+              "compact": 6.528037071228027
+            },
+            {
+              "id": 55379,
+              "oracle": 6.739223749653539,
+              "dense": 6.739224433898926,
+              "compact": 6.739219665527344
+            },
+            {
+              "id": 55384,
+              "oracle": 6.764196447101166,
+              "dense": 6.764196395874023,
+              "compact": 6.764194488525391
+            },
+            {
+              "id": 23495,
+              "oracle": 6.8121169377333795,
+              "dense": 6.8121161460876465,
+              "compact": 6.812115669250488
+            },
+            {
+              "id": 42097,
+              "oracle": 6.877898634218928,
+              "dense": 6.877897262573242,
+              "compact": 6.877897262573242
+            },
+            {
+              "id": 42108,
+              "oracle": 6.893931573308226,
+              "dense": 6.8939313888549805,
+              "compact": 6.8939313888549805
+            },
+            {
+              "id": 50593,
+              "oracle": 6.919459989275122,
+              "dense": 6.91945743560791,
+              "compact": 6.919460296630859
+            },
+            {
+              "id": 64976,
+              "oracle": 6.941445812798919,
+              "dense": 6.941445350646973,
+              "compact": 6.941444396972656
+            },
+            {
+              "id": 443,
+              "oracle": 7.012383712902828,
+              "dense": 7.012384414672852,
+              "compact": 7.012384414672852
+            },
+            {
+              "id": 23490,
+              "oracle": 7.029096803725103,
+              "dense": 7.029096603393555,
+              "compact": 7.029092788696289
+            },
+            {
+              "id": 55385,
+              "oracle": 7.0374887028289645,
+              "dense": 7.03748893737793,
+              "compact": 7.037489891052246
+            },
+            {
+              "id": 422,
+              "oracle": 7.04643845287804,
+              "dense": 7.0464372634887695,
+              "compact": 7.046436309814453
+            },
+            {
+              "id": 51264,
+              "oracle": 7.106510547569168,
+              "dense": 7.106509208679199,
+              "compact": 7.106509208679199
+            },
+            {
+              "id": 64977,
+              "oracle": 7.1826325549488725,
+              "dense": 7.182631492614746,
+              "compact": 7.182633399963379
+            },
+            {
+              "id": 431,
+              "oracle": 7.216423948334586,
+              "dense": 7.2164225578308105,
+              "compact": 7.216423988342285
+            },
+            {
+              "id": 50430,
+              "oracle": 7.220908128528546,
+              "dense": 7.220907211303711,
+              "compact": 7.2209062576293945
+            },
+            {
+              "id": 15600,
+              "oracle": 7.244073935827376,
+              "dense": 7.244073867797852,
+              "compact": 7.244071006774902
+            },
+            {
+              "id": 65812,
+              "oracle": 7.248920921920539,
+              "dense": 7.2489213943481445,
+              "compact": null
+            },
+            {
+              "id": 42161,
+              "oracle": 7.248923257292491,
+              "dense": null,
+              "compact": 7.24891996383667
+            }
+          ]
+        },
+        {
+          "query": 67096,
+          "query_group_members": [
+            67096
+          ],
+          "consumer_dense": [
+            67098,
+            67092,
+            67093,
+            5639,
+            10991
+          ],
+          "consumer_compact": [
+            67098,
+            67092,
+            67093,
+            5639,
+            10991
+          ],
+          "support_dense_only": [
+            16556
+          ],
+          "support_compact_only": [
+            43079
+          ],
+          "disputed_donors": [
+            16556,
+            43079
+          ],
+          "comparisons": [
+            {
+              "donor_a": 16556,
+              "donor_b": 43079,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                16556
+              ],
+              "donor_b_group_members": [
+                43079
+              ],
+              "max_covariance_absolute_difference": 0.6154764124332516,
+              "root_relative_difference": 1.034844287751178,
+              "oracle_distance_a": 11.972025952801442,
+              "oracle_distance_b": 11.972026136625704,
+              "oracle_gap_b_minus_a": 1.83824262478538e-07,
+              "dense_weights": [
+                11.972024917602539,
+                null
+              ],
+              "compact_weights": [
+                null,
+                11.972023963928223
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              16556,
+              43079
+            ],
+            "factor64_distances": [
+              11.972025952801456,
+              11.972026136625713
+            ],
+            "factor32_distances": [
+              11.972026015898605,
+              11.972026187527055
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 67098,
+              "oracle": 7.284209989045825,
+              "dense": 7.284208297729492,
+              "compact": 7.284208297729492
+            },
+            {
+              "id": 67092,
+              "oracle": 8.511475129211348,
+              "dense": 8.511475563049316,
+              "compact": 8.511476516723633
+            },
+            {
+              "id": 67093,
+              "oracle": 9.671589595282542,
+              "dense": 9.671591758728027,
+              "compact": 9.671588897705078
+            },
+            {
+              "id": 5639,
+              "oracle": 9.950885255104925,
+              "dense": 9.950885772705078,
+              "compact": 9.950889587402344
+            },
+            {
+              "id": 10991,
+              "oracle": 10.919849762831713,
+              "dense": 10.919849395751953,
+              "compact": 10.919849395751953
+            },
+            {
+              "id": 37241,
+              "oracle": 11.169761894938937,
+              "dense": 11.169761657714844,
+              "compact": 11.169761657714844
+            },
+            {
+              "id": 5614,
+              "oracle": 11.290955030193729,
+              "dense": 11.29095458984375,
+              "compact": 11.290958404541016
+            },
+            {
+              "id": 38096,
+              "oracle": 11.442494803302441,
+              "dense": 11.44249439239502,
+              "compact": 11.44249439239502
+            },
+            {
+              "id": 37247,
+              "oracle": 11.532574056101799,
+              "dense": 11.532572746276855,
+              "compact": 11.532573699951172
+            },
+            {
+              "id": 67099,
+              "oracle": 11.580070302060191,
+              "dense": 11.580069541931152,
+              "compact": 11.580070495605469
+            },
+            {
+              "id": 61418,
+              "oracle": 11.620299826168905,
+              "dense": 11.620298385620117,
+              "compact": 11.620299339294434
+            },
+            {
+              "id": 205,
+              "oracle": 11.64043508716803,
+              "dense": 11.640433311462402,
+              "compact": 11.640434265136719
+            },
+            {
+              "id": 5938,
+              "oracle": 11.703984856374294,
+              "dense": 11.703983306884766,
+              "compact": 11.703985214233398
+            },
+            {
+              "id": 66953,
+              "oracle": 11.722085484411378,
+              "dense": 11.722085952758789,
+              "compact": 11.722087860107422
+            },
+            {
+              "id": 61175,
+              "oracle": 11.7735137117865,
+              "dense": 11.773513793945312,
+              "compact": 11.773513793945312
+            },
+            {
+              "id": 39270,
+              "oracle": 11.795545429093124,
+              "dense": 11.79554557800293,
+              "compact": 11.79554557800293
+            },
+            {
+              "id": 39278,
+              "oracle": 11.854319041537561,
+              "dense": 11.854320526123047,
+              "compact": 11.85432243347168
+            },
+            {
+              "id": 60998,
+              "oracle": 11.85459723286013,
+              "dense": 11.854596138000488,
+              "compact": 11.854598999023438
+            },
+            {
+              "id": 44284,
+              "oracle": 11.872893224791154,
+              "dense": 11.872893333435059,
+              "compact": 11.872893333435059
+            },
+            {
+              "id": 39380,
+              "oracle": 11.883521454353708,
+              "dense": 11.883520126342773,
+              "compact": 11.883523941040039
+            },
+            {
+              "id": 67101,
+              "oracle": 11.905371680933376,
+              "dense": 11.90537166595459,
+              "compact": 11.905372619628906
+            },
+            {
+              "id": 37240,
+              "oracle": 11.910369987249716,
+              "dense": 11.910369873046875,
+              "compact": 11.910369873046875
+            },
+            {
+              "id": 10986,
+              "oracle": 11.928249984492062,
+              "dense": 11.928250312805176,
+              "compact": 11.928256034851074
+            },
+            {
+              "id": 39316,
+              "oracle": 11.931017565898639,
+              "dense": 11.93101692199707,
+              "compact": 11.931015968322754
+            },
+            {
+              "id": 38914,
+              "oracle": 11.93150825083557,
+              "dense": 11.93150806427002,
+              "compact": 11.931507110595703
+            },
+            {
+              "id": 38941,
+              "oracle": 11.935794733291809,
+              "dense": 11.935794830322266,
+              "compact": 11.935794830322266
+            },
+            {
+              "id": 4457,
+              "oracle": 11.938870239229388,
+              "dense": 11.93886947631836,
+              "compact": 11.938872337341309
+            },
+            {
+              "id": 38939,
+              "oracle": 11.966020467699636,
+              "dense": 11.966020584106445,
+              "compact": 11.966023445129395
+            },
+            {
+              "id": 42192,
+              "oracle": 11.971442446334974,
+              "dense": 11.971441268920898,
+              "compact": 11.971441268920898
+            },
+            {
+              "id": 16556,
+              "oracle": 11.972025952801442,
+              "dense": 11.972024917602539,
+              "compact": null
+            },
+            {
+              "id": 43079,
+              "oracle": 11.972026136625704,
+              "dense": null,
+              "compact": 11.972023963928223
+            }
+          ]
+        }
+      ]
+    },
+    "243": {
+      "expression_sha256": "bf65be54cc7d4f8eb1a06acb0a00afd094dba6d5cead4518f83656bd1ed07064",
+      "alpha": 1.1039975966607718e-07,
+      "package_alpha": 1.1039975966607718e-07,
+      "ridge_absolute_difference": 0.0,
+      "consumer_queries": [
+        7774,
+        7778,
+        7781,
+        7782
+      ],
+      "support_queries": [
+        15938,
+        22579,
+        42491,
+        60126,
+        68585,
+        70579
+      ],
+      "independent_root_count": 244,
+      "nontrivial_certified_groups": [
+        [
+          7788,
+          8067
+        ]
+      ],
+      "queries": [
+        {
+          "query": 7774,
+          "query_group_members": [
+            7774
+          ],
+          "consumer_dense": [
+            7775,
+            8067,
+            7788,
+            7783,
+            7781
+          ],
+          "consumer_compact": [
+            7775,
+            7788,
+            8067,
+            7783,
+            7781
+          ],
+          "support_dense_only": [],
+          "support_compact_only": [],
+          "disputed_donors": [
+            7788,
+            8067
+          ],
+          "comparisons": [
+            {
+              "donor_a": 7788,
+              "donor_b": 8067,
+              "same_neighbor_ids_set": true,
+              "same_centered_expression_terms_exact": true,
+              "same_certified_group": true,
+              "donor_a_group_members": [
+                7788,
+                8067
+              ],
+              "donor_b_group_members": [
+                7788,
+                8067
+              ],
+              "max_covariance_absolute_difference": 4.440892098500626e-16,
+              "root_relative_difference": 1.8352007712768954e-15,
+              "oracle_distance_a": 14.576047829273344,
+              "oracle_distance_b": 14.576047829273362,
+              "oracle_gap_b_minus_a": 1.7763568394002505e-14,
+              "dense_weights": [
+                14.576065063476562,
+                14.576057434082031
+              ],
+              "compact_weights": [
+                14.576034545898438,
+                14.576034545898438
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              7788,
+              8067
+            ],
+            "factor64_distances": [
+              14.576047829273392,
+              14.576047829273392
+            ],
+            "factor32_distances": [
+              14.576047848576792,
+              14.576047848576792
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 7775,
+              "oracle": 12.873850808030252,
+              "dense": 12.873847961425781,
+              "compact": 12.87384033203125
+            },
+            {
+              "id": 7788,
+              "oracle": 14.576047829273344,
+              "dense": 14.576065063476562,
+              "compact": 14.576034545898438
+            },
+            {
+              "id": 8067,
+              "oracle": 14.576047829273362,
+              "dense": 14.576057434082031,
+              "compact": 14.576034545898438
+            },
+            {
+              "id": 7783,
+              "oracle": 19.284446054126782,
+              "dense": 19.284461975097656,
+              "compact": 19.284461975097656
+            },
+            {
+              "id": 7781,
+              "oracle": 21.974783540783545,
+              "dense": 21.97478485107422,
+              "compact": 21.974830627441406
+            },
+            {
+              "id": 7785,
+              "oracle": 23.14503706256255,
+              "dense": 23.145034790039062,
+              "compact": 23.145050048828125
+            },
+            {
+              "id": 7778,
+              "oracle": 23.38309312661802,
+              "dense": 23.383087158203125,
+              "compact": 23.38312530517578
+            },
+            {
+              "id": 7782,
+              "oracle": 23.42696022039525,
+              "dense": 23.426963806152344,
+              "compact": 23.426925659179688
+            },
+            {
+              "id": 8031,
+              "oracle": 46.733773586768756,
+              "dense": 46.733768463134766,
+              "compact": 46.73377990722656
+            },
+            {
+              "id": 7768,
+              "oracle": 47.89087704636401,
+              "dense": 47.89088439941406,
+              "compact": 47.89091491699219
+            },
+            {
+              "id": 8038,
+              "oracle": 48.36100542520394,
+              "dense": 48.36100387573242,
+              "compact": 48.361026763916016
+            },
+            {
+              "id": 7720,
+              "oracle": 48.8322010642111,
+              "dense": 48.83219909667969,
+              "compact": 48.83219909667969
+            },
+            {
+              "id": 8042,
+              "oracle": 49.92201332159814,
+              "dense": 49.92201614379883,
+              "compact": 49.92203140258789
+            },
+            {
+              "id": 7717,
+              "oracle": 50.316707125888804,
+              "dense": 50.31670379638672,
+              "compact": 50.31671142578125
+            },
+            {
+              "id": 2384,
+              "oracle": 50.37873112224462,
+              "dense": 50.37873077392578,
+              "compact": 50.37877655029297
+            },
+            {
+              "id": 8049,
+              "oracle": 51.07089063909444,
+              "dense": 51.07088851928711,
+              "compact": 51.07091522216797
+            },
+            {
+              "id": 58769,
+              "oracle": 51.28442506926778,
+              "dense": 51.28443145751953,
+              "compact": 51.284423828125
+            },
+            {
+              "id": 58772,
+              "oracle": 51.453776858969746,
+              "dense": 51.45376968383789,
+              "compact": 51.453826904296875
+            },
+            {
+              "id": 22105,
+              "oracle": 51.50560641547368,
+              "dense": 51.50560760498047,
+              "compact": 51.505638122558594
+            },
+            {
+              "id": 45292,
+              "oracle": 51.6549285779508,
+              "dense": 51.65492630004883,
+              "compact": 51.654945373535156
+            },
+            {
+              "id": 8047,
+              "oracle": 51.78172114609637,
+              "dense": 51.78171920776367,
+              "compact": 51.781742095947266
+            },
+            {
+              "id": 8037,
+              "oracle": 51.92354812352469,
+              "dense": 51.923553466796875,
+              "compact": 51.92354202270508
+            },
+            {
+              "id": 64624,
+              "oracle": 51.99641570463529,
+              "dense": 51.99641799926758,
+              "compact": 51.996402740478516
+            },
+            {
+              "id": 34781,
+              "oracle": 52.017564651736635,
+              "dense": 52.01756286621094,
+              "compact": 52.01762008666992
+            },
+            {
+              "id": 8033,
+              "oracle": 52.19662195816585,
+              "dense": 52.19662857055664,
+              "compact": 52.19660949707031
+            },
+            {
+              "id": 8026,
+              "oracle": 52.29179346683223,
+              "dense": 52.29179382324219,
+              "compact": 52.291786193847656
+            },
+            {
+              "id": 7632,
+              "oracle": 52.31750283787488,
+              "dense": 52.317508697509766,
+              "compact": 52.317466735839844
+            },
+            {
+              "id": 7743,
+              "oracle": 52.33512586843977,
+              "dense": 52.335121154785156,
+              "compact": 52.335147857666016
+            },
+            {
+              "id": 7815,
+              "oracle": 52.651360925815496,
+              "dense": 52.6513557434082,
+              "compact": 52.65134048461914
+            },
+            {
+              "id": 8024,
+              "oracle": 52.722093218776365,
+              "dense": 52.72209167480469,
+              "compact": 52.72212219238281
+            }
+          ]
+        },
+        {
+          "query": 7778,
+          "query_group_members": [
+            7778
+          ],
+          "consumer_dense": [
+            7781,
+            7782,
+            7783,
+            7774,
+            8067
+          ],
+          "consumer_compact": [
+            7781,
+            7782,
+            7783,
+            7774,
+            7788
+          ],
+          "support_dense_only": [],
+          "support_compact_only": [],
+          "disputed_donors": [
+            7788,
+            8067
+          ],
+          "comparisons": [
+            {
+              "donor_a": 7788,
+              "donor_b": 8067,
+              "same_neighbor_ids_set": true,
+              "same_centered_expression_terms_exact": true,
+              "same_certified_group": true,
+              "donor_a_group_members": [
+                7788,
+                8067
+              ],
+              "donor_b_group_members": [
+                7788,
+                8067
+              ],
+              "max_covariance_absolute_difference": 4.440892098500626e-16,
+              "root_relative_difference": 1.8352007712768954e-15,
+              "oracle_distance_a": 23.909696992437105,
+              "oracle_distance_b": 23.909696992437134,
+              "oracle_gap_b_minus_a": 2.842170943040401e-14,
+              "dense_weights": [
+                23.909706115722656,
+                23.909698486328125
+              ],
+              "compact_weights": [
+                23.909698486328125,
+                23.909698486328125
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              7788,
+              8067
+            ],
+            "factor64_distances": [
+              23.90969699243705,
+              23.90969699243705
+            ],
+            "factor32_distances": [
+              23.909696923473476,
+              23.909696923473476
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 7781,
+              "oracle": 9.14217548928142,
+              "dense": 9.142196655273438,
+              "compact": 9.142242431640625
+            },
+            {
+              "id": 7782,
+              "oracle": 11.74634080053938,
+              "dense": 11.746345520019531,
+              "compact": 11.746322631835938
+            },
+            {
+              "id": 7783,
+              "oracle": 19.499918789770607,
+              "dense": 19.499908447265625,
+              "compact": 19.49988555908203
+            },
+            {
+              "id": 7774,
+              "oracle": 23.38309312661802,
+              "dense": 23.383087158203125,
+              "compact": 23.38311767578125
+            },
+            {
+              "id": 7788,
+              "oracle": 23.909696992437105,
+              "dense": 23.909706115722656,
+              "compact": 23.909698486328125
+            },
+            {
+              "id": 8067,
+              "oracle": 23.909696992437134,
+              "dense": 23.909698486328125,
+              "compact": 23.909698486328125
+            },
+            {
+              "id": 7775,
+              "oracle": 26.43867191819119,
+              "dense": 26.438674926757812,
+              "compact": 26.438690185546875
+            },
+            {
+              "id": 7785,
+              "oracle": 35.17975824076842,
+              "dense": 35.17976379394531,
+              "compact": 35.17975616455078
+            },
+            {
+              "id": 8063,
+              "oracle": 44.990194951372175,
+              "dense": 44.990196228027344,
+              "compact": 44.990203857421875
+            },
+            {
+              "id": 8024,
+              "oracle": 46.11158049125267,
+              "dense": 46.11157989501953,
+              "compact": 46.11161804199219
+            },
+            {
+              "id": 2384,
+              "oracle": 46.23838003173773,
+              "dense": 46.23838806152344,
+              "compact": 46.23841094970703
+            },
+            {
+              "id": 8031,
+              "oracle": 47.25373583567016,
+              "dense": 47.253746032714844,
+              "compact": 47.25373458862305
+            },
+            {
+              "id": 28415,
+              "oracle": 47.601150599436636,
+              "dense": 47.60115051269531,
+              "compact": 47.60115051269531
+            },
+            {
+              "id": 28424,
+              "oracle": 47.72593252458502,
+              "dense": 47.725921630859375,
+              "compact": 47.72589874267578
+            },
+            {
+              "id": 8026,
+              "oracle": 47.86209801412587,
+              "dense": 47.86210632324219,
+              "compact": 47.862091064453125
+            },
+            {
+              "id": 7768,
+              "oracle": 48.412782197309426,
+              "dense": 48.41278839111328,
+              "compact": 48.41279602050781
+            },
+            {
+              "id": 28420,
+              "oracle": 48.503956986327736,
+              "dense": 48.50395965576172,
+              "compact": 48.503944396972656
+            },
+            {
+              "id": 28430,
+              "oracle": 48.891634651372954,
+              "dense": 48.891632080078125,
+              "compact": 48.89161682128906
+            },
+            {
+              "id": 48781,
+              "oracle": 49.66664274967069,
+              "dense": 49.66664123535156,
+              "compact": 49.66667938232422
+            },
+            {
+              "id": 8022,
+              "oracle": 49.70807390092147,
+              "dense": 49.70807647705078,
+              "compact": 49.708106994628906
+            },
+            {
+              "id": 8028,
+              "oracle": 49.814455976606936,
+              "dense": 49.814453125,
+              "compact": 49.81440734863281
+            },
+            {
+              "id": 48778,
+              "oracle": 49.92741675063854,
+              "dense": 49.92741394042969,
+              "compact": 49.927459716796875
+            },
+            {
+              "id": 7720,
+              "oracle": 49.97912899745821,
+              "dense": 49.97913360595703,
+              "compact": 49.979129791259766
+            },
+            {
+              "id": 28227,
+              "oracle": 50.016625902485046,
+              "dense": 50.016624450683594,
+              "compact": 50.016624450683594
+            },
+            {
+              "id": 28153,
+              "oracle": 50.04511257686167,
+              "dense": 50.04511260986328,
+              "compact": 50.04511260986328
+            },
+            {
+              "id": 48777,
+              "oracle": 50.141550072581104,
+              "dense": 50.14155578613281,
+              "compact": 50.141571044921875
+            },
+            {
+              "id": 8042,
+              "oracle": 50.17490624717563,
+              "dense": 50.174903869628906,
+              "compact": 50.17494201660156
+            },
+            {
+              "id": 28179,
+              "oracle": 50.326899120877044,
+              "dense": 50.326904296875,
+              "compact": 50.326934814453125
+            },
+            {
+              "id": 74100,
+              "oracle": 50.368300788681395,
+              "dense": 50.3682975769043,
+              "compact": 50.36832046508789
+            },
+            {
+              "id": 48775,
+              "oracle": 50.47799547142549,
+              "dense": 50.477989196777344,
+              "compact": 50.477989196777344
+            }
+          ]
+        },
+        {
+          "query": 7781,
+          "query_group_members": [
+            7781
+          ],
+          "consumer_dense": [
+            7782,
+            7783,
+            8067,
+            7788,
+            7774
+          ],
+          "consumer_compact": [
+            7782,
+            7783,
+            7788,
+            8067,
+            7774
+          ],
+          "support_dense_only": [],
+          "support_compact_only": [],
+          "disputed_donors": [
+            7788,
+            8067
+          ],
+          "comparisons": [
+            {
+              "donor_a": 7788,
+              "donor_b": 8067,
+              "same_neighbor_ids_set": true,
+              "same_centered_expression_terms_exact": true,
+              "same_certified_group": true,
+              "donor_a_group_members": [
+                7788,
+                8067
+              ],
+              "donor_b_group_members": [
+                7788,
+                8067
+              ],
+              "max_covariance_absolute_difference": 4.440892098500626e-16,
+              "root_relative_difference": 1.8352007712768954e-15,
+              "oracle_distance_a": 21.906248762483767,
+              "oracle_distance_b": 21.906248762483774,
+              "oracle_gap_b_minus_a": 7.105427357601002e-15,
+              "dense_weights": [
+                21.906234741210938,
+                21.906219482421875
+              ],
+              "compact_weights": [
+                21.906227111816406,
+                21.906227111816406
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              7788,
+              8067
+            ],
+            "factor64_distances": [
+              21.906248762483813,
+              21.906248762483813
+            ],
+            "factor32_distances": [
+              21.906248843486622,
+              21.906248843486622
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 7782,
+              "oracle": 9.025724648038885,
+              "dense": 9.025718688964844,
+              "compact": 9.025718688964844
+            },
+            {
+              "id": 7778,
+              "oracle": 9.14217548928142,
+              "dense": 9.142196655273438,
+              "compact": 9.142227172851562
+            },
+            {
+              "id": 7783,
+              "oracle": 16.43522352852912,
+              "dense": 16.43524169921875,
+              "compact": 16.435264587402344
+            },
+            {
+              "id": 7788,
+              "oracle": 21.906248762483767,
+              "dense": 21.906234741210938,
+              "compact": 21.906227111816406
+            },
+            {
+              "id": 8067,
+              "oracle": 21.906248762483774,
+              "dense": 21.906219482421875,
+              "compact": 21.906227111816406
+            },
+            {
+              "id": 7774,
+              "oracle": 21.974783540783545,
+              "dense": 21.97478485107422,
+              "compact": 21.974830627441406
+            },
+            {
+              "id": 7775,
+              "oracle": 23.936195400788574,
+              "dense": 23.936195373535156,
+              "compact": 23.93621826171875
+            },
+            {
+              "id": 7785,
+              "oracle": 35.07602160928143,
+              "dense": 35.076019287109375,
+              "compact": 35.0760498046875
+            },
+            {
+              "id": 7768,
+              "oracle": 45.27349217238939,
+              "dense": 45.27349853515625,
+              "compact": 45.273536682128906
+            },
+            {
+              "id": 8063,
+              "oracle": 47.37339857345089,
+              "dense": 47.37340545654297,
+              "compact": 47.37342071533203
+            },
+            {
+              "id": 8024,
+              "oracle": 49.06066714357188,
+              "dense": 49.06067657470703,
+              "compact": 49.060752868652344
+            },
+            {
+              "id": 8026,
+              "oracle": 51.509448546315426,
+              "dense": 51.50946044921875,
+              "compact": 51.50946044921875
+            },
+            {
+              "id": 28430,
+              "oracle": 52.181870265027996,
+              "dense": 52.18187713623047,
+              "compact": 52.18189239501953
+            },
+            {
+              "id": 8028,
+              "oracle": 52.36505486728299,
+              "dense": 52.36505889892578,
+              "compact": 52.365020751953125
+            },
+            {
+              "id": 8022,
+              "oracle": 53.1501244794581,
+              "dense": 53.150123596191406,
+              "compact": 53.150184631347656
+            },
+            {
+              "id": 8031,
+              "oracle": 53.34115601813613,
+              "dense": 53.341156005859375,
+              "compact": 53.34116744995117
+            },
+            {
+              "id": 28424,
+              "oracle": 53.52869009140973,
+              "dense": 53.52869415283203,
+              "compact": 53.52867889404297
+            },
+            {
+              "id": 28227,
+              "oracle": 54.13050587351244,
+              "dense": 54.130516052246094,
+              "compact": 54.130523681640625
+            },
+            {
+              "id": 28225,
+              "oracle": 54.436897124245675,
+              "dense": 54.43689727783203,
+              "compact": 54.43689727783203
+            },
+            {
+              "id": 28415,
+              "oracle": 54.57434389951583,
+              "dense": 54.57434844970703,
+              "compact": 54.5743408203125
+            },
+            {
+              "id": 8059,
+              "oracle": 54.9196219294047,
+              "dense": 54.91960906982422,
+              "compact": 54.91963195800781
+            },
+            {
+              "id": 2384,
+              "oracle": 55.016640957862386,
+              "dense": 55.01664733886719,
+              "compact": 55.016685485839844
+            },
+            {
+              "id": 8020,
+              "oracle": 55.29142055584221,
+              "dense": 55.291419982910156,
+              "compact": 55.291481018066406
+            },
+            {
+              "id": 64637,
+              "oracle": 55.34985004840838,
+              "dense": 55.349853515625,
+              "compact": 55.349876403808594
+            },
+            {
+              "id": 48781,
+              "oracle": 55.37625232386651,
+              "dense": 55.37626647949219,
+              "compact": 55.37629699707031
+            },
+            {
+              "id": 28246,
+              "oracle": 55.38967521162525,
+              "dense": 55.389686584472656,
+              "compact": 55.38970947265625
+            },
+            {
+              "id": 48778,
+              "oracle": 55.51545886563354,
+              "dense": 55.51544952392578,
+              "compact": 55.51548767089844
+            },
+            {
+              "id": 28420,
+              "oracle": 55.63661894870887,
+              "dense": 55.636619567871094,
+              "compact": 55.636627197265625
+            },
+            {
+              "id": 28250,
+              "oracle": 55.86350211909641,
+              "dense": 55.863487243652344,
+              "compact": 55.86347198486328
+            },
+            {
+              "id": 8057,
+              "oracle": 55.93163810482118,
+              "dense": 55.93164825439453,
+              "compact": 55.93168640136719
+            }
+          ]
+        },
+        {
+          "query": 7782,
+          "query_group_members": [
+            7782
+          ],
+          "consumer_dense": [
+            7781,
+            7775,
+            7783,
+            8067,
+            7788
+          ],
+          "consumer_compact": [
+            7781,
+            7775,
+            7783,
+            7788,
+            8067
+          ],
+          "support_dense_only": [],
+          "support_compact_only": [],
+          "disputed_donors": [
+            7788,
+            8067
+          ],
+          "comparisons": [
+            {
+              "donor_a": 7788,
+              "donor_b": 8067,
+              "same_neighbor_ids_set": true,
+              "same_centered_expression_terms_exact": true,
+              "same_certified_group": true,
+              "donor_a_group_members": [
+                7788,
+                8067
+              ],
+              "donor_b_group_members": [
+                7788,
+                8067
+              ],
+              "max_covariance_absolute_difference": 4.440892098500626e-16,
+              "root_relative_difference": 1.8352007712768954e-15,
+              "oracle_distance_a": 23.415425981583464,
+              "oracle_distance_b": 23.41542598158349,
+              "oracle_gap_b_minus_a": 2.4868995751603507e-14,
+              "dense_weights": [
+                23.415420532226562,
+                23.41541290283203
+              ],
+              "compact_weights": [
+                23.41533660888672,
+                23.41533660888672
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              7788,
+              8067
+            ],
+            "factor64_distances": [
+              23.415425981583653,
+              23.41542598158364
+            ],
+            "factor32_distances": [
+              23.415425989108314,
+              23.415425989108314
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 7781,
+              "oracle": 9.025724648038885,
+              "dense": 9.025718688964844,
+              "compact": 9.025711059570312
+            },
+            {
+              "id": 7778,
+              "oracle": 11.74634080053938,
+              "dense": 11.746345520019531,
+              "compact": 11.746322631835938
+            },
+            {
+              "id": 7775,
+              "oracle": 14.127554665265635,
+              "dense": 14.127540588378906,
+              "compact": 14.12750244140625
+            },
+            {
+              "id": 7783,
+              "oracle": 18.466485738881932,
+              "dense": 18.466506958007812,
+              "compact": 18.46643829345703
+            },
+            {
+              "id": 7788,
+              "oracle": 23.415425981583464,
+              "dense": 23.415420532226562,
+              "compact": 23.41533660888672
+            },
+            {
+              "id": 8067,
+              "oracle": 23.41542598158349,
+              "dense": 23.41541290283203,
+              "compact": 23.41533660888672
+            },
+            {
+              "id": 7774,
+              "oracle": 23.42696022039525,
+              "dense": 23.426963806152344,
+              "compact": 23.426925659179688
+            },
+            {
+              "id": 7785,
+              "oracle": 35.24213069458385,
+              "dense": 35.24213409423828,
+              "compact": 35.242088317871094
+            },
+            {
+              "id": 7768,
+              "oracle": 36.144523363132144,
+              "dense": 36.14452362060547,
+              "compact": 36.14447784423828
+            },
+            {
+              "id": 8063,
+              "oracle": 46.491001356418515,
+              "dense": 46.49101257324219,
+              "compact": 46.491004943847656
+            },
+            {
+              "id": 8024,
+              "oracle": 47.16207791674813,
+              "dense": 47.162078857421875,
+              "compact": 47.16205596923828
+            },
+            {
+              "id": 2384,
+              "oracle": 47.33304405921743,
+              "dense": 47.333045959472656,
+              "compact": 47.33301544189453
+            },
+            {
+              "id": 8031,
+              "oracle": 47.70669922464556,
+              "dense": 47.706695556640625,
+              "compact": 47.706634521484375
+            },
+            {
+              "id": 8026,
+              "oracle": 48.23203642980462,
+              "dense": 48.232032775878906,
+              "compact": 48.231971740722656
+            },
+            {
+              "id": 7720,
+              "oracle": 49.22583360179185,
+              "dense": 49.225833892822266,
+              "compact": 49.225765228271484
+            },
+            {
+              "id": 28415,
+              "oracle": 49.558481877800546,
+              "dense": 49.55847930908203,
+              "compact": 49.55841064453125
+            },
+            {
+              "id": 28424,
+              "oracle": 49.85613528527083,
+              "dense": 49.85613250732422,
+              "compact": 49.85607147216797
+            },
+            {
+              "id": 8022,
+              "oracle": 50.059421920766994,
+              "dense": 50.059425354003906,
+              "compact": 50.059417724609375
+            },
+            {
+              "id": 28225,
+              "oracle": 50.28347095517914,
+              "dense": 50.283477783203125,
+              "compact": 50.28343963623047
+            },
+            {
+              "id": 64637,
+              "oracle": 50.36412850864899,
+              "dense": 50.36412048339844,
+              "compact": 50.36406707763672
+            },
+            {
+              "id": 64643,
+              "oracle": 50.4823176999774,
+              "dense": 50.48232650756836,
+              "compact": 50.48228454589844
+            },
+            {
+              "id": 8052,
+              "oracle": 50.5128669082755,
+              "dense": 50.51286315917969,
+              "compact": 50.512821197509766
+            },
+            {
+              "id": 64634,
+              "oracle": 50.56745205503109,
+              "dense": 50.56745147705078,
+              "compact": 50.567405700683594
+            },
+            {
+              "id": 74100,
+              "oracle": 50.5972314549832,
+              "dense": 50.597225189208984,
+              "compact": 50.597206115722656
+            },
+            {
+              "id": 64640,
+              "oracle": 50.720168134586274,
+              "dense": 50.72016906738281,
+              "compact": 50.72017288208008
+            },
+            {
+              "id": 28430,
+              "oracle": 50.78159500970772,
+              "dense": 50.78160095214844,
+              "compact": 50.78154754638672
+            },
+            {
+              "id": 64641,
+              "oracle": 50.96576910570618,
+              "dense": 50.965763092041016,
+              "compact": 50.96570587158203
+            },
+            {
+              "id": 64642,
+              "oracle": 51.094031457406714,
+              "dense": 51.09403610229492,
+              "compact": 51.09398651123047
+            },
+            {
+              "id": 45292,
+              "oracle": 51.14907503180112,
+              "dense": 51.149070739746094,
+              "compact": 51.14904022216797
+            },
+            {
+              "id": 8038,
+              "oracle": 51.245252372280234,
+              "dense": 51.2452507019043,
+              "compact": 51.24521255493164
+            }
+          ]
+        },
+        {
+          "query": 15938,
+          "query_group_members": [
+            15938
+          ],
+          "consumer_dense": [
+            15919,
+            15913,
+            15910,
+            15927,
+            15932
+          ],
+          "consumer_compact": [
+            15919,
+            15913,
+            15910,
+            15927,
+            15932
+          ],
+          "support_dense_only": [
+            42334
+          ],
+          "support_compact_only": [
+            24521
+          ],
+          "disputed_donors": [
+            24521,
+            42334
+          ],
+          "comparisons": [
+            {
+              "donor_a": 24521,
+              "donor_b": 42334,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                24521
+              ],
+              "donor_b_group_members": [
+                42334
+              ],
+              "max_covariance_absolute_difference": 2.1777212237803214,
+              "root_relative_difference": 1.046041150609361,
+              "oracle_distance_a": 52.666460421425704,
+              "oracle_distance_b": 52.66645658034578,
+              "oracle_gap_b_minus_a": -3.841079923461166e-06,
+              "dense_weights": [
+                null,
+                52.66645431518555
+              ],
+              "compact_weights": [
+                52.66644287109375,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              24521,
+              42334
+            ],
+            "factor64_distances": [
+              52.66646042142573,
+              52.66645658034575
+            ],
+            "factor32_distances": [
+              52.666461237661736,
+              52.66645711747381
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 15919,
+              "oracle": 39.352152971850586,
+              "dense": 39.352142333984375,
+              "compact": 39.352134704589844
+            },
+            {
+              "id": 15913,
+              "oracle": 40.748895452165755,
+              "dense": 40.748897552490234,
+              "compact": 40.74888610839844
+            },
+            {
+              "id": 15910,
+              "oracle": 43.51825975452388,
+              "dense": 43.51825714111328,
+              "compact": 43.518245697021484
+            },
+            {
+              "id": 15927,
+              "oracle": 44.528652874652565,
+              "dense": 44.528648376464844,
+              "compact": 44.528648376464844
+            },
+            {
+              "id": 15932,
+              "oracle": 45.035245392984635,
+              "dense": 45.035247802734375,
+              "compact": 45.03521728515625
+            },
+            {
+              "id": 847,
+              "oracle": 46.94397524969017,
+              "dense": 46.9439697265625,
+              "compact": 46.94397735595703
+            },
+            {
+              "id": 15949,
+              "oracle": 47.8765749047018,
+              "dense": 47.8765754699707,
+              "compact": 47.87653732299805
+            },
+            {
+              "id": 15662,
+              "oracle": 48.68534318337664,
+              "dense": 48.685340881347656,
+              "compact": 48.685333251953125
+            },
+            {
+              "id": 15908,
+              "oracle": 48.87082716864874,
+              "dense": 48.870826721191406,
+              "compact": 48.87080001831055
+            },
+            {
+              "id": 15916,
+              "oracle": 49.41510207997728,
+              "dense": 49.415096282958984,
+              "compact": 49.41508865356445
+            },
+            {
+              "id": 67021,
+              "oracle": 50.14680888862024,
+              "dense": 50.14680862426758,
+              "compact": 50.14680099487305
+            },
+            {
+              "id": 1686,
+              "oracle": 50.344067479198515,
+              "dense": 50.344058990478516,
+              "compact": 50.34406661987305
+            },
+            {
+              "id": 15659,
+              "oracle": 50.879016954588046,
+              "dense": 50.87902069091797,
+              "compact": 50.87901306152344
+            },
+            {
+              "id": 43267,
+              "oracle": 51.16052557116203,
+              "dense": 51.16051483154297,
+              "compact": 51.1605110168457
+            },
+            {
+              "id": 15923,
+              "oracle": 51.28413038361562,
+              "dense": 51.284122467041016,
+              "compact": 51.28414535522461
+            },
+            {
+              "id": 15951,
+              "oracle": 51.35626761389021,
+              "dense": 51.356266021728516,
+              "compact": 51.35625457763672
+            },
+            {
+              "id": 15918,
+              "oracle": 51.413704795544376,
+              "dense": 51.4137077331543,
+              "compact": 51.41368103027344
+            },
+            {
+              "id": 2801,
+              "oracle": 51.59437467933035,
+              "dense": 51.59436798095703,
+              "compact": 51.59437561035156
+            },
+            {
+              "id": 24519,
+              "oracle": 51.86733293394736,
+              "dense": 51.86733627319336,
+              "compact": 51.86732482910156
+            },
+            {
+              "id": 15931,
+              "oracle": 51.89619638311403,
+              "dense": 51.89619064331055,
+              "compact": 51.89619445800781
+            },
+            {
+              "id": 37249,
+              "oracle": 52.096242045140386,
+              "dense": 52.09624481201172,
+              "compact": 52.096248626708984
+            },
+            {
+              "id": 37866,
+              "oracle": 52.116434202836814,
+              "dense": 52.116432189941406,
+              "compact": 52.11640548706055
+            },
+            {
+              "id": 42306,
+              "oracle": 52.16101703472843,
+              "dense": 52.16101837158203,
+              "compact": 52.161006927490234
+            },
+            {
+              "id": 42318,
+              "oracle": 52.240803906645056,
+              "dense": 52.24079513549805,
+              "compact": 52.24079132080078
+            },
+            {
+              "id": 42285,
+              "oracle": 52.44877988982151,
+              "dense": 52.44877624511719,
+              "compact": 52.44878005981445
+            },
+            {
+              "id": 37486,
+              "oracle": 52.573726883009364,
+              "dense": 52.573726654052734,
+              "compact": 52.57372283935547
+            },
+            {
+              "id": 42199,
+              "oracle": 52.58508662629256,
+              "dense": 52.585086822509766,
+              "compact": 52.585105895996094
+            },
+            {
+              "id": 38454,
+              "oracle": 52.59471631970184,
+              "dense": 52.5947151184082,
+              "compact": 52.59469223022461
+            },
+            {
+              "id": 42272,
+              "oracle": 52.664630211218736,
+              "dense": 52.66462707519531,
+              "compact": 52.66461944580078
+            },
+            {
+              "id": 42334,
+              "oracle": 52.66645658034578,
+              "dense": 52.66645431518555,
+              "compact": null
+            },
+            {
+              "id": 24521,
+              "oracle": 52.666460421425704,
+              "dense": null,
+              "compact": 52.66644287109375
+            }
+          ]
+        },
+        {
+          "query": 22579,
+          "query_group_members": [
+            22579
+          ],
+          "consumer_dense": [
+            22569,
+            22565,
+            22567,
+            22556,
+            22568
+          ],
+          "consumer_compact": [
+            22569,
+            22565,
+            22567,
+            22556,
+            22568
+          ],
+          "support_dense_only": [
+            47161
+          ],
+          "support_compact_only": [
+            15394
+          ],
+          "disputed_donors": [
+            15394,
+            47161
+          ],
+          "comparisons": [
+            {
+              "donor_a": 15394,
+              "donor_b": 47161,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                15394
+              ],
+              "donor_b_group_members": [
+                47161
+              ],
+              "max_covariance_absolute_difference": 1.4003426036684776,
+              "root_relative_difference": 1.2285750360973966,
+              "oracle_distance_a": 78.91758169306783,
+              "oracle_distance_b": 78.91757799937132,
+              "oracle_gap_b_minus_a": -3.6936965130962562e-06,
+              "dense_weights": [
+                null,
+                78.91757202148438
+              ],
+              "compact_weights": [
+                78.91758728027344,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              15394,
+              47161
+            ],
+            "factor64_distances": [
+              78.91758169306789,
+              78.91757799937135
+            ],
+            "factor32_distances": [
+              78.91758134321067,
+              78.91757760827862
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 22569,
+              "oracle": 52.395218418402365,
+              "dense": 52.39521789550781,
+              "compact": 52.39524841308594
+            },
+            {
+              "id": 22565,
+              "oracle": 57.83945450776003,
+              "dense": 57.83946228027344,
+              "compact": 57.83949279785156
+            },
+            {
+              "id": 22567,
+              "oracle": 58.993642524614486,
+              "dense": 58.99363708496094,
+              "compact": 58.99365234375
+            },
+            {
+              "id": 22556,
+              "oracle": 63.7001860699249,
+              "dense": 63.700172424316406,
+              "compact": 63.700164794921875
+            },
+            {
+              "id": 22568,
+              "oracle": 69.42921031792515,
+              "dense": 69.42919158935547,
+              "compact": 69.42919921875
+            },
+            {
+              "id": 64238,
+              "oracle": 74.13152145289374,
+              "dense": 74.13151550292969,
+              "compact": 74.13153076171875
+            },
+            {
+              "id": 53707,
+              "oracle": 76.20465125556944,
+              "dense": 76.20465087890625,
+              "compact": 76.20465087890625
+            },
+            {
+              "id": 48318,
+              "oracle": 76.50148178006509,
+              "dense": 76.50148010253906,
+              "compact": 76.50150299072266
+            },
+            {
+              "id": 53710,
+              "oracle": 76.90207771473268,
+              "dense": 76.90206909179688,
+              "compact": 76.90209197998047
+            },
+            {
+              "id": 42230,
+              "oracle": 77.16976610474251,
+              "dense": 77.16976165771484,
+              "compact": 77.1697769165039
+            },
+            {
+              "id": 6156,
+              "oracle": 77.18725217398357,
+              "dense": 77.18724822998047,
+              "compact": 77.18726348876953
+            },
+            {
+              "id": 63527,
+              "oracle": 77.4738272800096,
+              "dense": 77.47381591796875,
+              "compact": 77.47383117675781
+            },
+            {
+              "id": 64159,
+              "oracle": 77.54525876906635,
+              "dense": 77.54524993896484,
+              "compact": 77.54527282714844
+            },
+            {
+              "id": 15627,
+              "oracle": 77.73578945392183,
+              "dense": 77.73577880859375,
+              "compact": 77.73579406738281
+            },
+            {
+              "id": 15479,
+              "oracle": 78.07185368682866,
+              "dense": 78.07184600830078,
+              "compact": 78.07186889648438
+            },
+            {
+              "id": 42911,
+              "oracle": 78.11267687185405,
+              "dense": 78.11266326904297,
+              "compact": 78.1126937866211
+            },
+            {
+              "id": 15631,
+              "oracle": 78.17769399410895,
+              "dense": 78.17768859863281,
+              "compact": 78.17770385742188
+            },
+            {
+              "id": 51087,
+              "oracle": 78.17805748760995,
+              "dense": 78.17805480957031,
+              "compact": 78.17807006835938
+            },
+            {
+              "id": 17924,
+              "oracle": 78.32324559361118,
+              "dense": 78.3232421875,
+              "compact": 78.32324981689453
+            },
+            {
+              "id": 15384,
+              "oracle": 78.52382032299394,
+              "dense": 78.52381896972656,
+              "compact": 78.5238265991211
+            },
+            {
+              "id": 42231,
+              "oracle": 78.57005825666894,
+              "dense": 78.57005310058594,
+              "compact": 78.57008361816406
+            },
+            {
+              "id": 4358,
+              "oracle": 78.58707488272749,
+              "dense": 78.58706665039062,
+              "compact": 78.58707427978516
+            },
+            {
+              "id": 42565,
+              "oracle": 78.60048194710147,
+              "dense": 78.60047912597656,
+              "compact": 78.60050964355469
+            },
+            {
+              "id": 67725,
+              "oracle": 78.72959134081886,
+              "dense": 78.72958374023438,
+              "compact": 78.72959899902344
+            },
+            {
+              "id": 37701,
+              "oracle": 78.78246066736412,
+              "dense": 78.78245544433594,
+              "compact": 78.78248596191406
+            },
+            {
+              "id": 51083,
+              "oracle": 78.83999550157074,
+              "dense": 78.8399887084961,
+              "compact": 78.83999633789062
+            },
+            {
+              "id": 3031,
+              "oracle": 78.8495991092584,
+              "dense": 78.84959411621094,
+              "compact": 78.84961700439453
+            },
+            {
+              "id": 53698,
+              "oracle": 78.87273806181896,
+              "dense": 78.87272644042969,
+              "compact": 78.87274932861328
+            },
+            {
+              "id": 53705,
+              "oracle": 78.91134521391807,
+              "dense": 78.91133880615234,
+              "compact": 78.91136169433594
+            },
+            {
+              "id": 47161,
+              "oracle": 78.91757799937132,
+              "dense": 78.91757202148438,
+              "compact": null
+            },
+            {
+              "id": 15394,
+              "oracle": 78.91758169306783,
+              "dense": null,
+              "compact": 78.91758728027344
+            }
+          ]
+        },
+        {
+          "query": 42491,
+          "query_group_members": [
+            42491
+          ],
+          "consumer_dense": [
+            42492,
+            42489,
+            44062,
+            42495,
+            42502
+          ],
+          "consumer_compact": [
+            42492,
+            42489,
+            44062,
+            42495,
+            42502
+          ],
+          "support_dense_only": [
+            42511
+          ],
+          "support_compact_only": [
+            42474
+          ],
+          "disputed_donors": [
+            42474,
+            42511
+          ],
+          "comparisons": [
+            {
+              "donor_a": 42474,
+              "donor_b": 42511,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                42474
+              ],
+              "donor_b_group_members": [
+                42511
+              ],
+              "max_covariance_absolute_difference": 1.9946144751998824,
+              "root_relative_difference": 1.1350101123466112,
+              "oracle_distance_a": 46.982379132676805,
+              "oracle_distance_b": 46.982373380435796,
+              "oracle_gap_b_minus_a": -5.7522410088495235e-06,
+              "dense_weights": [
+                null,
+                46.98237609863281
+              ],
+              "compact_weights": [
+                46.982364654541016,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              42474,
+              42511
+            ],
+            "factor64_distances": [
+              46.9823791326768,
+              46.98237338043576
+            ],
+            "factor32_distances": [
+              46.982379295315106,
+              46.982373818738964
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 42492,
+              "oracle": 20.78580952103082,
+              "dense": 20.785804748535156,
+              "compact": 20.785804748535156
+            },
+            {
+              "id": 42489,
+              "oracle": 25.362315374050144,
+              "dense": 25.3623046875,
+              "compact": 25.362319946289062
+            },
+            {
+              "id": 44062,
+              "oracle": 28.98975101846494,
+              "dense": 28.98974609375,
+              "compact": 28.989730834960938
+            },
+            {
+              "id": 42495,
+              "oracle": 31.18835055050201,
+              "dense": 31.188350677490234,
+              "compact": 31.18834686279297
+            },
+            {
+              "id": 42502,
+              "oracle": 34.02341280162221,
+              "dense": 34.023414611816406,
+              "compact": 34.02339553833008
+            },
+            {
+              "id": 42496,
+              "oracle": 35.660945733709184,
+              "dense": 35.66094207763672,
+              "compact": 35.66093063354492
+            },
+            {
+              "id": 42512,
+              "oracle": 36.20840190449816,
+              "dense": 36.20840072631836,
+              "compact": 36.2083740234375
+            },
+            {
+              "id": 42488,
+              "oracle": 38.226506403674634,
+              "dense": 38.22650146484375,
+              "compact": 38.22649383544922
+            },
+            {
+              "id": 42500,
+              "oracle": 39.976878215600216,
+              "dense": 39.97687530517578,
+              "compact": 39.97686767578125
+            },
+            {
+              "id": 42494,
+              "oracle": 41.57047202983588,
+              "dense": 41.570465087890625,
+              "compact": 41.570465087890625
+            },
+            {
+              "id": 42501,
+              "oracle": 42.87668437510398,
+              "dense": 42.87668991088867,
+              "compact": 42.87665939331055
+            },
+            {
+              "id": 42481,
+              "oracle": 43.12299529938126,
+              "dense": 43.12299346923828,
+              "compact": 43.12298583984375
+            },
+            {
+              "id": 44061,
+              "oracle": 43.623652580757636,
+              "dense": 43.6236572265625,
+              "compact": 43.6236457824707
+            },
+            {
+              "id": 42483,
+              "oracle": 44.04814644042675,
+              "dense": 44.04814147949219,
+              "compact": 44.048133850097656
+            },
+            {
+              "id": 42473,
+              "oracle": 44.39809054340742,
+              "dense": 44.39809036254883,
+              "compact": 44.39811325073242
+            },
+            {
+              "id": 67121,
+              "oracle": 45.12443466510598,
+              "dense": 45.12443542480469,
+              "compact": 45.12443542480469
+            },
+            {
+              "id": 42183,
+              "oracle": 45.13800906786394,
+              "dense": 45.13801193237305,
+              "compact": 45.13800811767578
+            },
+            {
+              "id": 37479,
+              "oracle": 45.27379290334312,
+              "dense": 45.2737922668457,
+              "compact": 45.27379608154297
+            },
+            {
+              "id": 67119,
+              "oracle": 45.44162826005413,
+              "dense": 45.44163131713867,
+              "compact": 45.441627502441406
+            },
+            {
+              "id": 16235,
+              "oracle": 45.81648599862548,
+              "dense": 45.81648635864258,
+              "compact": 45.81647872924805
+            },
+            {
+              "id": 43214,
+              "oracle": 46.110240523817986,
+              "dense": 46.11023712158203,
+              "compact": 46.11023712158203
+            },
+            {
+              "id": 37652,
+              "oracle": 46.31681440480567,
+              "dense": 46.316810607910156,
+              "compact": 46.316810607910156
+            },
+            {
+              "id": 38036,
+              "oracle": 46.43034023848571,
+              "dense": 46.43034744262695,
+              "compact": 46.43035125732422
+            },
+            {
+              "id": 43435,
+              "oracle": 46.78306993530942,
+              "dense": 46.78307342529297,
+              "compact": 46.78306198120117
+            },
+            {
+              "id": 60805,
+              "oracle": 46.789860236181624,
+              "dense": 46.789852142333984,
+              "compact": 46.789852142333984
+            },
+            {
+              "id": 24527,
+              "oracle": 46.81270273819484,
+              "dense": 46.81269836425781,
+              "compact": 46.81269836425781
+            },
+            {
+              "id": 2801,
+              "oracle": 46.856128974181544,
+              "dense": 46.85612487792969,
+              "compact": 46.85612106323242
+            },
+            {
+              "id": 42285,
+              "oracle": 46.908077553237554,
+              "dense": 46.90807342529297,
+              "compact": 46.90807342529297
+            },
+            {
+              "id": 66559,
+              "oracle": 46.952835239133876,
+              "dense": 46.95283126831055,
+              "compact": 46.95282745361328
+            },
+            {
+              "id": 42511,
+              "oracle": 46.982373380435796,
+              "dense": 46.98237609863281,
+              "compact": null
+            },
+            {
+              "id": 42474,
+              "oracle": 46.982379132676805,
+              "dense": null,
+              "compact": 46.982364654541016
+            }
+          ]
+        },
+        {
+          "query": 60126,
+          "query_group_members": [
+            60126
+          ],
+          "consumer_dense": [
+            60124,
+            59610,
+            60129,
+            60132,
+            60130
+          ],
+          "consumer_compact": [
+            60124,
+            59610,
+            60129,
+            60132,
+            60130
+          ],
+          "support_dense_only": [
+            39382
+          ],
+          "support_compact_only": [
+            4385
+          ],
+          "disputed_donors": [
+            4385,
+            39382
+          ],
+          "comparisons": [
+            {
+              "donor_a": 4385,
+              "donor_b": 39382,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                4385
+              ],
+              "donor_b_group_members": [
+                39382
+              ],
+              "max_covariance_absolute_difference": 1.920284380995247,
+              "root_relative_difference": 1.1357303978686963,
+              "oracle_distance_a": 54.61439069458545,
+              "oracle_distance_b": 54.61438521515677,
+              "oracle_gap_b_minus_a": -5.479428679677767e-06,
+              "dense_weights": [
+                null,
+                54.61438751220703
+              ],
+              "compact_weights": [
+                54.61437225341797,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              4385,
+              39382
+            ],
+            "factor64_distances": [
+              54.61439069458545,
+              54.6143852151568
+            ],
+            "factor32_distances": [
+              54.61438978408559,
+              54.61438443258933
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 60124,
+              "oracle": 26.871794588488235,
+              "dense": 26.871784210205078,
+              "compact": 26.871788024902344
+            },
+            {
+              "id": 59610,
+              "oracle": 31.279482910648177,
+              "dense": 31.279491424560547,
+              "compact": 31.279449462890625
+            },
+            {
+              "id": 60129,
+              "oracle": 31.37904500625553,
+              "dense": 31.379043579101562,
+              "compact": 31.379039764404297
+            },
+            {
+              "id": 60132,
+              "oracle": 31.536529856024842,
+              "dense": 31.53652572631836,
+              "compact": 31.536529541015625
+            },
+            {
+              "id": 60130,
+              "oracle": 32.13460134464606,
+              "dense": 32.13459777832031,
+              "compact": 32.13459396362305
+            },
+            {
+              "id": 59615,
+              "oracle": 36.77518283193834,
+              "dense": 36.775177001953125,
+              "compact": 36.775150299072266
+            },
+            {
+              "id": 60131,
+              "oracle": 41.95166682534046,
+              "dense": 41.9516716003418,
+              "compact": 41.95165252685547
+            },
+            {
+              "id": 60128,
+              "oracle": 43.45342341078795,
+              "dense": 43.453426361083984,
+              "compact": 43.45339584350586
+            },
+            {
+              "id": 59628,
+              "oracle": 44.87280390727514,
+              "dense": 44.872802734375,
+              "compact": 44.87278366088867
+            },
+            {
+              "id": 59623,
+              "oracle": 51.676808487642354,
+              "dense": 51.67681121826172,
+              "compact": 51.676788330078125
+            },
+            {
+              "id": 60121,
+              "oracle": 51.86654035667295,
+              "dense": 51.86654281616211,
+              "compact": 51.86650466918945
+            },
+            {
+              "id": 1699,
+              "oracle": 52.39458232898916,
+              "dense": 52.39457702636719,
+              "compact": 52.394561767578125
+            },
+            {
+              "id": 60120,
+              "oracle": 52.49702578414201,
+              "dense": 52.49701690673828,
+              "compact": 52.49699020385742
+            },
+            {
+              "id": 68903,
+              "oracle": 52.79731110051155,
+              "dense": 52.79730987548828,
+              "compact": 52.79729461669922
+            },
+            {
+              "id": 59569,
+              "oracle": 53.051795728128866,
+              "dense": 53.05179214477539,
+              "compact": 53.05178451538086
+            },
+            {
+              "id": 43999,
+              "oracle": 53.21883688173956,
+              "dense": 53.218833923339844,
+              "compact": 53.218841552734375
+            },
+            {
+              "id": 53538,
+              "oracle": 53.40987703086792,
+              "dense": 53.409873962402344,
+              "compact": 53.40985870361328
+            },
+            {
+              "id": 24370,
+              "oracle": 53.436312848578574,
+              "dense": 53.436309814453125,
+              "compact": 53.436302185058594
+            },
+            {
+              "id": 38823,
+              "oracle": 53.49915247488185,
+              "dense": 53.49915313720703,
+              "compact": 53.499141693115234
+            },
+            {
+              "id": 68614,
+              "oracle": 53.55137611344937,
+              "dense": 53.55138397216797,
+              "compact": 53.551353454589844
+            },
+            {
+              "id": 59573,
+              "oracle": 53.59807034749655,
+              "dense": 53.59806823730469,
+              "compact": 53.59805679321289
+            },
+            {
+              "id": 60451,
+              "oracle": 53.65092151630479,
+              "dense": 53.65092468261719,
+              "compact": 53.65092468261719
+            },
+            {
+              "id": 44015,
+              "oracle": 53.77763717430979,
+              "dense": 53.77764129638672,
+              "compact": 53.777626037597656
+            },
+            {
+              "id": 43521,
+              "oracle": 53.9519751152754,
+              "dense": 53.95197677612305,
+              "compact": 53.95193862915039
+            },
+            {
+              "id": 38668,
+              "oracle": 54.238680814249776,
+              "dense": 54.238685607910156,
+              "compact": 54.238670349121094
+            },
+            {
+              "id": 4317,
+              "oracle": 54.31636550252702,
+              "dense": 54.316368103027344,
+              "compact": 54.31635665893555
+            },
+            {
+              "id": 53213,
+              "oracle": 54.48553220189609,
+              "dense": 54.48552703857422,
+              "compact": 54.48550796508789
+            },
+            {
+              "id": 2084,
+              "oracle": 54.522449087072076,
+              "dense": 54.52244567871094,
+              "compact": 54.522438049316406
+            },
+            {
+              "id": 59621,
+              "oracle": 54.584342654297686,
+              "dense": 54.58433532714844,
+              "compact": 54.58433532714844
+            },
+            {
+              "id": 39382,
+              "oracle": 54.61438521515677,
+              "dense": 54.61438751220703,
+              "compact": null
+            },
+            {
+              "id": 4385,
+              "oracle": 54.61439069458545,
+              "dense": null,
+              "compact": 54.61437225341797
+            }
+          ]
+        },
+        {
+          "query": 68585,
+          "query_group_members": [
+            68585
+          ],
+          "consumer_dense": [
+            68589,
+            68591,
+            68588,
+            68592,
+            68598
+          ],
+          "consumer_compact": [
+            68589,
+            68591,
+            68588,
+            68592,
+            68598
+          ],
+          "support_dense_only": [
+            59569
+          ],
+          "support_compact_only": [
+            53894
+          ],
+          "disputed_donors": [
+            53894,
+            59569
+          ],
+          "comparisons": [
+            {
+              "donor_a": 53894,
+              "donor_b": 59569,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                53894
+              ],
+              "donor_b_group_members": [
+                59569
+              ],
+              "max_covariance_absolute_difference": 1.5731476536993774,
+              "root_relative_difference": 1.1379749106190569,
+              "oracle_distance_a": 50.97345886899998,
+              "oracle_distance_b": 50.97345574973296,
+              "oracle_gap_b_minus_a": -3.11926701357379e-06,
+              "dense_weights": [
+                null,
+                50.973453521728516
+              ],
+              "compact_weights": [
+                50.97343826293945,
+                null
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              53894,
+              59569
+            ],
+            "factor64_distances": [
+              50.97345886899993,
+              50.97345574973296
+            ],
+            "factor32_distances": [
+              50.973458602259306,
+              50.97345561988506
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 68589,
+              "oracle": 32.266309542073834,
+              "dense": 32.26630401611328,
+              "compact": 32.26629638671875
+            },
+            {
+              "id": 68591,
+              "oracle": 32.308607312686796,
+              "dense": 32.30860900878906,
+              "compact": 32.308616638183594
+            },
+            {
+              "id": 68588,
+              "oracle": 33.66410825417297,
+              "dense": 33.66411209106445,
+              "compact": 33.66408920288086
+            },
+            {
+              "id": 68592,
+              "oracle": 35.196094065749584,
+              "dense": 35.19609451293945,
+              "compact": 35.196083068847656
+            },
+            {
+              "id": 68598,
+              "oracle": 36.36084672624214,
+              "dense": 36.3608512878418,
+              "compact": 36.36083221435547
+            },
+            {
+              "id": 68596,
+              "oracle": 37.760065902703616,
+              "dense": 37.76006317138672,
+              "compact": 37.76006317138672
+            },
+            {
+              "id": 68586,
+              "oracle": 38.760245226338704,
+              "dense": 38.76024627685547,
+              "compact": 38.76024627685547
+            },
+            {
+              "id": 68593,
+              "oracle": 40.57317705272885,
+              "dense": 40.57318115234375,
+              "compact": 40.57316589355469
+            },
+            {
+              "id": 68595,
+              "oracle": 41.568066506160605,
+              "dense": 41.56806564331055,
+              "compact": 41.56806182861328
+            },
+            {
+              "id": 68578,
+              "oracle": 42.41810191538792,
+              "dense": 42.418094635009766,
+              "compact": 42.4180908203125
+            },
+            {
+              "id": 68597,
+              "oracle": 42.76740276378986,
+              "dense": 42.767398834228516,
+              "compact": 42.76740264892578
+            },
+            {
+              "id": 68575,
+              "oracle": 43.63459223389535,
+              "dense": 43.63459396362305,
+              "compact": 43.63457489013672
+            },
+            {
+              "id": 68587,
+              "oracle": 44.631322455414406,
+              "dense": 44.63132858276367,
+              "compact": 44.631290435791016
+            },
+            {
+              "id": 68584,
+              "oracle": 46.435775335735954,
+              "dense": 46.43578338623047,
+              "compact": 46.43576431274414
+            },
+            {
+              "id": 68579,
+              "oracle": 46.64586161373751,
+              "dense": 46.64585876464844,
+              "compact": 46.6458625793457
+            },
+            {
+              "id": 68590,
+              "oracle": 48.07626360898933,
+              "dense": 48.076263427734375,
+              "compact": 48.076255798339844
+            },
+            {
+              "id": 69596,
+              "oracle": 48.295201314474454,
+              "dense": 48.29520034790039,
+              "compact": 48.29518508911133
+            },
+            {
+              "id": 68664,
+              "oracle": 48.78217339781887,
+              "dense": 48.782169342041016,
+              "compact": 48.78216552734375
+            },
+            {
+              "id": 68463,
+              "oracle": 49.008879083960196,
+              "dense": 49.008872985839844,
+              "compact": 49.00887680053711
+            },
+            {
+              "id": 47672,
+              "oracle": 49.11121034794533,
+              "dense": 49.11121368408203,
+              "compact": 49.111202239990234
+            },
+            {
+              "id": 64165,
+              "oracle": 49.95302571644807,
+              "dense": 49.95302200317383,
+              "compact": 49.9530029296875
+            },
+            {
+              "id": 68566,
+              "oracle": 50.0961600282032,
+              "dense": 50.096160888671875,
+              "compact": 50.09615707397461
+            },
+            {
+              "id": 68492,
+              "oracle": 50.1234400377229,
+              "dense": 50.123435974121094,
+              "compact": 50.1234245300293
+            },
+            {
+              "id": 69592,
+              "oracle": 50.23180899183137,
+              "dense": 50.23180389404297,
+              "compact": 50.2318115234375
+            },
+            {
+              "id": 53218,
+              "oracle": 50.37921586339502,
+              "dense": 50.37921142578125,
+              "compact": 50.379215240478516
+            },
+            {
+              "id": 53707,
+              "oracle": 50.38452447032429,
+              "dense": 50.384525299072266,
+              "compact": 50.38451385498047
+            },
+            {
+              "id": 69515,
+              "oracle": 50.632674010494284,
+              "dense": 50.63267517089844,
+              "compact": 50.632659912109375
+            },
+            {
+              "id": 53373,
+              "oracle": 50.66744747235148,
+              "dense": 50.66744613647461,
+              "compact": 50.66743850708008
+            },
+            {
+              "id": 68303,
+              "oracle": 50.8917426905992,
+              "dense": 50.89173889160156,
+              "compact": 50.891761779785156
+            },
+            {
+              "id": 59569,
+              "oracle": 50.97345574973296,
+              "dense": 50.973453521728516,
+              "compact": null
+            },
+            {
+              "id": 53894,
+              "oracle": 50.97345886899998,
+              "dense": null,
+              "compact": 50.97343826293945
+            }
+          ]
+        },
+        {
+          "query": 70579,
+          "query_group_members": [
+            70579
+          ],
+          "consumer_dense": [
+            70582,
+            70571,
+            70578,
+            70584,
+            70560
+          ],
+          "consumer_compact": [
+            70582,
+            70571,
+            70578,
+            70584,
+            70560
+          ],
+          "support_dense_only": [
+            68855
+          ],
+          "support_compact_only": [
+            69357
+          ],
+          "disputed_donors": [
+            68855,
+            69357
+          ],
+          "comparisons": [
+            {
+              "donor_a": 68855,
+              "donor_b": 69357,
+              "same_neighbor_ids_set": false,
+              "same_centered_expression_terms_exact": false,
+              "same_certified_group": false,
+              "donor_a_group_members": [
+                68855
+              ],
+              "donor_b_group_members": [
+                69357
+              ],
+              "max_covariance_absolute_difference": 1.2213187070163793,
+              "root_relative_difference": 1.073204719442025,
+              "oracle_distance_a": 89.75237477737159,
+              "oracle_distance_b": 89.75239857705829,
+              "oracle_gap_b_minus_a": 2.3799686701408973e-05,
+              "dense_weights": [
+                89.75236511230469,
+                null
+              ],
+              "compact_weights": [
+                null,
+                89.7523422241211
+              ]
+            }
+          ],
+          "independent_compact_cpu_probes": {
+            "construction": "NumPy float64 Gram factors from original expression; not archived CUDA factor matrices",
+            "distance_accumulation": "float64; stable fallback as needed",
+            "donors": [
+              68855,
+              69357
+            ],
+            "factor64_distances": [
+              89.75237477737156,
+              89.75239857705832
+            ],
+            "factor32_distances": [
+              89.75237367203269,
+              89.75239735581151
+            ]
+          },
+          "all_retained_candidate_weights": [
+            {
+              "id": 70582,
+              "oracle": 46.919306176383515,
+              "dense": 46.9193115234375,
+              "compact": 46.91925048828125
+            },
+            {
+              "id": 70571,
+              "oracle": 53.141777975315236,
+              "dense": 53.14178466796875,
+              "compact": 53.14178466796875
+            },
+            {
+              "id": 70578,
+              "oracle": 58.06730018127549,
+              "dense": 58.067298889160156,
+              "compact": 58.067283630371094
+            },
+            {
+              "id": 70584,
+              "oracle": 61.02002715719916,
+              "dense": 61.02003479003906,
+              "compact": 61.019996643066406
+            },
+            {
+              "id": 70560,
+              "oracle": 68.22253638798148,
+              "dense": 68.2225341796875,
+              "compact": 68.22248840332031
+            },
+            {
+              "id": 70581,
+              "oracle": 68.2623238770833,
+              "dense": 68.26232147216797,
+              "compact": 68.26229858398438
+            },
+            {
+              "id": 70583,
+              "oracle": 68.42758653463616,
+              "dense": 68.42759704589844,
+              "compact": 68.42757415771484
+            },
+            {
+              "id": 70563,
+              "oracle": 71.50464308721604,
+              "dense": 71.50465393066406,
+              "compact": 71.50462341308594
+            },
+            {
+              "id": 70561,
+              "oracle": 71.89437700697852,
+              "dense": 71.89437866210938,
+              "compact": 71.89435577392578
+            },
+            {
+              "id": 70565,
+              "oracle": 73.73336915350689,
+              "dense": 73.73336029052734,
+              "compact": 73.73333740234375
+            },
+            {
+              "id": 70564,
+              "oracle": 74.14048486904736,
+              "dense": 74.14048767089844,
+              "compact": 74.14045715332031
+            },
+            {
+              "id": 70577,
+              "oracle": 75.51770095008915,
+              "dense": 75.51769256591797,
+              "compact": 75.51763916015625
+            },
+            {
+              "id": 70580,
+              "oracle": 76.53701063348926,
+              "dense": 76.5370101928711,
+              "compact": 76.53697204589844
+            },
+            {
+              "id": 70574,
+              "oracle": 76.99019978545783,
+              "dense": 76.99018859863281,
+              "compact": 76.99018096923828
+            },
+            {
+              "id": 70572,
+              "oracle": 85.01462932883356,
+              "dense": 85.0146255493164,
+              "compact": 85.01461029052734
+            },
+            {
+              "id": 70559,
+              "oracle": 85.56161011319053,
+              "dense": 85.56161499023438,
+              "compact": 85.56159210205078
+            },
+            {
+              "id": 2443,
+              "oracle": 86.73426097130829,
+              "dense": 86.73426055908203,
+              "compact": 86.73423767089844
+            },
+            {
+              "id": 4380,
+              "oracle": 87.98694557483932,
+              "dense": 87.9869384765625,
+              "compact": 87.9869155883789
+            },
+            {
+              "id": 64238,
+              "oracle": 88.10781075283234,
+              "dense": 88.10780334472656,
+              "compact": 88.1077880859375
+            },
+            {
+              "id": 4377,
+              "oracle": 88.13603207136978,
+              "dense": 88.13603210449219,
+              "compact": 88.13600158691406
+            },
+            {
+              "id": 42237,
+              "oracle": 88.37649687046127,
+              "dense": 88.37649536132812,
+              "compact": 88.37646484375
+            },
+            {
+              "id": 42230,
+              "oracle": 88.5680500405542,
+              "dense": 88.56805419921875,
+              "compact": 88.56802368164062
+            },
+            {
+              "id": 4882,
+              "oracle": 89.02283841173471,
+              "dense": 89.02283477783203,
+              "compact": 89.02281188964844
+            },
+            {
+              "id": 42229,
+              "oracle": 89.12840836493545,
+              "dense": 89.12840270996094,
+              "compact": 89.1283950805664
+            },
+            {
+              "id": 70562,
+              "oracle": 89.30704222573668,
+              "dense": 89.30703735351562,
+              "compact": 89.30699920654297
+            },
+            {
+              "id": 54752,
+              "oracle": 89.44057174135594,
+              "dense": 89.4405746459961,
+              "compact": 89.4405517578125
+            },
+            {
+              "id": 4373,
+              "oracle": 89.47825786940139,
+              "dense": 89.47825622558594,
+              "compact": 89.47824096679688
+            },
+            {
+              "id": 53707,
+              "oracle": 89.65030952885141,
+              "dense": 89.65030670166016,
+              "compact": 89.65028381347656
+            },
+            {
+              "id": 29290,
+              "oracle": 89.66318448904846,
+              "dense": 89.66319274902344,
+              "compact": 89.66316223144531
+            },
+            {
+              "id": 68855,
+              "oracle": 89.75237477737159,
+              "dense": 89.75236511230469,
+              "compact": null
+            },
+            {
+              "id": 69357,
+              "oracle": 89.75239857705829,
+              "dense": null,
+              "compact": 89.7523422241211
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "spatial_neighbors": {
+    "shape": [
+      74132,
+      6
+    ],
+    "sha256_contiguous_bytes": "53fd0874515e67d9eba6507a7f689d691bcf15f25f41ac4392440a1595ca8f59"
+  },
+  "summary": {
+    "consumer_disagreement_rows": 5,
+    "support_disagreement_rows": 12,
+    "independent_root_count": 462,
+    "diagnosed_query_rows": 17,
+    "certified_equal_disputed_pairs": 4,
+    "genuinely_unequal_disputed_pairs": 13
+  }
+}

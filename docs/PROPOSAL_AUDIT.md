@@ -179,14 +179,22 @@ Two proposal bibliography details need correction: COVET appears in
 [primary-reference receipt](../verification/integrity_review_20261111/source_reference_audit.json)
 record the corrected references. The supplied PDF itself has not been altered.
 
+The [agreement/precision follow-up](AGREEMENT_AND_PRECISION.md) adds an optional
+original-expression float64 refinement, with 73 installed-package tests. Its
+all-candidate rescans of 37 disputed rows make the corrected G64/G243 paths
+agree on retained support and actual ordered consumers. This explicitly shared
+postprocess leaves the original results intact; it does not establish default
+backend arithmetic equivalence.
+
 ## Remaining boundaries
 
 All declared new execution and comparison tasks are complete. The matched
 PRISM result on one paired section does not establish universal biological
 accuracy or preservation of neighbors across datasets. Historical and fresh
 zero/tie/order failures remain part of the evidence; successful cases do not
-erase them. The new complete G243 comparison has sampled numerical validation,
-not a full disputed-cutoff oracle. The unmodified native G243 allocator remains
+erase them. The default complete G243 comparison has sampled numerical validation;
+the follow-up adds full-candidate scans for ten disputed rows, while an
+independent cutoff oracle for all query rows remains unrun. The unmodified native G243 allocator remains
 resource-excluded; the independently bounded dense path does not remove that
 limitation.
 

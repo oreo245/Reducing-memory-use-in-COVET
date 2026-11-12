@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-12T02:07:46.606371+00:00",
+  "scope": "New targeted all-candidate float64 SVD refinement of previously differing CUDA graph rows; no full timing rerun or all-row numerical oracle.",
+  "policy": "Independent original-expression float64 roots, exact covariance certificates, raw distance then reference-ID ordering, float64 CSR weights; no tolerance buckets.",
+  "consumer_device": "cuda",
+  "refiner_sha256": "6e5ca8ca58232782828b461b2b261a1d1f1f934a5e3ba35f22fc16f1fbea2840",
+  "runner_sha256": "15f46e49c2d66231f148ec3dedf5052c5fe554bea1fe59dea86cbb0d200bc28a",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "torch": "2.7.1+cu128",
+    "scikit-learn": "1.9.1"
+  },
+  "prepared_input_sha256": {
+    "X.npy": "5c7bb78621341e296a74d495277c48f581bb1879bca75fc9ca8e79731a181093",
+    "metadata.npz": "0c74bbdc8648cd73e940bc829e2f0308b012d433635fe698c34f4c354ae5f686"
+  },
+  "panels": {
+    "64": {
+      "n": 74132,
+      "g": 64,
+      "refined_query_ids": [
+        1543,
+        1820,
+        6003,
+        7547,
+        15272,
+        15795,
+        19234,
+        20458,
+        21531,
+        21558,
+        21618,
+        29709,
+        31935,
+        36216,
+        37051,
+        37482,
+        40276,
+        42106,
+        53354,
+        54039,
+        60422,
+        63271,
+        64257,
+        66856,
+        67096,
+        67623,
+        68802
+      ],
+      "methods": [
+        "dense",
+        "compact",
+        "auto",
+        "released_packed_cuda",
+        "released_factor64_cuda",
+        "released_factor32_cuda",
+        "released_packed_sklearn_cpu",
+        "released_factor64_cpu"
+      ],
+      "shared_statistics_chunk_size": 64,
+      "refinement_alpha": 1.0527896683828129e-07,
+      "released_original_statistics": {
+        "released_packed_cuda": {
+          "original_alpha": 1.0527896683828348e-07,
+          "alpha_difference_from_refinement": 2.183756817139993e-21,
+          "mean_max_absolute_difference": 4.829470157119431e-13
+        },
+        "released_factor64_cuda": {
+          "original_alpha": 1.0527896683828348e-07,
+          "alpha_difference_from_refinement": 2.183756817139993e-21,
+          "mean_max_absolute_difference": 4.829470157119431e-13
+        },
+        "released_factor32_cuda": {
+          "original_alpha": 1.0527896683828348e-07,
+          "alpha_difference_from_refinement": 2.183756817139993e-21,
+          "mean_max_absolute_difference": 4.829470157119431e-13
+        },
+        "released_packed_sklearn_cpu": {
+          "original_alpha": 1.0527896683828348e-07,
+          "alpha_difference_from_refinement": 2.183756817139993e-21,
+          "mean_max_absolute_difference": 4.829470157119431e-13
+        },
+        "released_factor64_cpu": {
+          "original_alpha": 1.0527896683828348e-07,
+          "alpha_difference_from_refinement": 2.183756817139993e-21,
+          "mean_max_absolute_difference": 4.829470157119431e-13
+        }
+      },
+      "all_candidate_pairs_checked": 2001537,
+      "refinement_seconds": 18.22377069999493,
+      "refinement_awake_seconds": 18.223841999999422,
+      "timing_valid_no_detected_suspend": true,
+      "refinement": {
+        "policy": "independent_scipy_gesvd_float64_full_scan_certified_classes_v1",
+        "query_ids": [
+          1543,
+          1820,
+          6003,
+          7547,
+          15272,
+          15795,
+          19234,
+          20458,
+          21531,
+          21558,
+          21618,
+          29709,
+          31935,
+          36216,
+          37051,
+          37482,
+          40276,
+          42106,
+          53354,
+          54039,
+          60422,
+          63271,
+          64257,
+          66856,
+          67096,
+          67623,
+          68802
+        ],
+        "rows_refined": 27,
+        "candidate_pairs_scanned": 2001537,
+        "reference_cells": 74132,
+        "retained_degrees": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "distance_dtype": "float64",
+        "output_graph_dtype": "float64",
+        "tie_order": "raw float64 squared root distance, then reference-local cell ID",
+        "root_solver": "scipy.linalg.svd, thin SVD, lapack_driver=gesvd, original float64 expression",
+        "database_chunk": 64,
+        "planned_array_bytes": 25639904,
+        "array_memory_components": {
+          "distance_buffer_bytes": 16012512,
+          "query_root_bytes": 884736,
+          "streamed_root_and_difference_bytes": 6291456,
+          "ranking_workspace_bytes": 2372224,
+          "root_construction_array_bytes": 78976
+        },
+        "max_distance_bytes": 268435456,
+        "memory_qualification": "planned arrays only; excludes existing inputs/output graph, certificate signatures and library workspaces",
+        "zero_policy": "certified same-class roots coincide; set retained same-class weights to zero; no refill after consumer drops zeros",
+        "scope": "Only requested rows independently rescanned; finite-precision CPU reference, not universal real-arithmetic exactness or legacy tie-order agreement",
+        "reference_equivalence_classes": 74130,
+        "class_representative": "lowest reference-local cell ID",
+        "root_evaluations": 74131,
+        "certified_stored_pairs": 0,
+        "timings": {
+          "certificate_seconds": 1.1278132000006735,
+          "root_construction_seconds": 3.454430900172156,
+          "distance_seconds": 13.363026800230728,
+          "ranking_seconds": 0.12407549999625189,
+          "total_seconds": 18.22293300000456
+        }
+      },
+      "before": {
+        "compact": {
+          "support_differing_query_ids": [
+            20458,
+            21558,
+            31935,
+            37482,
+            42106,
+            67096
+          ],
+          "consumer_order_differing_query_ids": [
+            36216
+          ],
+          "consumer_membership_differing_query_ids": [
+            36216
+          ]
+        },
+        "auto": {
+          "support_differing_query_ids": [
+            20458,
+            21558,
+            31935,
+            37482,
+            42106,
+            67096
+          ],
+          "consumer_order_differing_query_ids": [
+            36216
+          ],
+          "consumer_membership_differing_query_ids": [
+            36216
+          ]
+        },
+        "released_packed_cuda": {
+          "support_differing_query_ids": [
+            1543,
+            1820,
+            6003,
+            7547,
+            15272,
+            15795,
+            20458,
+            21531,
+            21618,
+            29709,
+            37051,
+            37482,
+            40276,
+            42106,
+            53354,
+            54039,
+            60422,
+            63271,
+            64257
+          ],
+          "consumer_order_differing_query_ids": [
+            19234,
+            66856,
+            68802
+          ],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_factor64_cuda": {
+          "support_differing_query_ids": [
+            1820,
+            63271,
+            64257,
+            67623
+          ],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_factor32_cuda": {
+          "support_differing_query_ids": [
+            20458,
+            21558,
+            31935,
+            37482,
+            42106,
+            67096
+          ],
+          "consumer_order_differing_query_ids": [
+            36216
+          ],
+          "consumer_membership_differing_query_ids": [
+            36216
+          ]
+        },
+        "released_packed_sklearn_cpu": {
+          "support_differing_query_ids": [
+            1820,
+            63271,
+            64257,
+            67623
+          ],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_factor64_cpu": {
+          "support_differing_query_ids": [
+            1820,
+            63271,
+            64257,
+            67623
+          ],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        }
+      },
+      "after": {
+        "compact": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "auto": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_packed_cuda": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_factor64_cuda": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_factor32_cuda": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_packed_sklearn_cpu": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "released_factor64_cpu": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        }
+      },
+      "all_methods_exact_support_and_ordered_consumers_after": true,
+      "rows_with_retained_support_changed_by_method": {
+        "dense": 3,
+        "compact": 9,
+        "auto": 9,
+        "released_packed_cuda": 16,
+        "released_factor64_cuda": 1,
+        "released_factor32_cuda": 9,
+        "released_packed_sklearn_cpu": 1,
+        "released_factor64_cpu": 1
+      },
+      "raw_artifact_sha256": {
+        "dense": {
+          "result.json": "66256596584ecd5e0858c1b1e56593d4ff395ff45dfc00783fb1de52de8d83e0",
+          "graph.npz": "0b9fdc0e38857b7a7355bafa663356172da16b24f35d6e1387e138296ed12f1f",
+          "consumer.npy": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "compact": {
+          "result.json": "27f60e470f4fe13a8d2faab3e6eb3e9cfb7e44b8b507df9a7c9b011aebfa5d1a",
+          "graph.npz": "1c2d5f6881202325c1b0d7b9d0a962f4d3157a6e380053e84e8b86e764d6aeba",
+          "consumer.npy": "0521a64af05b9062708807f8bfdb26ab49b9a2aa1cfe3a8292aac0ae3a9345ba"
+        },
+        "auto": {
+          "result.json": "c270af7e6c28f71e61de00d8c8846528ff61a44a87c0f499e1d024d20e4e91ca",
+          "graph.npz": "1c2d5f6881202325c1b0d7b9d0a962f4d3157a6e380053e84e8b86e764d6aeba",
+          "consumer.npy": "0521a64af05b9062708807f8bfdb26ab49b9a2aa1cfe3a8292aac0ae3a9345ba"
+        },
+        "released_packed_cuda": {
+          "result.json": "8521626433c52fc20c291c19a1e46ea45ef0c13651ef424e16496210b1912d37",
+          "contract.npz": "d5772359d59a6af738d817ce5bb6bca7fd4c19dfd2a4a1a423e772230edea7d7",
+          "graph_certified.npz": "803075d6c1643a63f79ff47d0e2c2852423092cf6f296c1d5b7ac03847c70413",
+          "indices_certified.npz": "b4c50aa7eeff588e8bd3fac4ce42bc8d0eff4a306d07f73107bbe10f15376768"
+        },
+        "released_factor64_cuda": {
+          "result.json": "467649691f06fc8e483996a5e5713f221712c035d32f7a6d867965ba52d7c674",
+          "contract.npz": "d5772359d59a6af738d817ce5bb6bca7fd4c19dfd2a4a1a423e772230edea7d7",
+          "graph_certified.npz": "00e3dda7a87683aeb3380ed3b44052da1b7bd705c6027c76df1cd721c6b77c5b",
+          "indices_certified.npz": "dbc44a64b82bbc3fd6a94f96e9387cfbb5ae5bdaae09ec867ecc8a0710b8fcac"
+        },
+        "released_factor32_cuda": {
+          "result.json": "834b5754a356c1eb0021d396ec53f566ad8e8d7fd7a3b4709537c2d89224411e",
+          "contract.npz": "d5772359d59a6af738d817ce5bb6bca7fd4c19dfd2a4a1a423e772230edea7d7",
+          "graph_certified.npz": "1c2d5f6881202325c1b0d7b9d0a962f4d3157a6e380053e84e8b86e764d6aeba",
+          "indices_certified.npz": "f9bb2b21e460c48dacfafffbd2a82f21e8f20c95db9b0edddf990a20b2d677cc"
+        },
+        "released_packed_sklearn_cpu": {
+          "result.json": "2d5406d5854e94a69548e95033b7b3d486c67bff7dd69db5ea0b8abecf2c99a9",
+          "contract.npz": "d5772359d59a6af738d817ce5bb6bca7fd4c19dfd2a4a1a423e772230edea7d7",
+          "graph_certified.npz": "ed01dfde82261f54dfad064ab5097f951e9ca230bc115c992415b4a8a105c87a",
+          "indices_certified.npz": "c840803211b46ee51dfca972e7e9ed60b5a721f167adbc0ffbe366b3493e1b3b"
+        },
+        "released_factor64_cpu": {
+          "result.json": "540cb71a417574099444eb91bd50e400bcba2251bbbe49b901550b4759c47e40",
+          "contract.npz": "d5772359d59a6af738d817ce5bb6bca7fd4c19dfd2a4a1a423e772230edea7d7",
+          "graph_certified.npz": "00e3dda7a87683aeb3380ed3b44052da1b7bd705c6027c76df1cd721c6b77c5b",
+          "indices_certified.npz": "dbc44a64b82bbc3fd6a94f96e9387cfbb5ae5bdaae09ec867ecc8a0710b8fcac"
+        }
+      },
+      "outputs": {
+        "dense": {
+          "csr_exact": true,
+          "saved_graph_sha256": "3ea1a35b8f86819866a967c4716593959f28f87b7971feb3850f9579061713bc",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "compact": {
+          "csr_exact": true,
+          "saved_graph_sha256": "d307cb52a01695146beafb8674401f29e9683bfb54d8be6d431c870b552068e9",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "auto": {
+          "csr_exact": true,
+          "saved_graph_sha256": "d307cb52a01695146beafb8674401f29e9683bfb54d8be6d431c870b552068e9",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "released_packed_cuda": {
+          "csr_exact": true,
+          "saved_graph_sha256": "6388eb24bdde398eb321f075f4d79257597158042fa358f38f64ab0829123739",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "released_factor64_cuda": {
+          "csr_exact": true,
+          "saved_graph_sha256": "42135c3f348776d2d69ab1661d2a274d1b18cd019b2b3562738be88f3137a51b",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "released_factor32_cuda": {
+          "csr_exact": true,
+          "saved_graph_sha256": "d307cb52a01695146beafb8674401f29e9683bfb54d8be6d431c870b552068e9",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "released_packed_sklearn_cpu": {
+          "csr_exact": true,
+          "saved_graph_sha256": "da8573d07ffb588cf37241304455c194f626de66d5366596c2f41e871a800915",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        },
+        "released_factor64_cpu": {
+          "csr_exact": true,
+          "saved_graph_sha256": "42135c3f348776d2d69ab1661d2a274d1b18cd019b2b3562738be88f3137a51b",
+          "consumer_sha256": "c8fd8ab622c4320814e160780429b14720b4ee44e080175b59e005d097dd665b"
+        }
+      }
+    },
+    "243": {
+      "n": 74132,
+      "g": 243,
+      "refined_query_ids": [
+        7774,
+        7778,
+        7781,
+        7782,
+        15938,
+        22579,
+        42491,
+        60126,
+        68585,
+        70579
+      ],
+      "methods": [
+        "dense",
+        "compact",
+        "auto"
+      ],
+      "shared_statistics_chunk_size": 64,
+      "refinement_alpha": 1.1039975966607718e-07,
+      "released_original_statistics": {},
+      "all_candidate_pairs_checked": 741310,
+      "refinement_seconds": 86.12925330000144,
+      "refinement_awake_seconds": 86.12950060000003,
+      "timing_valid_no_detected_suspend": true,
+      "refinement": {
+        "policy": "independent_scipy_gesvd_float64_full_scan_certified_classes_v1",
+        "query_ids": [
+          7774,
+          7778,
+          7781,
+          7782,
+          15938,
+          22579,
+          42491,
+          60126,
+          68585,
+          70579
+        ],
+        "rows_refined": 10,
+        "candidate_pairs_scanned": 741310,
+        "reference_cells": 74132,
+        "retained_degrees": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "distance_dtype": "float64",
+        "output_graph_dtype": "float64",
+        "tie_order": "raw float64 squared root distance, then reference-local cell ID",
+        "root_solver": "scipy.linalg.svd, thin SVD, lapack_driver=gesvd, original float64 expression",
+        "database_chunk": 64,
+        "planned_array_bytes": 104718560,
+        "array_memory_components": {
+          "distance_buffer_bytes": 5930560,
+          "query_root_bytes": 4723920,
+          "streamed_root_and_difference_bytes": 90699264,
+          "ranking_workspace_bytes": 2372224,
+          "root_construction_array_bytes": 992592
+        },
+        "max_distance_bytes": 268435456,
+        "memory_qualification": "planned arrays only; excludes existing inputs/output graph, certificate signatures and library workspaces",
+        "zero_policy": "certified same-class roots coincide; set retained same-class weights to zero; no refill after consumer drops zeros",
+        "scope": "Only requested rows independently rescanned; finite-precision CPU reference, not universal real-arithmetic exactness or legacy tie-order agreement",
+        "reference_equivalence_classes": 74131,
+        "class_representative": "lowest reference-local cell ID",
+        "root_evaluations": 74132,
+        "certified_stored_pairs": 0,
+        "timings": {
+          "certificate_seconds": 1.6722470999957295,
+          "root_construction_seconds": 14.285496699994837,
+          "distance_seconds": 67.91552930008038,
+          "ranking_seconds": 0.045531099996878766,
+          "total_seconds": 86.12800160000188
+        }
+      },
+      "before": {
+        "compact": {
+          "support_differing_query_ids": [
+            15938,
+            22579,
+            42491,
+            60126,
+            68585,
+            70579
+          ],
+          "consumer_order_differing_query_ids": [
+            7774,
+            7778,
+            7781,
+            7782
+          ],
+          "consumer_membership_differing_query_ids": [
+            7778
+          ]
+        },
+        "auto": {
+          "support_differing_query_ids": [
+            15938,
+            22579,
+            42491,
+            60126,
+            68585,
+            70579
+          ],
+          "consumer_order_differing_query_ids": [
+            7774,
+            7778,
+            7781,
+            7782
+          ],
+          "consumer_membership_differing_query_ids": [
+            7778
+          ]
+        }
+      },
+      "after": {
+        "compact": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        },
+        "auto": {
+          "support_differing_query_ids": [],
+          "consumer_order_differing_query_ids": [],
+          "consumer_membership_differing_query_ids": []
+        }
+      },
+      "all_methods_exact_support_and_ordered_consumers_after": true,
+      "rows_with_retained_support_changed_by_method": {
+        "dense": 0,
+        "compact": 6,
+        "auto": 6
+      },
+      "raw_artifact_sha256": {
+        "dense": {
+          "result.json": "2c5a54cdced23996d43ec0047995ca0f950ebb69694f0824e49228d9fe85dc49",
+          "graph.npz": "4a5d3f7bc6f92966ae9bc165eb8733bae31458d119ad2bb6b9ee46194ac0aa87",
+          "consumer.npy": "3d450d423d2ce26b220a9a5d237d507b4fd8982fdac2443eab820e2b7019edc0"
+        },
+        "compact": {
+          "result.json": "825fa5e8d91cf36316f0a00f275aec14c7382aec80db25a1ca5752aa61947623",
+          "graph.npz": "02bc86c84326e855c3fb70e602cd346e85a3e15254ef9a7fa04570ffb9655827",
+          "consumer.npy": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad"
+        },
+        "auto": {
+          "result.json": "aad67a163e5418a0323ff0a5469d15796f6f030b3fb94be7cc3963f5eb75120d",
+          "graph.npz": "525414864e87bdeacc29fa38be5552825642ff1262d612811de0021da5af2d13",
+          "consumer.npy": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad"
+        }
+      },
+      "outputs": {
+        "dense": {
+          "csr_exact": true,
+          "saved_graph_sha256": "4ffb819de3993e3947a77d9da8a33f2f34af987813194fe8b7601458c2b4b222",
+          "consumer_sha256": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad"
+        },
+        "compact": {
+          "csr_exact": true,
+          "saved_graph_sha256": "d7fd87dc339c34083494a7cee6144434a5229322b29636c201844caf99216c2d",
+          "consumer_sha256": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad"
+        },
+        "auto": {
+          "csr_exact": true,
+          "saved_graph_sha256": "59e29253a8d4e372b13908d6ef46eedebe36d3624f92ed6ce09e5e510faf326b",
+          "consumer_sha256": "c62481df7a089c3e686522f4c23d0e5c6186a74883433bf1624ecbba6d7a34ad"
+        }
+      }
+    }
+  },
+  "limits": [
+    "Only rows with observed support or consumer disagreement across these saved methods are refined.",
+    "Unchanged graph weights retain their original float32 precision, promoted exactly to float64.",
+    "All-candidate scans certify the numerical refinement of selected rows, not mathematical top-k on unexamined rows.",
+    "The shared oracle correction is an opt-in postprocess; backend agreement afterward is not independent native-arithmetic equivalence.",
+    "Reported CPU refinement/consumer costs are additional single observations and are not substituted into earlier CUDA timing tables."
+  ],
+  "all_checks_passed": true
+}

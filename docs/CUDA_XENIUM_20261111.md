@@ -211,3 +211,15 @@ The output workspace retains attempt-specific logs, graphs, consumer arrays,
 validation details and process receipts. Existing attempts are preserved on
 resumption, including failures; a retry requires a new attempt tag/workspace.
 Published CSV/JSON summaries are separate from the historical tables.
+
+## Later agreement refinement
+
+The [precision and agreement follow-up](AGREEMENT_AND_PRECISION.md) independently
+resolves observed support and consumer differences across these saved graphs,
+including the five released replays. It rescans all reference candidates for
+37 disputed rows, uses exact covariance certificates and raw float64/ID
+ordering, and retains float64 corrected CSR weights. All corrected paths agree
+on support and actual ordered consumers. This optional CPU postprocess has
+separate measured costs; the unrefined results and CUDA timing boundaries in
+this report remain unchanged. It is not an independent all-query oracle or a
+claim of exact default-backend interchangeability.

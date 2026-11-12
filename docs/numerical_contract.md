@@ -35,7 +35,7 @@ The current compact adapter and selector require at least three source-observed 
 
 ## Stored edges and the released consumer
 
-The primary graph is directed and stores selected float32 weights, including explicit zeros. Self is excluded by cell identity, not by a zero-distance test. SciPy save/load preserves CSR entries; saving a graph does not itself implement PRISM's consumer filtering.
+The default graph builders produce directed graphs with selected float32 weights, including explicit zeros. The optional row-refinement path described below retains float64 corrected weights. Self is excluded by cell identity, not by a zero-distance test. SciPy save/load preserves CSR entries; saving a graph does not itself implement PRISM's consumer filtering.
 
 The released sparse `prepare_similarity_subset` copies the graph and removes zeros. It then filters to target-observed IDs, excludes self and nonfinite values, stably sorts by ascending distance, and returns local observed-list indices. Every query needs at least `k_top` usable candidates or the call raises `ValueError`.
 
@@ -69,3 +69,22 @@ Saved sidecars retain the group labels and policy. `StoredReference.distances` a
 The sparse consumer uses stable mergesort. For an unchanged CSR representation, tied distances preserve stored candidate order. It installs no independent cell-ID tie rule for arbitrary unsorted CSR. Torch top-k, sklearn graph lookup, and spatial-neighbor lookup also have no project-wide lexicographic tie guarantee. Backend, chunking, precision or library changes can affect a cutoff or order.
 
 Numerical graph compatibility and exact downstream compatibility are different checks. The frozen equivalent-output gate requires the same actual **ordered** consumer selections against a same-device released baseline, along with input, root/pair/graph and persistence checks. CPU uses packed sklearn where measured; CUDA uses packed Torch. The checks do not assert cross-device identity. Distance-equivalent substitutions may pass numerical checks while still failing the strict consumer gate. Whole Xenium and some scaling configurations retain such failures in the [results](results.md).
+
+## Optional independent row refinement
+
+`covet_compact.refinement.refine_neighbor_rows` uses original prepared float64
+expression and frozen reference statistics to reconstruct independent SciPy
+thin-SVD roots and rescan every candidate for requested rows. Exact certified
+covariance classes use their lowest-ID representative for both zero and
+positive equal-distance decisions. Candidates are ordered by raw float64
+squared distance, then reference-local ID, with the original stored degree.
+No tolerance buckets or distance jitter are used. Corrected weights remain
+float64; untouched numeric values and CSR entry order are preserved.
+
+This is an explicit CPU postprocess with added work and a planned-array memory
+guard. It leaves the default builders and historical receipts intact. The
+released sparse consumer still drops zero edges, with no refill. Agreement
+after applying one shared oracle correction does not independently prove the
+original backends' floating-point arithmetic equivalent. Full-candidate scans
+cover selected rows; unrequested rows retain their original numerical behavior.
+See [the precision/refinement guide](AGREEMENT_AND_PRECISION.md).
