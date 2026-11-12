@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python",
+    "scripts/analyze_outputs.py",
+    "--config-id",
+    "xn0512_g128_k06"
+  ],
+  "tag": "audit_initial_xn0512",
+  "exit_code": 0,
+  "process_wall_seconds": 11.758676100056618,
+  "peak_rss_bytes": 768077824,
+  "peak_private_bytes": 1354608640,
+  "peak_windows_pagefile_commit_bytes": 1354670080,
+  "gpu_device_used_before_bytes": 935682048,
+  "gpu_device_peak_used_bytes": 935682048,
+  "gpu_memory_attribution": "NVML whole device incl context and other graphics; per-process WDDM metric unavailable. PyTorch allocated/reserved reported by worker.",
+  "cap_reason": null,
+  "poll_seconds": 0.02,
+  "log": "original-project/validation_scaling_2026-10-05/logs/audit_initial_xn0512.log",
+  "cache": "warm/unspecified OS cache; fresh process",
+  "idle_sleep_prevention_request_succeeded": true,
+  "system_awake_elapsed_seconds": 11.754354700038675,
+  "estimated_system_suspend_seconds": 0.004321400017943233,
+  "timing_valid_no_detected_suspend": true
+}

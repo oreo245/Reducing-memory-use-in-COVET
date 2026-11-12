@@ -1,0 +1,31 @@
+{
+  "command": [
+    "python",
+    "scripts/benchmark_worker.py",
+    "--config-id",
+    "second_merfish_g254",
+    "--family",
+    "factor32",
+    "--device",
+    "cuda",
+    "--repeat",
+    "0"
+  ],
+  "tag": "second_merfish_g254__factor32__cuda__r0",
+  "exit_code": 0,
+  "process_wall_seconds": 7.665734000038356,
+  "peak_rss_bytes": 1463169024,
+  "peak_private_bytes": 2527629312,
+  "peak_windows_pagefile_commit_bytes": 2528821248,
+  "gpu_device_used_before_bytes": 787030016,
+  "gpu_device_peak_used_bytes": 1113239552,
+  "gpu_memory_attribution": "NVML whole device incl context and other graphics; per-process WDDM metric unavailable. PyTorch allocated/reserved reported by worker.",
+  "cap_reason": null,
+  "poll_seconds": 0.02,
+  "log": "original-project/validation_scaling_2026-10-05/logs/second_merfish_g254__factor32__cuda__r0.log",
+  "cache": "warm/unspecified OS cache; fresh process",
+  "idle_sleep_prevention_request_succeeded": true,
+  "system_awake_elapsed_seconds": 7.666319100011606,
+  "estimated_system_suspend_seconds": 0,
+  "timing_valid_no_detected_suspend": true
+}

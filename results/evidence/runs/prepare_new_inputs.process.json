@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python",
+    "scripts/prepare_new_inputs.py"
+  ],
+  "tag": "prepare_new_inputs",
+  "exit_code": 0,
+  "process_wall_seconds": 3.6867207000032067,
+  "peak_rss_bytes": 237277184,
+  "peak_private_bytes": 238825472,
+  "peak_windows_pagefile_commit_bytes": 238870528,
+  "gpu_device_used_before_bytes": 938295296,
+  "gpu_device_peak_used_bytes": 938295296,
+  "gpu_memory_attribution": "NVML whole device incl context and other graphics; per-process WDDM metric unavailable. PyTorch allocated/reserved reported by worker.",
+  "cap_reason": null,
+  "poll_seconds": 0.02,
+  "log": "original-project/validation_scaling_2026-10-05/logs/prepare_new_inputs.log",
+  "cache": "warm/unspecified OS cache; fresh process",
+  "idle_sleep_prevention_request_succeeded": true,
+  "system_awake_elapsed_seconds": 3.6843194999964908,
+  "estimated_system_suspend_seconds": 0.0024012000067159534,
+  "timing_valid_no_detected_suspend": true
+}

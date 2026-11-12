@@ -1,10 +1,3 @@
-"""Independently join published historical tables to preserved raw receipts.
-
-This standard-library audit checks recorded evidence, not numerical arrays or
-the scientific oracle itself. Supply the original external October workspace;
-the repository intentionally does not distribute its molecular data/graphs.
-"""
-
 from __future__ import annotations
 
 import argparse

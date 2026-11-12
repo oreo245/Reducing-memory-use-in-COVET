@@ -1,0 +1,31 @@
+{
+  "command": [
+    "python",
+    "scripts/benchmark_worker.py",
+    "--config-id",
+    "xn8192_g128_k06",
+    "--family",
+    "factor64",
+    "--device",
+    "cuda",
+    "--repeat",
+    "0"
+  ],
+  "tag": "xn8192_g128_k06__factor64__cuda__r0",
+  "exit_code": 0,
+  "process_wall_seconds": 9.440911300014704,
+  "peak_rss_bytes": 1461207040,
+  "peak_private_bytes": 2489974784,
+  "peak_windows_pagefile_commit_bytes": 2499596288,
+  "gpu_device_used_before_bytes": 801775616,
+  "gpu_device_peak_used_bytes": 1144762368,
+  "gpu_memory_attribution": "NVML whole device incl context and other graphics; per-process WDDM metric unavailable. PyTorch allocated/reserved reported by worker.",
+  "cap_reason": null,
+  "poll_seconds": 0.02,
+  "log": "original-project/validation_scaling_2026-10-05/logs/xn8192_g128_k06__factor64__cuda__r0.log",
+  "cache": "warm/unspecified OS cache; fresh process",
+  "idle_sleep_prevention_request_succeeded": true,
+  "system_awake_elapsed_seconds": 9.440896400017664,
+  "estimated_system_suspend_seconds": 1.4899997040629387e-05,
+  "timing_valid_no_detected_suspend": true
+}

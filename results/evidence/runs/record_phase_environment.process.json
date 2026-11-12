@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python",
+    "scripts/record_phase_environment.py"
+  ],
+  "tag": "record_phase_environment",
+  "exit_code": 0,
+  "process_wall_seconds": 7.865137099986896,
+  "peak_rss_bytes": 472440832,
+  "peak_private_bytes": 936628224,
+  "peak_windows_pagefile_commit_bytes": 937357312,
+  "gpu_device_used_before_bytes": 925179904,
+  "gpu_device_peak_used_bytes": 925179904,
+  "gpu_memory_attribution": "NVML whole device incl context and other graphics; per-process WDDM metric unavailable. PyTorch allocated/reserved reported by worker.",
+  "cap_reason": null,
+  "poll_seconds": 0.02,
+  "log": "original-project/validation_scaling_2026-10-05/logs/record_phase_environment.log",
+  "cache": "warm/unspecified OS cache; fresh process",
+  "idle_sleep_prevention_request_succeeded": true,
+  "system_awake_elapsed_seconds": 7.862755400012247,
+  "estimated_system_suspend_seconds": 0.0023816999746486545,
+  "timing_valid_no_detected_suspend": true
+}

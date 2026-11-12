@@ -1,0 +1,31 @@
+{
+  "command": [
+    "python",
+    "scripts/benchmark_worker.py",
+    "--config-id",
+    "xn2048_g064_k06",
+    "--family",
+    "factor32",
+    "--device",
+    "cpu",
+    "--repeat",
+    "0"
+  ],
+  "tag": "xn2048_g064_k06__factor32__cpu__r0",
+  "exit_code": 0,
+  "process_wall_seconds": 6.102775700041093,
+  "peak_rss_bytes": 645070848,
+  "peak_private_bytes": 1238077440,
+  "peak_windows_pagefile_commit_bytes": 1243656192,
+  "gpu_device_used_before_bytes": 801775616,
+  "gpu_device_peak_used_bytes": 801775616,
+  "gpu_memory_attribution": "NVML whole device incl context and other graphics; per-process WDDM metric unavailable. PyTorch allocated/reserved reported by worker.",
+  "cap_reason": null,
+  "poll_seconds": 0.02,
+  "log": "original-project/validation_scaling_2026-10-05/logs/xn2048_g064_k06__factor32__cpu__r0.log",
+  "cache": "warm/unspecified OS cache; fresh process",
+  "idle_sleep_prevention_request_succeeded": true,
+  "system_awake_elapsed_seconds": 6.1026842999854125,
+  "estimated_system_suspend_seconds": 9.140005568042397e-05,
+  "timing_valid_no_detected_suspend": true
+}

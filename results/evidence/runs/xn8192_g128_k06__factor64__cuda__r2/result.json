@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "config_id": "xn8192_g128_k06",
+  "config": {
+    "id": "xn8192_g128_k06",
+    "suite": "scaling",
+    "fixture_path": "data/xenium_scaling",
+    "row_indices": "settings/selections/xenium_rows_n8192.npy",
+    "gene_indices": "settings/selections/xenium_genes_g128.npy",
+    "n": 8192,
+    "g": 128,
+    "k": 6,
+    "root_ids": "settings/selections/xn8192_g128_k06_root_ids.npy",
+    "pairs": "settings/selections/xn8192_g128_k06_pairs.npy",
+    "observed_ids": "settings/selections/xn8192_g128_k06_observed_ids.npy",
+    "selected_identities": "settings/selections/xn8192_g128_k06_identities.npz",
+    "k_env": 30,
+    "k_top": 5,
+    "root_count": 34,
+    "pair_count": 2048,
+    "observed_count": 7377,
+    "source_cell_ids_sha256": {
+      "shape": [
+        8192
+      ],
+      "dtype": "<U5",
+      "sha256_contiguous_bytes": "d58e04b851c04458e08e06b163cde6a0d091feba2a9650a745b198d4e1466e22"
+    },
+    "gene_ids_sha256": {
+      "shape": [
+        128
+      ],
+      "dtype": "<U8",
+      "sha256_contiguous_bytes": "898c738e5303e93d59d3ec11d59dc74367ca7c88f2aa093a774d246acaad4723"
+    },
+    "scope": "scaling subset",
+    "gene_selection": "source-order prefix; not fitted HVGs",
+    "allocation_lower_bounds_bytes": {
+      "covariance_float64": 1073741824,
+      "root_float32": 536870912,
+      "packed_float32": 270532608,
+      "factor_float64": 50331648,
+      "factor_float32": 25165824
+    },
+    "selection_files": {
+      "row_indices": {
+        "bytes": 65664,
+        "sha256": "a43d57990eab4a7fe7eb766be01cc1145d8c94c11462e5c9503eba8fd707503f"
+      },
+      "gene_indices": {
+        "bytes": 1152,
+        "sha256": "384b73789fda94f946b5b2e1d02a26d749024460bccef47e00a20042b00aee1d"
+      },
+      "root_ids": {
+        "bytes": 400,
+        "sha256": "c44efff38f5c3763128b3116e75f4fab71f612234cbb7fb630757c8a765e85da"
+      },
+      "pairs": {
+        "bytes": 32896,
+        "sha256": "82e9020669e23cbcae2f3365459f4c178a2df2301f7a1c1c9e462810df3ace9c"
+      },
+      "observed_ids": {
+        "bytes": 59144,
+        "sha256": "c59ccd89110a112f19c2a239f2a29f594d5cceb24caa1ed49370573a26afa70b"
+      },
+      "selected_identities": {
+        "bytes": 35228,
+        "sha256": "68c3f21df198a7ab26c3f1d45f42cc1b1e1478e69823ac14463c367536d7cc56"
+      }
+    }
+  },
+  "family": "factor64",
+  "device": "cuda",
+  "repeat": 2,
+  "attempt": 0,
+  "suite": "scaling",
+  "n": 8192,
+  "g": 128,
+  "k_spatial": 6,
+  "k_env": 30,
+  "k_top": 5,
+  "policy": "certified_identical_centered_outer_terms_v1",
+  "precision": {
+    "input_dtype": "float64",
+    "construction_dtype": "float64",
+    "representation_dtype": "float64",
+    "search_dtype": "float64",
+    "graph_storage_dtype": "float32",
+    "comparison_class": "native_task_different_search_precision",
+    "qualification": "Compact cancellation fallback can accumulate in float64; stored graph dtype alone is not matched precision."
+  },
+  "stages": {
+    "imports_and_module_load_seconds": 3.499213300063275,
+    "cuda_initialization_seconds": 0.10130490001756698,
+    "input_selection_and_log_layer_seconds": 0.039978699991479516,
+    "representation_construction_seconds": 0.15117880003526807,
+    "graph_search_remap_metadata_seconds": 3.6181787999812514,
+    "equality_rule_seconds": 0.20063410000875592,
+    "released_consumer_and_target_indexing_seconds": 0.06152510002721101,
+    "primary_graph_metadata_serialization_seconds": 0.08045490004587919,
+    "cleanup_seconds": 0.0801065000705421
+  },
+  "diagnostics": {
+    "original_consumer_and_serialization_seconds": 0.1257206000154838,
+    "contract_root_pair_and_reload_checks_seconds": 0.08508039999287575,
+    "optional_factor_sidecar_seconds": 3.700028173625469e-06
+  },
+  "nested_stage_seconds": {
+    "construction::_select_covet_expression": 0.00332180003169924,
+    "construction::batch_knn": 0.03528329997789115,
+    "graph::_remap_subset_graph_to_original": 0.0020631999941542745,
+    "graph::_save_aot_neighbor_index_matrix": 0.021412299945950508,
+    "equality_rule::_select_covet_expression": 0.0029371000127866864,
+    "equality_rule::batch_knn": 0.019396399962715805,
+    "equality_rule::_remap_subset_graph_to_original": 0.0024387999437749386,
+    "equality_rule::_save_aot_neighbor_index_matrix": 0.02116599993314594
+  },
+  "arrays": {
+    "factor_bytes": 50331648,
+    "mean_bytes": 1024,
+    "stable_pair_evaluations": 0,
+    "largest_cross_product_elements": 1179648,
+    "factor_device_bytes": 50331648,
+    "search_dtype": "torch.float64",
+    "query_chunk": 8,
+    "database_chunk": 4096,
+    "search": "exhaustive, no sketches or ANN",
+    "zero_groups_bytes": 65536,
+    "unique_live_ref_and_representation_numpy_bytes_after_graph": 50463744
+  },
+  "consumer_errors": {
+    "original": null,
+    "certified": null
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "threads": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "historical-site-packages/numpy.libs/libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libiomp",
+      "filepath": "historical-site-packages/torch/lib/libiomp5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "historical-site-packages/torch/lib/libiompstubs5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "vcomp",
+      "filepath": "historical-site-packages/sklearn/.libs/vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "historical-site-packages/scipy.libs/libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "torch_threads": 4,
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "cache": "warm/unspecified OS cache; fresh process",
+  "primary_output_requirement": "shared-rule graph and explicit neighbor/consumer metadata",
+  "timing_note": "Primary exclusive stages exclude separately timed original-policy and validation/sidecar diagnostics. Nested function durations are not additive to enclosing stages.",
+  "source_paths": {
+    "released_prism_prior": "original-project/validation_scaling_2026-10-05/sources/prism/PRISM/prior.py",
+    "prism_compact_adapter": "original-project/validation_scaling_2026-10-05/src/prism_compact_adapter.py",
+    "prism_zero_contract": "original-project/validation_scaling_2026-10-05/src/prism_zero_contract.py",
+    "covet_compact.core": "original-project/validation_scaling_2026-10-05/src/covet_compact/core.py"
+  },
+  "cuda_allocator_cap_bytes": 10737418240,
+  "compact_construction_substages": {
+    "reference_gene_selection_seconds": 0.007047199993394315,
+    "spatial_neighbors_seconds": 0.03531710000243038,
+    "shared_statistics_seconds": 0.026216199970804155,
+    "factor_construction_seconds": 0.08218779996968806
+  },
+  "compact_graph_substages": {
+    "exhaustive_search_seconds": 3.589436300098896,
+    "graph_remap_metadata_seconds": 0.028643199941143394
+  },
+  "zero_contract": {
+    "zero_policy": "certified_identical_centered_outer_terms_v1",
+    "certified_stored_pairs": 0,
+    "positive_weights_changed_to_exact_zero": 0,
+    "reference_equivalence_classes": 8192
+  },
+  "cuda_primary": {
+    "peak_allocated_bytes": 94273024,
+    "peak_reserved_bytes": 98566144
+  },
+  "graph": {
+    "shape": [
+      8192,
+      8192
+    ],
+    "nnz": 245760,
+    "original_zero_weights": 0,
+    "certified_zero_weights": 0,
+    "consumer_shape": [
+      8192,
+      5
+    ],
+    "consumer_feature_checksum": 240241.56202123867
+  },
+  "primary_saved_artifact_bytes": 4488720,
+  "primary_saved_graph_bytes": 1081688,
+  "pair_check_description": "Existing model.distances with its default accumulation on saved-precision factors; graph search precision recorded separately.",
+  "save_load": {
+    "indptr": true,
+    "indices": true,
+    "data": true,
+    "consumer_identical": true
+  },
+  "sidecar": {
+    "saved": false,
+    "included_in_primary_graph_timing": false
+  },
+  "cuda_full_worker": {
+    "peak_allocated_bytes": 94273024,
+    "peak_reserved_bytes": 98566144
+  },
+  "status": "complete",
+  "complete_worker_seconds_before_report": 8.044170100009069,
+  "diagnostic_extras_seconds": 0.21080470003653318,
+  "remaining_worker_overhead_seconds": 0.0007902997313067317,
+  "complete_primary_seconds": 7.833365399972536,
+  "compute_primary_seconds": 4.232847199891694,
+  "host_memory_measurement_scope": "Guarded process peaks include diagnostic originals and bounded validation/sidecar work; not a separately isolated primary-only peak."
+}

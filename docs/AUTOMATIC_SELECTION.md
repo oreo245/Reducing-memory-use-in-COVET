@@ -13,8 +13,8 @@ from covet_compact.selection import compute_selected_graph
 adata, reference, model, info = compute_selected_graph(
     adata,
     load_prior(),
-    mode="auto",                 # or "compact" / "dense"
-    device="cuda",               # fails explicitly if CUDA is unavailable
+    mode="auto",                 
+    device="cuda",               
     dtype="float32",             # representation and search precision
     k_spatial=6,
     covet_gene_num=64,
