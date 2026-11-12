@@ -19,6 +19,7 @@ import torch
 from sklearn.neighbors import kneighbors_graph
 
 from .core import CompactCovet, compact_factors, global_statistics, pair_distances
+from .prism import resolve_covet_batch_key
 from prism_zero_contract import POLICY, apply_certified_zero_contract, certified_groups
 
 
@@ -408,7 +409,9 @@ def compute_selected_graph(adata, prior, *, mode="auto", device="cpu", dtype="fl
     Float64 construction and explicit representation/search dtype apply to
     both backends. Graph storage is float32. Certified zero amendment follows
     candidate retention, matching the existing project policy. No CUDA→CPU
-    fallback occurs when CUDA is explicitly requested.
+    fallback occurs when CUDA is explicitly requested. At least three
+    observed reference cells are required, spatial k is capped at their
+    count minus one, and batches need more than k cells to exclude self.
     """
     started = time.perf_counter()
     dtype = _validate_dtype(dtype)
@@ -433,7 +436,7 @@ def compute_selected_graph(adata, prior, *, mode="auto", device="cpu", dtype="fl
     k = min(int(k_spatial), ref.n_obs - 1)
     if k < 2:
         raise ValueError("k_spatial must be at least 2")
-    batch = prior._resolve_batch_key_for_covet(ref, batch_key, k, fallback_to_global_if_small_batch)
+    batch = resolve_covet_batch_key(prior, ref, batch_key, k, fallback_to_global_if_small_batch)
     X, genes = prior._select_covet_expression(
         ref, g=ref.n_vars if covet_gene_num is None else int(covet_gene_num),
         use_obsm=use_obsm, use_layer=use_layer, verbose=False)

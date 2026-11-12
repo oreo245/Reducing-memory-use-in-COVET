@@ -67,6 +67,15 @@ Detailed seed, feature, and graph evidence is stored in [`results/prism_workflow
 
 Both figures are also available as [comparison PDF](../results/prism_workflow_20261111/comparison.pdf) and [spatial CD3E PDF](../results/prism_workflow_20261111/heldout_CD3E.pdf), with TrueType fonts, alongside PNG and SVG versions.
 
+The later [independent CPU replay](../verification/integrity_review_20261111/prism_independent_audit.json)
+loads all 13 actual checkpoints and reproduces their saved CUDA predictions
+at `rtol=1e-4, atol=1e-5` (maximum absolute difference `1.7643e-5`). It also
+recomputes every reported held-out/per-protein metric, observed-only baseline,
+domain assignment and summary statistic, and checks original data, masks and
+donor selection. The [portable auditor](../scripts/audit_prism_integrity.py)
+requires the external data/checkpoint archive. This is inference replay, with
+explicit CPU/CUDA and PCA tolerances; no models were retrained for the review.
+
 ## Reproduction
 
 Download the official data and unchanged pinned model outside the source checkout:

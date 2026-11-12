@@ -60,7 +60,7 @@ already on the intended scale. When selecting a gene subset, an existing
 genes when exact panel identity matters.
 
 The Python equivalent is `compute_covet_compact`; see the
-[main README](../README.md#real-data-and-python-api) and
+[main README](../README.md#quick-start) and
 [numerical contract](../docs/numerical_contract.md) for the separate index
 conventions of the model, adapter and saved reference.
 

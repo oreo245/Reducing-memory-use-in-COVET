@@ -7,6 +7,32 @@ import sys
 from types import ModuleType
 
 
+def resolve_covet_batch_key(prior, reference, batch_key, k_spatial,
+                            fallback_to_global=True):
+    """Resolve spatial batches, including the non-self kNN boundary.
+
+    The pinned resolver handles batches smaller than k but accepts exactly
+    k cells, which cannot supply k non-self neighbors. Preserve its existing
+    behavior and apply the same fallback/refusal at that boundary too.
+    """
+    resolved = prior._resolve_batch_key_for_covet(
+        reference, batch_key, k_spatial, fallback_to_global
+    )
+    if resolved != -1:
+        minimum = int(reference.obs[resolved].value_counts().min())
+        if minimum <= k_spatial:
+            message = (
+                f"Each spatial batch needs more than k_spatial={k_spatial} cells "
+                f"to exclude self; minimum batch size is {minimum}."
+            )
+            if not fallback_to_global:
+                raise ValueError(message)
+            print(f"[COVET] {message}")
+            print("[COVET] Falling back to global spatial kNN: batch_key = -1.")
+            return -1
+    return resolved
+
+
 @lru_cache(maxsize=1)
 def load_prior() -> ModuleType:
     """Return the pinned, unchanged prior.py bundled in this installation.

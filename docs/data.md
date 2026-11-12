@@ -21,7 +21,7 @@ These original extraction hashes are not interchangeable with the later common-m
 
 The extracted expression has shape `(74132,243)`, dtype float32, and finite nonnegative integer-valued entries. The source has `cell_type` and `cluster`, but no identified section/specimen field or coordinate-unit annotation. Its one-scope batch label is a computational placeholder. Do not label the complete object a verified tissue section or infer spatial units.
 
-Scaling uses nested deterministic source-row subsets and source-order gene prefixes. The complete-object comparison retains all cells with G64; it does not validate the full G243 panel. The source HVG mask remains provenance metadata, not the gene-selection rule for these experiments.
+Scaling uses nested deterministic source-row subsets and source-order gene prefixes. The original complete-object comparison retains all cells with G64. The [November CUDA experiment](CUDA_XENIUM_20261111.md) additionally completes the G243 panel using a bounded dense comparator, with sampled numerical validation and remaining consumer differences. It does not execute the resource-excluded original G243 allocator. The source HVG mask remains provenance metadata, not the gene-selection rule for these experiments.
 
 ## MERFISH
 

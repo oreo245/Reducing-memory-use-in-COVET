@@ -75,8 +75,8 @@ diagnostics. These scope limits are defined in
 ## Fresh November validation
 
 - **Fresh installed CUDA runtime completed.** A separate Windows environment
-  uses PyTorch 2.7.1/CUDA 12.8 on an RTX 5080 Laptop GPU. The finalized regular
-  wheel passes **35 installed-package tests**, including 13 selector tests,
+  uses PyTorch 2.7.1/CUDA 12.8 on an RTX 5080 Laptop GPU. The regular wheel used
+  for the November experiments passed **35 installed-package tests**, including 13 selector tests,
   three actual CUDA selector cases and the archived MERFISH replay. Independent
   factor/root checks, a CPU/CUDA synthetic graph comparison, and PyG/scatter/
   sparse forward/backward checks pass. See the [installation report](FRESH_CUDA_20261111.md)
@@ -160,6 +160,24 @@ requires 35,019,363,744 bytes, fits the historical memory guard. New selector
 timings measure graph selection/construction/search plus the actual consumer,
 including automatic pilots. They are not directly interchangeable with the
 historical subtraction-based adjusted process times.
+
+## Independent correctness review
+
+The later [independent review](REPOSITORY_REVIEW.md) reconciles the original
+201 workers and 54 summaries against raw receipts, recomputes new selector
+graph/consumer differences and replays all 13 PRISM checkpoints on CPU.
+No fabricated benchmark or training measurements were found in the checked
+records. It also fixes three API issues outside the measured input sizes:
+non-self spatial-neighbor bounds on small references, the exactly-k-cells
+batch fallback, and unsupported integer storage. The corrected regular wheel
+passes **51 tests**, including 16 new regressions; earlier 35-test receipts
+continue to identify their original code snapshot.
+
+Two proposal bibliography details need correction: COVET appears in
+**Nature Biotechnology**, and the PRISM preprint was posted on **5 February
+2026**. The cited works are real. [Sources](sources.md) and the
+[primary-reference receipt](../verification/integrity_review_20261111/source_reference_audit.json)
+record the corrected references. The supplied PDF itself has not been altered.
 
 ## Remaining boundaries
 

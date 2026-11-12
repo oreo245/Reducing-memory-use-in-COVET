@@ -1,6 +1,6 @@
 # Reproducing the experiments
 
-The packaged tables are historical results. The commands below reproduce their declared benchmark scope in a new workspace. For one complete real-data CPU example, use [REAL_DATA_REPRODUCTION.md](REAL_DATA_REPRODUCTION.md), which records the acquisition, preparation and reference comparison. The pre-upload review did not rerun the scaling grid.
+The original tables are historical results. The commands below reproduce their declared benchmark scope in a new workspace. For one complete real-data CPU example, use [REAL_DATA_REPRODUCTION.md](REAL_DATA_REPRODUCTION.md), which records the acquisition, preparation and reference comparison. The November work adds separate [CUDA/Xenium](CUDA_XENIUM_20261111.md) and [full PRISM](FULL_PRISM_20261111.md) experiments; it does not rerun or replace the original scaling grid.
 
 For the November extension, follow the [fresh CUDA installation](FRESH_CUDA_20261111.md),
 then the [selector/complete Xenium guide](CUDA_XENIUM_20261111.md) or

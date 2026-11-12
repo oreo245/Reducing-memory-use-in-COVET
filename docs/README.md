@@ -1,29 +1,31 @@
 # Documentation
 
-Start with the [main README](../README.md) for installation, a small runnable
-example, and a summary of the results.
+Start with the [README](../README.md) for installation and a runnable example.
 
-| Guide | What it covers |
+## Using Compact COVET
+
+| Guide | Contents |
 |:--|:--|
-| [Fresh CUDA environment](FRESH_CUDA_20261111.md) | Installed runtime, dependency freeze, CUDA arithmetic, examples and 35 tests. |
-| [Automatic selection](AUTOMATIC_SELECTION.md) | Memory guards, bounded timing pilots and compact/dense API. |
-| [Full PRISM workflow](FULL_PRISM_20261111.md) | Genuine paired-data training, held-out imputation and embedding evaluation. |
-| [Fresh Xenium comparisons](CUDA_XENIUM_20261111.md) | Complete panels, CPU retry, backend choices and measurement boundaries. |
-| [Proposal audit](PROPOSAL_AUDIT.md) | Each proposed aim, supporting evidence, and remaining limits. |
-| [Methods](methods.md) | Compact roots, distance calculation, storage and search complexity. |
-| [Numerical contract](numerical_contract.md) | Precision, zero handling, tie behavior and index spaces. |
-| [Examples](../examples/README.md) | Synthetic workflow, saved references and the AnnData CLI. |
-| [Complete MERFISH reproduction](REAL_DATA_REPRODUCTION.md) | Fresh-data check for all 2,378 cells of `mouse1_slice1`. |
-| [Results](results.md) | Qualified gains, slower regimes and interpretation limits. |
-| [Second-input validation](second_input_validation.md) | Complete MERFISH and whole-Xenium checks. |
-| [Result data dictionary](result_data_dictionary.md) | CSV columns, measurement boundaries and qualification rules. |
-| [Data](data.md) | Sources, checksums, selection and preparation. |
-| [Reproduction](reproduction.md) | Workspace setup, workers and analysis commands. |
-| [Environment](environment.md) | Historical software, hardware and resource measurements. |
-| [Third-party sources](third_party.md) | Source versions, licensing and data credit. |
-| [Current repository review](REPOSITORY_REVIEW.md) | Presentation changes and checks of this checkout. |
-| [Historical verification](../verification/README.md) | Preserved packaging and real-data verification receipts. |
-| [Archived protocols](evidence/README.md) | Original experiment plans and amendments. |
+| [Examples](../examples/README.md) | Synthetic workflow, saved references and AnnData CLI. |
+| [CUDA setup](FRESH_CUDA_20261111.md) | Fresh environment, PyG dependencies and GPU checks. |
+| [Automatic selection](AUTOMATIC_SELECTION.md) | Fixed compact/dense modes, pilots and memory estimates. |
+| [Methods](methods.md) | Compact roots, distances, storage and search complexity. |
+| [Numerical contract](numerical_contract.md) | Precision, zeros, ties and index conventions. |
 
-The historical tables and receipts describe their recorded executions. The
-current repository review identifies checks rerun for the presentation update.
+## Experiments
+
+| Report | Contents |
+|:--|:--|
+| [Full PRISM workflow](FULL_PRISM_20261111.md) | Paired-data training, held-out proteins and embedding evaluation. |
+| [CUDA Xenium comparisons](CUDA_XENIUM_20261111.md) | Complete panels, crossover trials and released-path replays. |
+| [Complete MERFISH reproduction](REAL_DATA_REPRODUCTION.md) | Fresh-source CPU check of all 2,378 cells in `mouse1_slice1`. |
+| [Original scaling results](results.md) | Qualified gains, slower regimes and measurement limits. |
+| [Second-input validation](second_input_validation.md) | Historical complete MERFISH and whole-Xenium checks. |
+| [Proposal assessment](PROPOSAL_AUDIT.md) | Coverage of each aim and remaining scientific boundaries. |
+
+## Reproducing and checking the work
+
+- [Data](data.md), [sources](sources.md) and [environment](environment.md).
+- [Reproduction commands](reproduction.md) and [result data dictionary](result_data_dictionary.md).
+- [Current independent review](REPOSITORY_REVIEW.md) and [verification records](../verification/README.md).
+- [Archived protocols](evidence/README.md) for the original study.

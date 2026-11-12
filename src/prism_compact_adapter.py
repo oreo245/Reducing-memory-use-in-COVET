@@ -16,6 +16,7 @@ from covet_compact.core import (
     global_statistics,
     pair_distances,
 )
+from covet_compact.prism import resolve_covet_batch_key
 
 
 def compute_compact_covet(
@@ -40,15 +41,20 @@ def compute_compact_covet(
     Prepared expression must be float64; this call applies no transform.
     All selected reference cells determine the global mean and shared
     ridge, with divisor k - 1. Factor storage dtype is explicit.
+    At least three observed reference cells are required; k is capped at
+    their count minus one, and batches need more than k cells to exclude self.
 
     Return (adata, reference, model, info). info holds original cell IDs;
     spatial_neighbors uses reference-local IDs. Missing cells do not
     enter reference statistics."""
     start = time.perf_counter()
+    dtype = np.dtype(dtype)
+    if dtype not in (np.dtype("float32"), np.dtype("float64")):
+        raise ValueError("Factor storage dtype must be float32 or float64")
     missing, observed = prior._get_missing_indices(adata, missing_key, observed_label)
     has_missing = len(missing) > 0
-    if len(observed) < 2:
-        raise ValueError("At least 2 non-missing reference cells required")
+    if len(observed) < 3:
+        raise ValueError("At least 3 non-missing reference cells required")
     if has_missing:
         ref = adata[observed, :].copy()
         ids = observed.copy()
@@ -56,11 +62,11 @@ def compute_compact_covet(
         ref = adata.copy() if copy_when_complete else adata
         ids = np.arange(adata.n_obs, dtype=np.int64)
     ref.obs["original_index"] = ids.astype(np.int64)
-    k = min(int(k_spatial), ref.n_obs)
+    k = min(int(k_spatial), ref.n_obs - 1)
     if k < 2:
         raise ValueError("k must be at least 2 for the k-1 divisor")
-    batch = prior._resolve_batch_key_for_covet(
-        ref, batch_key, k, fallback_to_global_if_small_batch
+    batch = resolve_covet_batch_key(
+        prior, ref, batch_key, k, fallback_to_global_if_small_batch
     )
     X, genes = prior._select_covet_expression(
         ref,

@@ -9,7 +9,7 @@ C_i = sum(z_r z_r.T for r in neighbors_i) / (k - 1) + alpha I
 alpha = 1e-5 * mean(all entries of all unregularized C_i)
 ```
 
-The ridge includes off-diagonal entries. It is not the mean diagonal or a separate ridge per cell. The mean and ridge are calculated from the same selected reference used by the dense comparator, before processing output chunks. Neighborhoods and batch fallback follow the pinned PRISM selection rules.
+The ridge includes off-diagonal entries. It is not the mean diagonal or a separate ridge per cell. The mean and ridge are calculated from the same selected reference used by the dense comparator, before processing output chunks. Neighborhoods and batch fallback follow the pinned PRISM selection rules, with the current adapter correcting the boundary where a batch has exactly k cells: it needs k+1 cells to provide k non-self neighbors. The bundled prior and historical experiment records retain their original behavior.
 
 Write the centered, scaled neighborhood as `A_i`, with shape `(k, G)`. The code constructs `B_i`, with shape `(G, min(k, G))`, such that
 
@@ -26,6 +26,6 @@ The PRISM adapter searches every candidate. It processes query and database chun
 
 The adapter returns the reference AnnData object, the model, and explicit cell/gene/neighborhood mappings. It leaves dense covariance and root arrays out of the primary compact path. `model.roots(indices)` and `model.covariances(indices)` reconstruct requested reference-local rows. Saved-factor access uses original input IDs through `StoredReference`; see the [index conventions](numerical_contract.md#index-spaces).
 
-The experiment workers prepare `log1p(float64(X))` once, with no count normalization or HVG refit. This is an experiment choice, not an automatic transform in the PRISM adapter. An existing supplied HVG mask can override a requested gene count in PRISM, so the workers slice the frozen gene panel first and then request all its genes. New callers should prepare the intended float64 expression layer explicitly.
+The MERFISH/Xenium graph workers prepare `log1p(float64(X))` once, with no count normalization or HVG refit. This is an experiment choice, not an automatic transform in the PRISM adapter. An existing supplied HVG mask can override a requested gene count in PRISM, so the workers slice the frozen gene panel first and then request all its genes. New callers should prepare the intended float64 expression layer explicitly. Paired S1 training uses its separately documented released HVG/normalization procedure.
 
-The tested workflow ends at released sparse neighbor selection. PRISM training and biological accuracy are outside this check. Other callers may still need dense outputs. See the [results](results.md), [input preparation](data.md), and [numerical contract](numerical_contract.md).
+The original graph study ends at released sparse neighbor selection. The later [paired S1 workflow](FULL_PRISM_20261111.md) also completes PRISM training, checkpoint reload, protein imputation and embedding evaluation. Its single-section result does not establish accuracy across datasets. See the [results](results.md), [input preparation](data.md), and [numerical contract](numerical_contract.md).

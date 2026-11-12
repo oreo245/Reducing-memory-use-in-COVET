@@ -201,6 +201,9 @@ class CompactCovet:
         All reference cells determine the mean and ridge before chunked
         factor construction. Factors have shape (N, G, min(k, G)).
         output optionally stores factors in a writable .npy memory map."""
+        dtype = np.dtype(dtype)
+        if dtype not in (np.dtype("float32"), np.dtype("float64")):
+            raise ValueError("Factor storage dtype must be float32 or float64")
         X = np.asarray(X)
         nn = neighborhoods(coords, batches, k, n_jobs)
         mean, alpha = global_statistics(X, nn)

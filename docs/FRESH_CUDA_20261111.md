@@ -46,7 +46,7 @@ These commands use prebuilt wheels. The verified installation did not change the
 
 The [machine-readable record](../verification/fresh_cuda_20261111.json) includes the complete dependency freeze, device/architecture details, numerical errors, initial wheel hash, and evidence-file hashes. Raw logs, test XML, scripts, wheels, and generated arrays remain outside the repository in `../Project/fresh_cuda_20261111`.
 
-## Final selector wheel refresh
+## Recorded selector wheel refresh
 
 After the automatic selector and its rectangular query/database pilots were finalized, a second regular wheel was built from an isolated source snapshot and installed with `--no-deps --force-reinstall`. The initial wheel and its evidence remain preserved.
 
@@ -58,3 +58,15 @@ After the automatic selector and its rectangular query/database pilots were fina
 The refresh receipt and evidence hashes are recorded separately in the JSON. Published paths are relative to the repository or environment; exact local receipts remain in the external evidence directory.
 
 This record establishes the fresh runtime, original baseline, and finalized selector installation. Full PRISM training and larger Xenium runs are separate validations; these small checks do not establish full-workflow speed or biological accuracy.
+
+## Current corrected wheel
+
+The later independent review corrected small-reference/batch boundaries and
+unsupported integer storage. A new regular wheel installed into this same
+environment passes **51 tests**, including 16 new boundary regressions, actual
+CUDA cases and the optional archived MERFISH fixture. `pip check` is clean,
+and CPU/CUDA synthetic graph and consumer arrays agree exactly. Its wheel and
+installed-source hashes are in the separate [runtime receipt](../verification/integrity_review_20261111/runtime_audit.json).
+The earlier wheel hashes and 35-test receipt above describe their original
+measured snapshot. See the [current review](REPOSITORY_REVIEW.md) for fixes and
+independent experiment audits.

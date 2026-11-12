@@ -1,109 +1,109 @@
-# Repository review — 11 November 2026
+# Independent project review
 
-This update checks the project against the supplied proposal and improves its
-GitHub presentation, using [ProteinMPNN](https://github.com/dauparas/ProteinMPNN)
-as a reference for clear installation, code organization, examples and outputs.
-The initial presentation pass preserved the scientific implementation and
-recorded benchmark outcomes. The subsequent CUDA extension adds an automatic
-selector and new experiments in separate result directories; historical
-measurements remain preserved.
+Reviewed 11 November 2026 against the supplied proposal, current source,
+published results and external raw experiment artifacts.
 
-## Proposal assessment
+**The proposal-sized investigation is mainly finished.** Its three aims,
+fresh CUDA setup, complete Xenium runs, automatic selection and paired-data
+PRISM training have evidence. This review found three API bugs and several
+stale descriptions, which are corrected. No fabricated benchmark or training
+measurements were found in the records checked below. Finite checks cannot
+establish that every input and every future execution is correct.
 
-The [proposal audit](PROPOSAL_AUDIT.md) maps the three numbered aims and the
-appendix to source and saved evidence. The November extension adds the
-[automatic selector](AUTOMATIC_SELECTION.md), a [fresh CUDA installation](FRESH_CUDA_20261111.md),
-[full PRISM training](FULL_PRISM_20261111.md) on paired spatial RNA/protein data,
-and [complete Xenium experiments](CUDA_XENIUM_20261111.md). These reports retain
-the scopes and numerical disagreements needed to assess each aim. Identical
-model inputs and observed CUDA training variation preclude an accuracy ranking
-among the four PRISM prior backends in the paired-data experiment.
+## Corrections
 
-## Presentation changes
-
-- Rebuilt the main README around an overview figure, installation, runnable
-  examples, representative results, code organization and scope.
-- Added a vector methods illustration, a documentation index and an examples
-  guide with output descriptions and saved-reference access.
-- Restored a root third-party notice, documented the unassigned original-code
-  license and repaired the six broken local documentation references.
-- Added a current repository checker alongside the historical upload validator.
-  Historical verification JSON and result tables remain preserved records.
-
-## Initial presentation-pass checks
-
-The existing Windows Python 3.12 CPU environment was used with this checkout's
-`src` directory explicitly placed first on the import path. The imported
-`covet_compact` path was checked; these runs used the current source rather than
-an older installed copy.
-
-| Check | Result |
+| Issue | Current behavior |
 |:--|:--|
-| Portable regression suite | **21 passed, 1 skipped**, 1.81 seconds. The skip is the optional external archived-graph fixture. |
-| Regression suite with the preserved external fixture supplied | **22 passed**, 1.83 seconds. |
-| Synthetic example with shared-zero policy | **Passed**: 48 cells, 12 genes, three consumer neighbors; roots and pair distances equal after reload. |
-| CLI module help | **Passed**; explicit transform choice is required. |
-| Documentation/API snippets | Both README construction and saved-reference snippets passed against this checkout. |
-| Live repository check | Local Markdown/HTML links, Markdown anchors, SVG XML, Python syntax, frozen selections and saved-result counts checked with `scripts/check_repository.py`. |
-| Presentation preview | README rendered in Chromium and overview SVG inspected at desktop and narrow widths. |
+| Legacy adapter requested k neighbors from only k references while excluding self. | Requires at least three observed references and caps spatial k at reference count minus one. |
+| A batch containing exactly k cells passed upstream's small-batch check. | Both adapters apply the configured global fallback, or raise clearly when fallback is disabled. Valid k+1 batches retain within-batch neighbors. |
+| Core/legacy fitting accepted integer factor storage and silently truncated values. | Rejects storage dtypes other than float32/float64 before construction. |
+| Some guides still said PRISM training or full-panel Xenium had not run. | Historical scope is explicit and the later completed experiments are linked. |
+| Proposal bibliography labels COVET as “Nature News” and dates PRISM to 1 January. | [Sources](sources.md) records Nature Biotechnology and PRISM's actual 5 February 2026 posting date. The supplied PDF itself is preserved. |
 
-Example outputs and preview files were generated outside the repository.
-The check commands for a new installation are:
+The new [reference-boundary tests](../tests/test_reference_boundaries.py) cover
+these API cases with independent covariance checks, observed-reference ID
+mapping and valid/invalid batch sizes. No vendored source was changed.
+The measured experiment references and batches exceed the repaired boundaries,
+so these fixes do not change their calculations. Historical measured-code
+hashes remain historical; the current wheel has a separate receipt.
+
+## Evidence checked
+
+- **Original study:** all 201 raw worker/process records, 402 compatibility rows
+  and 54 three-repeat summaries reconcile. All headline counts and qualified
+  timing ratios reproduce: 44 qualifying comparisons, 39 faster and five slower.
+  The [independent auditor](../scripts/audit_historical_integrity.py) checks
+  39,846 recorded identities and arithmetic assertions. Its receipt uses the
+  published CSV bytes, preserving unrelated local line-ending changes.
+- **New selector and Xenium study:** raw worker/guard identities, graph CSR
+  arrays, actual consumer selections, five released-worker hashes, timing
+  medians and all 11 automatic choices were independently checked. Remaining
+  whole-input neighbor differences reproduce; they were not removed or
+  reclassified as exact agreement. The [selector auditor](../scripts/audit_selection_integrity.py)
+  imports neither the selector nor its benchmark/export code.
+- **PRISM:** all 13 saved checkpoints reproduce saved CUDA predictions through
+  independent CPU inference. Maximum absolute prediction difference is
+  1.765e-5. Held-out scalar/per-protein metrics, observed-only baselines,
+  paired differences, domain clustering and 64 summary cells recompute.
+  Original RNA/ADT checksums, masks, observed-only donors, gene selection and
+  preprocessing were checked independently. The
+  [CPU replay script](../scripts/audit_prism_integrity.py) records numerical
+  tolerances; PCA can differ slightly across BLAS thread settings.
+- **Current installation:** a regular wheel built from the corrected source
+  passes **51 tests** in **6.86 seconds**, with no skips, including three CUDA
+  selector tests and the external archived-graph fixture. All ten checked
+  module imports resolve to the installed package and match source hashes.
+  `pip check` passes. CPU/CUDA synthetic CSR arrays and consumer arrays match
+  exactly. There are 28 upstream AnnData/Pandas deprecation warnings.
+- **References:** official publisher/preprint metadata, the pinned Git object,
+  both Zenodo records and downloaded S1 member hashes agree with the corrected
+  [source-reference receipt](../verification/integrity_review_20261111/source_reference_audit.json).
+
+Small receipts are in [verification/integrity_review_20261111/](../verification/integrity_review_20261111/).
+They distinguish checks of recorded evidence from new computation. This review
+replays inference and arithmetic; it does not retrain models or rerun the timed
+scaling grid.
+
+## Remaining scientific limits
+
+1. **Exact neighbors still differ on complete Xenium inputs.** The new compact
+   and automatic runs differ from bounded dense on one consumer query at G64
+   and four at G243. Released CUDA replays also retain differences. A universal
+   drop-in equivalence claim would be incorrect.
+2. **Full G243 validation is sampled.** The original native allocator remains
+   excluded by the 20 GiB host guard. Bounded dense execution does not establish
+   that the original allocator fits, and no exhaustive G243 cutoff oracle was
+   run.
+3. **Biological scope is one paired section.** Three training seeds and one
+   same-seed control establish the reported S1 result. Identical model inputs
+   and CUDA variation prevent ranking backend prediction accuracy. Other
+   datasets, missingness patterns and the dual-missingness workflow would
+   extend this investigation.
+4. **Automatic selection has two candidates.** Its pilot includes overhead
+   and is an estimate. It does not guarantee the fastest released method or
+   exact consumer agreement on every dataset.
+
+These boundaries are reported results or possible follow-up investigations,
+not concealed successful tests. A final course report/presentation should use
+these conclusions; compliance with any separate submission rubric was not
+established from the proposal alone.
+
+## Reproduce the checks
+
+Install the package and use a new output path for each receipt:
 
 ```sh
 python -m pytest tests -q -p no:cacheprovider
-python examples/run_example.py --output example-output --zero-policy
 python -B scripts/check_repository.py
+python scripts/audit_historical_integrity.py --archive /path/to/validation_scaling_2026-10-05 --output /new/path/historical.json
+python scripts/audit_selection_integrity.py --archive /path/to/cuda_extension_2026-11-11 --output /new/path/selection.json
+python scripts/audit_prism_integrity.py --archive /path/to/prism_workflow_20261111 --upstream /path/to/PRISM_Tutorial --output /new/path/prism.json
 ```
 
-The repository checker validates structure and preserved data; it does not
-replace runtime tests or rerun benchmarks. `scripts/verify_package.py` is the
-older upload-folder audit: it checks historical byte inventories and excludes
-Git metadata. It is unsuitable as a pass/fail check of an evolving Git checkout.
-The [historical verification](../verification/README.md) documents its original
-use and receipts.
+The independent artifact scripts require the external raw workspaces; they
+cannot reconstruct unpublished arrays from the compact JSON receipts alone.
 
-That initial presentation pass did not rerun data acquisition, CUDA execution
-or training. Earlier real-data checks remain documented in
-[REAL_DATA_REPRODUCTION.md](REAL_DATA_REPRODUCTION.md).
-
-## Subsequent CUDA and workflow extension
-
-A new noneditable wheel was installed in a fresh Windows Python environment
-with Torch 2.7.1+cu128 and matching PyG extensions. All **35 installed-package
-tests** passed, including the historical external graph fixture and 13 selector
-regressions. Compiled CUDA linear algebra and PyG CUDA forward/backward checks
-passed on the RTX 5080. A 48-cell synthetic CPU/CUDA comparison agreed exactly
-on stored graph weights, indices and released-consumer outputs. Package and
-receipt hashes are in [fresh_cuda_20261111.json](../verification/fresh_cuda_20261111.json).
-
-The complete released PRISM workflow finished **12 primary training/inference
-runs** (four backends × three seeds) and a separate native same-seed repeat.
-All primary predictions were finite, domain clustering converged, and timings
-passed suspension checks. Training used genuine paired data with 1,742 held-out
-protein locations, separate truth and observed-only donors. The
-[full report](FULL_PRISM_20261111.md) records preprocessing, runtime compatibility
-shims, baselines, prediction metrics, stochastic variation and limitations.
-An independent artifact audit passes **18 input checks** and **25 checks for
-each of 13 model output/checkpoint sets**, including checkpoint dimensions,
-hashes, held-out RMSE recomputation and training-protocol settings.
-
-The [Xenium report](CUDA_XENIUM_20261111.md) records the new guarded graph runs
-and automatic-selection comparisons separately from the original 201-run study.
-No historical result table is replaced by these measurements.
-
-All **38 graph workers** complete with valid timings: 33 new selector runs and
-five released-path replays. The selector's 27 small-input runs agree exactly on
-ordered consumers. Complete-input compact/automatic results differ from bounded
-dense on one query at G64 and four at G243; automatic outputs agree exactly
-with their selected fixed compact outputs. Independent full-G64 SVD/edge/cutoff
-validation passes all ten released-policy numerical checks. The CPU float64
-retry now completes with exact consumer agreement; the CUDA float64/float32
-replays retain three/four differing consumer rows. The reports preserve slower
-cases and these failures of exact agreement.
-
-Current repository checks cover Python syntax, local links/anchors, five SVG
-figures, rectangular CSV tables, all frozen selection hashes and preserved
-study counts. PNG/SVG/PDF experiment figures were inspected, and the README
-was checked in Chromium at desktop and narrow widths. The structural checker
-does not recompute numerical results.
+The README now follows a shorter research-code layout with an overview,
+installation, example, results and code map. The documentation index groups
+usage and experiment reports. The upload checklist and root notices page were
+removed; ordinary source credits and the original bundled MIT license remain.

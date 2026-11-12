@@ -6,7 +6,10 @@ The adapter targets PRISM commit `bb68591a58f455d0b8be49be6feb94a5633fa24b`. The
 
 Each compared path must use the same reference cells, gene order, float64 prepared expression, spatial neighbors, selected-reference global mean, `k - 1` divisor, and common ridge. The ridge is `1e-5` times the mean of **all** unregularized covariance entries, including off-diagonals. Chunking must not substitute chunk-specific means or ridges.
 
-The benchmark's factor construction uses CPU float64 arithmetic. Factors are stored and searched as float64 or float32. Native roots, native search features, and all saved graph weights are float32. A native Torch/factor32 comparison matches nominal representation/search precision, with the compact float64 QR fallback retained. Native/factor64 comparisons use different search precision. Sklearn's internal accumulation is library-dependent. A float32 saved graph does not establish matched search arithmetic.
+The original scaling benchmark and released-path replays construct factors in CPU float64 arithmetic. Factors are stored and searched as float64 or float32. Native roots, native search features, and all saved graph weights are float32. The newer [automatic-selector comparisons](CUDA_XENIUM_20261111.md) construct both compact and independently bounded dense representations in CUDA float64, then store and search them as float32. These construction and timing boundaries remain separate. A native Torch/factor32 comparison matches nominal representation/search precision, with the compact float64 QR fallback retained. Native/factor64 comparisons use different search precision. Sklearn's internal accumulation is library-dependent. A float32 saved graph does not establish matched search arithmetic.
+
+The fitting APIs accept only float32 or float64 factor storage. Integer and
+other unsupported storage dtypes are rejected before factor construction.
 
 For an independent squared root distance `d`, and `E` equal to the sum of the two independent root squared norms, the frozen pair error bounds are:
 
@@ -28,7 +31,7 @@ Primary factor64 sampled-root relative error is bounded by `1e-8`. Mean/ridge ch
 
 `ref_indices` maps reference-local IDs to original input IDs. Graph remapping produces an original-input-sized CSR graph; source-missing cells retain absent rows/edges. Recover global consumer selections with `observed_ids[local_indices]`. Source missingness and the target-observed mask have different roles. `StoredReference` maps requested original input IDs to factors and rejects cells absent from the observed reference. Gene names preserve the common basis and order.
 
-Small spatial batches retain PRISM's configured global fallback and failure behavior. An input or batch with only `k` cells cannot supply `k` non-self neighbors; the existing self-exclusion error is not repaired. Querying empty source-missing graph rows can likewise fail the consumer's required-neighbor count. Callers must choose a supported reference/query scope rather than silently dropping those failures.
+The current compact adapter and selector require at least three source-observed reference cells and cap spatial `k` at `n_reference - 1`. A spatial batch needs strictly more than `k` cells to exclude self. Both APIs apply the configured global fallback when a batch has exactly `k` cells, and raise a clear error if fallback is disabled. This corrects an upstream boundary check without changing the bundled prior or historical experiment receipts. References and batches in the measured studies exceed these boundaries, so their calculations are unaffected. Querying empty source-missing graph rows can still fail the consumer's required-neighbor count. Callers must choose a supported reference/query scope rather than silently dropping those failures.
 
 ## Stored edges and the released consumer
 

@@ -32,6 +32,12 @@ print(info["selection"]["reason"])
 print(info["timings"])
 ```
 
+At least three source-observed reference cells are required. Spatial k is
+capped at reference count minus one; each batch needs more than k cells to
+exclude self. An undersized batch uses the configured global fallback or
+raises when fallback is disabled. Storage/search dtype must be float32 or
+float64.
+
 Prepare the expression layer in float64 before calling this API. Gene selection
 follows the pinned PRISM rules: an existing `highly_variable` mask can override
 `covet_gene_num`. For an exact panel, slice those genes first and pass

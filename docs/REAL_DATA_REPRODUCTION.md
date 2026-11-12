@@ -102,5 +102,7 @@ prepared input is `WORKSPACE/data/original_merfish`. Small receipts are
 The post-edit suite passed 22 tests, including a separately identified replay
 of preserved external MERFISH graphs. That replay used historical graphs and
 was not the acquisition test above; a checkout without its optional fixture
-still skips that test. Fresh CUDA, another OS, PRISM training and the scaling
-grid were not run.
+still skips that test. This particular CPU check did not run CUDA, PRISM
+training, another OS or the scaling grid. Later separate checks complete
+[fresh CUDA setup](FRESH_CUDA_20261111.md), [PRISM training](FULL_PRISM_20261111.md)
+and [CUDA Xenium experiments](CUDA_XENIUM_20261111.md).

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-12T01:09:47.231762+00:00",
+  "scope": "Proposal bibliography and upstream/data provenance checked against primary sources; source text is not redistributed",
+  "proposal": {
+    "basename": "MLSCSG_project (3).pdf",
+    "bytes": 245175,
+    "sha256": "84133d9684d4ef35a429668ebdf2e29e67607bfd852d2ef5a0c0af604aed7995",
+    "pages": 5
+  },
+  "verified_sources": [
+    {
+      "url": "https://zenodo.org/api/records/12654113",
+      "title": "Datasets used in SpaMosaic's experiments",
+      "publication_date": "2024-09-30",
+      "version": "1.1",
+      "creators": [
+        {
+          "name": "Yan, Xuhua",
+          "affiliation": "Central South University"
+        }
+      ],
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "files": [
+        {
+          "key": "data_integration.zip",
+          "size": 1680922883,
+          "checksum": "md5:b2af89db7c9c9117b23df3ab41fe7738"
+        },
+        {
+          "key": "data_imputation.zip",
+          "size": 486654827,
+          "checksum": "md5:9435a1d1c5b38953aa600118acceb3de"
+        }
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/records/10712720",
+      "title": "Processed snRNA-seq and XENIUM of melanoma metastasis to the brain.",
+      "publication_date": "2024-02-26",
+      "version": null,
+      "creators": [
+        {
+          "name": "Haviv, Doron",
+          "affiliation": "Memorial Sloan Kettering Cancer Center"
+        },
+        {
+          "name": "Remsik, Jan",
+          "affiliation": "Memorial Sloan Kettering Cancer Center",
+          "orcid": "0000-0002-3228-2896"
+        },
+        {
+          "name": "Boire, Adrienne",
+          "affiliation": null
+        },
+        {
+          "name": "Pe'er, Dana",
+          "affiliation": "Sloan-Kettering Institute",
+          "orcid": "0000-0002-9259-8817"
+        }
+      ],
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "files": [
+        {
+          "key": "NucSeq_data.h5ad",
+          "size": 1671744374,
+          "checksum": "md5:d8064a817fc400d3e2dcaafd1c61dbda"
+        },
+        {
+          "key": "XENIUM_data.h5ad",
+          "size": 4029209236,
+          "checksum": "md5:44c8044103ca626c05801ba3426b2429"
+        }
+      ]
+    }
+  ],
+  "paired_input_checks": [
+    {
+      "path": "adata_RNA.h5ad",
+      "bytes": 56585218,
+      "sha256": "fd866f20ce43d878bb0b0b77a9a8d4cbb32d02123ffa3338d22c1f5477237ceb",
+      "matches_acquisition_receipt": true
+    },
+    {
+      "path": "adata_ADT.h5ad",
+      "bytes": 1165256,
+      "sha256": "c53377e20795f72c239189ddf55508afc0d0d4bc262d0678abcc3171903f9972",
+      "matches_acquisition_receipt": true
+    }
+  ],
+  "prism_commit": {
+    "url": "https://api.github.com/repos/musg-create/PRISM_Tutorial/commits/bb68591a58f455d0b8be49be6feb94a5633fa24b",
+    "commit": "bb68591a58f455d0b8be49be6feb94a5633fa24b",
+    "author_date_utc": "2026-09-03T08:51:51Z",
+    "committer_date_utc": "2026-09-03T08:51:51Z",
+    "message": "Simplify README header",
+    "note": "2024 in the bundled MIT notice is a copyright year, not this pinned commit date. The parent README links the proposal PRISM DOI."
+  },
+  "bibliography_corrections": [
+    {
+      "reference": 1,
+      "url": "https://www.nature.com/articles/s41587-024-02193-4",
+      "proposal_text": "Nature News, Nature Publishing Group, 2 Apr. 2024",
+      "verified": "Nature Biotechnology 43, 269\u2013280 (2025); published online 2 April 2024",
+      "assessment": "Paper and online date are real; proposal venue label needs correction."
+    },
+    {
+      "reference": 2,
+      "url": "https://arxiv.org/abs/1802.07303",
+      "verified": "MoNet: Moments Embedding Network; submitted 20 February 2018, revised 29 March 2018 (v2)",
+      "assessment": "The proposal's 29 March 2018 date matches the revised version."
+    },
+    {
+      "reference": 3,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.02.03.703456v1",
+      "proposal_text": "1 Jan. 2026",
+      "verified": "Posted 5 February 2026; DOI 10.64898/2026.02.03.703456",
+      "assessment": "Paper, title and DOI are real; proposal date needs correction."
+    }
+  ],
+  "limits": [
+    "Whole Xenium H5AD MD5 and whole SpaMosaic ZIP MD5 were not reverified; partial member/file checks are distinguished in acquisition receipts.",
+    "The pinned PRISM dataset guide points to newer SpaMosaic record 18946723, while this experiment explicitly uses older record 12654113 version 1.1 also cited by the PRISM preprint. No newer-archive byte identity is asserted.",
+    "Primary webpages and GitHub metadata were read during this audit; no PRISM paper-wide reproduction is claimed."
+  ]
+}
