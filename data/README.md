@@ -2,6 +2,11 @@
 
 This folder contains input provenance and small selection metadata. Keep downloaded H5ADs and prepared arrays in an external workspace. The [complete real-data example](../docs/REAL_DATA_REPRODUCTION.md) uses the original MERFISH `mouse1_slice1` section; the routes below reproduce the historical second-input and scaling boundaries.
 
+The [full PRISM workflow](../docs/FULL_PRISM_20261111.md) separately acquires
+official paired spatial RNA/ADT for human lymph-node S1. Its acquisition script,
+source credits, masking and released normalization are documented there. The
+historical expression preparation below applies to MERFISH and Xenium.
+
 The archived input manifests describe the boundaries used in the reported experiments. Their historical relative paths describe the original extraction and are not paths that the packaged scripts need.
 
 | Input | Source | Measured boundary |

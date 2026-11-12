@@ -5,6 +5,10 @@ example, and a summary of the results.
 
 | Guide | What it covers |
 |:--|:--|
+| [Fresh CUDA environment](FRESH_CUDA_20261111.md) | Installed runtime, dependency freeze, CUDA arithmetic, examples and 35 tests. |
+| [Automatic selection](AUTOMATIC_SELECTION.md) | Memory guards, bounded timing pilots and compact/dense API. |
+| [Full PRISM workflow](FULL_PRISM_20261111.md) | Genuine paired-data training, held-out imputation and embedding evaluation. |
+| [Fresh Xenium comparisons](CUDA_XENIUM_20261111.md) | Complete panels, CPU retry, backend choices and measurement boundaries. |
 | [Proposal audit](PROPOSAL_AUDIT.md) | Each proposed aim, supporting evidence, and remaining limits. |
 | [Methods](methods.md) | Compact roots, distance calculation, storage and search complexity. |
 | [Numerical contract](numerical_contract.md) | Precision, zero handling, tie behavior and index spaces. |

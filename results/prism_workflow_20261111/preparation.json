@@ -1,0 +1,57 @@
+{
+  "dataset": "Human lymph node S1 paired spatial RNA/ADT (official PRISM Tutorial 2.1 inputs)",
+  "locations": 3484,
+  "rna_features": 3000,
+  "adt_features": 31,
+  "heldout_locations": 1742,
+  "observed_locations": 1742,
+  "mask": "upstream simulate_missing_sliding(direction=H, missing_width=0.5, step_ratio=0.1, step_id=0)",
+  "preprocessing": "released RNA seurat_v3 HVGs/min_cells10/normalize_total10000/log1p; ADT normalize_total10000/log1p",
+  "evaluation_space": "log1p library-size-normalized ADT, target_sum=10000; no inferred raw-count totals claimed",
+  "label_key": "final_annot",
+  "spatial_radius": 1.5,
+  "source_spatial_edges": 13638,
+  "upstream": {
+    "repository": "https://github.com/musg-create/PRISM_Tutorial",
+    "commit": "bb68591a58f455d0b8be49be6feb94a5633fa24b",
+    "license": "MIT",
+    "license_sha256": "b538678652843045af59b869051249fc71b0e7501531504de6a6ad432e2ed672",
+    "source_sha256": {
+      "__init__.py": "6956d1774f858f86cd7429eb9da4ab40a3da7bffac2f2020cde20e30c98d131c",
+      "applications.py": "305849427a90536d52ee7e62596b7af4e5a09fb9eab361b9ae3ce460b76d9c35",
+      "core.py": "b3aa4510469b19de0e7f26fca106ef052b15de44f393c20314ce5fbc1617ddcc",
+      "gat_conv.py": "6dc5f1769514eab87415e7c14dc182bc4249007c73da3bba493a774893ce7b2f",
+      "models.py": "d470f2fd01c63fef43a6f95f4148c85b9d9472808f20c6ba3ed5eefdc4470f19",
+      "preprocess.py": "1efaa139e75d9e2a4a86f3afe1dc631007ed1ae8e417d097936ad2d5d4cb5693",
+      "prior.py": "87a156c64bcecb939c42e2b8616cae43f86cf4cf1f14c0df76e22effa3095b0b",
+      "training.py": "ae722524a88723ffd4bdcb0c94b1298cf8c627b8d430e18c13a04c498d93a68a",
+      "validation.py": "8ccb0c3dfd29be0ec49f10eaa5582c17be12db195debb2600c777f3254e29487"
+    }
+  },
+  "data_files": [
+    {
+      "archive_member": "Human_lymph_node/slice1/s1_adata_rna.h5ad",
+      "path": "adata_RNA.h5ad",
+      "bytes": 56585218,
+      "sha256": "fd866f20ce43d878bb0b0b77a9a8d4cbb32d02123ffa3338d22c1f5477237ceb",
+      "zip_crc32": "82fd8546",
+      "zip_crc_verified": true
+    },
+    {
+      "archive_member": "Human_lymph_node/slice1/s1_adata_adt.h5ad",
+      "path": "adata_ADT.h5ad",
+      "bytes": 1165256,
+      "sha256": "c53377e20795f72c239189ddf55508afc0d0d4bc262d0678abcc3171903f9972",
+      "zip_crc32": "e454dfc6",
+      "zip_crc_verified": true
+    }
+  ],
+  "leakage_guards": {
+    "heldout_target_X_zero_before_training": true,
+    "training_target_has_no_truth_layers": true,
+    "training_target_raw_absent": true,
+    "source_prior_uses_RNA_only": true,
+    "heldout_target_not_used_for_model_selection": true,
+    "checkpoint_selection": "released observed-cell training loss; fixed epoch budget and early-stop settings"
+  }
+}

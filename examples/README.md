@@ -63,3 +63,16 @@ The Python equivalent is `compute_covet_compact`; see the
 [main README](../README.md#real-data-and-python-api) and
 [numerical contract](../docs/numerical_contract.md) for the separate index
 conventions of the model, adapter and saved reference.
+
+## CUDA, automatic selection and full PRISM
+
+The [fresh CUDA guide](../docs/FRESH_CUDA_20261111.md) records a clean installation
+with the required PyTorch and PyG wheels. The [automatic-selection guide](../docs/AUTOMATIC_SELECTION.md)
+provides the `compute_selected_graph` API, fixed-backend controls, pilot costs
+and memory budgets. All modes retain the same declared reference statistics.
+
+For measured real-data workflows, use the [Xenium experiment guide](../docs/CUDA_XENIUM_20261111.md)
+or the [full PRISM workflow](../docs/FULL_PRISM_20261111.md). The latter uses
+genuine paired RNA/protein data, masks held-out proteins, trains the released
+model through early stopping and evaluates predictions against separate truth.
+Xenium here supplies RNA and spatial coordinates for complete-input graph tests.

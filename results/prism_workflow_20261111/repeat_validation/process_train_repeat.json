@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 41.80568000000494,
+  "wall_seconds": 41.80510234832764,
+  "system_awake_elapsed_seconds": 41.80510249999861,
+  "estimated_system_suspend_seconds": 0.000577500006329501,
+  "timing_valid_no_detected_suspend": true,
+  "idle_sleep_prevention_request_succeeded": true
+}

@@ -1,5 +1,11 @@
 # Package verification
 
+The [fresh CUDA receipt](fresh_cuda_20261111.json) records the November isolated
+installation, compiled CUDA/PyG checks, dependency freeze and 35 installed-package
+tests. See the [CUDA guide](../docs/FRESH_CUDA_20261111.md),
+[full PRISM report](../docs/FULL_PRISM_20261111.md) and
+[Xenium extension](../docs/CUDA_XENIUM_20261111.md) for the subsequent workflows.
+
 The complete original MERFISH example passed from a fresh source download: all 2,378 cells and 254 genes. Compact and packed-sklearn CPU outputs agree under both original and shared-zero policies. [real_data_results.json](real_data_results.json) records the checks, and [source_acquisition.json](source_acquisition.json) records the fresh fetch.
 
 The [current repository review](../docs/REPOSITORY_REVIEW.md) records the November presentation update and checks. [REAL_DATA_REPRODUCTION.md](../docs/REAL_DATA_REPRODUCTION.md) gives the historical acquisition, preparation and comparison commands. The preserved [package review receipt](review_package_checks.json) records the earlier full-file check. Earlier records below describe the initial packaging check; they do not claim the real-data check had already run.

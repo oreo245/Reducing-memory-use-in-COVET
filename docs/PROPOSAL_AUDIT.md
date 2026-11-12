@@ -4,15 +4,19 @@ Reviewed **11 November 2026** against *Reducing memory use in COVET*, the
 five-page `MLSCSG_project (3).pdf` supplied alongside this repository.
 
 **Verdict: the three numbered research aims have been investigated and are
-supported by implementation and saved results, within a PRISM graph and
-neighbor-selection boundary.** The project shows both useful regimes and
-failures of exact neighbor agreement. It does not establish a complete trained
-PRISM workflow, a universal speedup, or universal preservation of neighbors.
+supported by implementation and saved results.** Fresh CUDA installation and
+automatic compact/dense selection are now tested. The complete paired-modality
+PRISM comparison also passes through training and held-out evaluation. All
+**38 new graph workers** complete with valid timings: 33 selector runs and
+five released-method replays. Complete Xenium comparisons retain small but real
+consumer differences on CUDA. The project does not establish a universal
+speedup or universal preservation of neighbors.
 
 This is a review of the checked-in source, tests, tables, manifests and
-verification receipts. No numerical experiments, model training or benchmark
-grid were rerun for this audit. Historical passing receipts are identified as
-historical evidence, rather than fresh execution.
+verification receipts. The audit itself reviews saved evidence; its historical
+section preserves the October study's **201 scaling workers and 54 paired
+comparisons**. Separately identified November execution does not replace or
+increase those historical counts.
 
 ## Requirement matrix
 
@@ -28,12 +32,12 @@ does not mean the experiment produced a favorable result in every case.
 | **Aim 1:** compare float32 and float64 with the original calculation (p. 1). | **Complete** | [`scaling_runs.csv`](../results/scaling_runs.csv) contains 60 factor32 and 60 factor64 workers, alongside native/packed references. All 402 original/shared-policy numerical graph checks pass the locked bounds in [`scaling_compatibility.csv`](../results/scaling_compatibility.csv). [`numerical_contract.md`](numerical_contract.md) states the precision and tolerance rules. Construction in the benchmark is float64; factor storage/search varies. This is not a comparison of two fully float32/float64 pipelines. |
 | **Aim 1:** examine identical/nearly identical neighborhoods, cancellation, zeros and resulting order changes (pp. 1, 4). | **Complete, bounded** | [`test_zero_distance_contract.py`](../tests/test_zero_distance_contract.py) covers identical/reordered/sign-equivalent neighborhoods, a near-identical perturbation, tiny positive versus zero edges, underflow, ties and duplicate-only failures. [`prism_zero_contract.py`](../src/prism_zero_contract.py) adds an optional sufficient equality certificate. Original and amended results remain separate in the compatibility/discrepancy tables. The certificate does not solve all equal covariances, near-equality or positive-distance ties. |
 | **Aim 2:** run compact and original paths on the same small MERFISH and Xenium inputs and measure memory/runtime (p. 1). | **Complete** | Xenium scaling covers ten frozen configurations with N=512–8192, G=64/128/243 and spatial k=6/12/24/48. The complete 2,378-cell, 254-gene MERFISH example is documented in [`REAL_DATA_REPRODUCTION.md`](REAL_DATA_REPRODUCTION.md), with a saved acquisition/validation receipt in [`real_data_results.json`](../verification/real_data_results.json). A second complete MERFISH section and a whole-object Xenium comparison provide additional evidence in [`second_input_validation.md`](second_input_validation.md). Matched selections and preparation boundaries are retained under [`reproduction/settings`](../reproduction/settings/) and [`data/provenance`](../data/provenance/). |
-| **Aim 3:** integrate the method into PRISM and measure downstream memory/runtime (p. 1). | **Complete at graph/consumer boundary; partial for end-to-end PRISM** | [`prism_compact_adapter.py`](../src/prism_compact_adapter.py) supplies compact construction, graph remapping and exported neighbor metadata. The pinned, unchanged PRISM [`prior.py`](../src/covet_compact/_vendor/prism/prior.py) supplies the actual sparse consumer. Timed workers include construction, search, the shared policy, consumer selection and output. Full PRISM training, learned integration quality and biological prediction accuracy have not been evaluated. |
-| **Aim 3:** check whether rounding changes retained neighbors (p. 1). | **Complete** | The audit compares actual ordered consumer selections and separately records support, membership, ordering, zeros and cutoff ties. See [`scaling_compatibility.csv`](../results/scaling_compatibility.csv), [`discrepancies.csv`](../results/discrepancies.csv) and [`second_input_validation.md`](second_input_validation.md). Failures are retained and excluded from qualified speedup claims. Numerical agreement alone is not treated as exact neighbor agreement. |
+| **Aim 3:** integrate the method into PRISM and measure downstream memory/runtime (p. 1). | **Complete for the tested graph/consumer and trained S1 workflow** | [`prism_compact_adapter.py`](../src/prism_compact_adapter.py) supplies compact construction, graph remapping and exported neighbor metadata. The pinned, unchanged PRISM [`prior.py`](../src/covet_compact/_vendor/prism/prior.py) supplies the actual sparse consumer. The new [paired RNA/ADT PRISM workflow](FULL_PRISM_20261111.md) completes preprocessing, training, checkpoint reload, inference, held-out protein imputation and embedding evaluation for all four backends × three seeds, plus a native same-seed repeat. Ordered donors and model inputs agree; training-output differences do not establish backend accuracy or neural-training speed rankings. |
+| **Aim 3:** check whether rounding changes retained neighbors (p. 1). | **Complete** | The audit compares actual ordered consumer selections and separately records support, membership, ordering, zeros and cutoff ties. Historical [`scaling_compatibility.csv`](../results/scaling_compatibility.csv) and [`discrepancies.csv`](../results/discrepancies.csv) are preserved. New [selector comparisons](../results/selection_20261111/comparisons.json) and [independently audited released replays](../results/cuda_replay_20261111/released_compatibility.csv) show exact small-input results but remaining complete-input CUDA differences. Failures are excluded from qualified speedup claims; sampled G243 differences are not classified as proven ties. |
 | Show when compact factors help, by how much, and where larger neighborhoods/rounding become limitations (pp. 1, 5). | **Complete** | [`scaling_summary.csv`](../results/scaling_summary.csv) retains all 54 paired comparisons with three repetitions each: 44 qualify, of which 39 are faster and five slower. [`results.md`](results.md) reports large-G/small-k gains, large-k slowdowns, memory reversals and nonqualifying ties. Multiple baseline comparisons reuse runs and are not independent workloads. |
-| Possible hybrid that automatically selects compact versus dense when cheaper (p. 5). | **Missing; optional extension** | The proposal says a hybrid could be used if appropriate. No automatic method-selection policy or calibrated selector was found. Existing results support manual choice by regime; the hybrid is not one of the three numbered deliverables. |
+| Possible hybrid that automatically selects compact versus dense when cheaper (p. 5). | **Complete within tested regimes; optional extension** | [`selection.py`](../src/covet_compact/selection.py) implements explicit compact/dense modes and automatic selection using host/device memory estimates and bounded same-reference construction/search pilots. All 33 selector workers pass numerical/persistence checks; auto selects the faster eligible fixed backend in 9/9 matched small decisions and both complete-panel single runs. Its total time includes pilot overhead and can exceed the selected fixed method. See [the selector contract](AUTOMATIC_SELECTION.md) and [final evidence](../results/selection_20261111/comparisons.json). |
 
-## What the results establish
+## What the historical results establish
 
 The checked-in CSVs support the following specific conclusions:
 
@@ -52,7 +56,7 @@ The checked-in CSVs support the following specific conclusions:
   the shared-policy exact ordered-consumer gate. Under the original policy,
   only 24 of 54 comparisons meet all-pairs qualification. The optional shared
   policy is a declared behavior amendment, applied to both compared paths.
-- **Whole Xenium remains limited:** G64 retains all 74,132 supplied cells.
+- **Historical whole Xenium limits:** G64 retains all 74,132 supplied cells.
   Factor64 CUDA still differs in order for three query rows after the shared
   policy; factor32 CUDA also has a membership difference. The factor64 CPU
   attempt was interrupted with detected system suspension and has no valid
@@ -68,25 +72,120 @@ not a directly timed process with diagnostics removed. Host memory peaks include
 diagnostics. These scope limits are defined in
 [`result_data_dictionary.md`](result_data_dictionary.md).
 
+## Fresh November validation
+
+- **Fresh installed CUDA runtime completed.** A separate Windows environment
+  uses PyTorch 2.7.1/CUDA 12.8 on an RTX 5080 Laptop GPU. The finalized regular
+  wheel passes **35 installed-package tests**, including 13 selector tests,
+  three actual CUDA selector cases and the archived MERFISH replay. Independent
+  factor/root checks, a CPU/CUDA synthetic graph comparison, and PyG/scatter/
+  sparse forward/backward checks pass. See the [installation report](FRESH_CUDA_20261111.md)
+  and [machine-readable receipt](../verification/fresh_cuda_20261111.json).
+- **Automatic selection completed on three small regimes.** The new study
+  contains three fresh repetitions per mode at N2048/G243/k6, N2048/G128/k48
+  and N2048/G64/k96: **27 successful runs**. All sampled numerical checks and
+  actual ordered/member-wise consumer comparisons pass. Auto selects the
+  faster fixed backend in **9/9** eligible matched decisions. This is a
+  bounded empirical result, not a universal crossover rule. The pilot cost
+  remains part of automatic pipeline time. The k96 case extends the archived
+  study and is explicitly labeled as a new neighborhood-stress scope.
+- **Full trained PRISM comparison completed.** All **12 primary CUDA models
+  and one native same-seed repeat** finish the released workflow on genuine
+  paired lymph-node RNA/ADT at 3,484 locations, using 3,000 RNA HVGs and 31
+  proteins with 1,742 held-out ADT rows. Primary training reaches its declared
+  early-stopping condition after **209–421 epochs**; predictions are finite,
+  embedding evaluations converge, and guarded timings pass. Every primary
+  model improves on the observed global-mean (**0.5961**) and five-donor mean
+  (**0.5810**) held-out RMSE baselines. Mean RMSE is native **0.5204**, dense
+  **0.5110**, compact **0.5080** and auto **0.5222**. These values describe
+  normalized log1p ADT space and do **not** rank backend biological accuracy:
+  all four methods supply the same 17,420 ordered donor IDs and identical
+  model-input hashes. A native same-seed repeat changes RMSE from **0.5088
+  to 0.5207**, demonstrating CUDA variability and early-stop sensitivity.
+  [Workflow details](FULL_PRISM_20261111.md) and [saved execution records](../results/prism_workflow_20261111/)
+  retain the controlled mask, leakage checks, metrics, timings and checkpoints.
+  The final independent audits pass **18 input checks** and **25 artifact
+  checks for each of 13 models**, including checkpoint feature shapes and
+  independently recomputed held-out RMSE.
+- **Complete Xenium selector execution and comparisons completed.**
+  All **six** new CUDA runs retain **74,132 cells** at G64 and G243 with compact,
+  independent bounded dense and auto. Combined with the 27 small runs, all
+  **33 selector workers** pass numerical samples, persistence/consumer replay
+  checks and timing guards. Each complete-panel method has one run, so its
+  measured cost is descriptive rather than a repeated performance estimate.
+
+  | Complete panel | Dense | Compact | Auto | Auto choice / included pilot |
+  | --- | ---: | ---: | ---: | --- |
+  | G64, k6 | 283.266 s | 111.534 s | 112.858 s | Compact / 1.306 s |
+  | G243, k6 | 639.070 s | 133.286 s | 130.764 s | Compact / 2.136 s |
+
+  Auto chooses the faster fixed backend in both panels, in addition to 9/9
+  matched small decisions. G243 peak Torch allocation is **8,815,257,088 bytes**
+  for dense and **470,039,552 bytes** for compact/auto; these counters exclude
+  some driver/library/device memory. Compact/auto versus the new dense backend
+  have **one differing consumer query at G64** (a membership change) and
+  **four at G243** (one membership change, three order-only changes).
+  Retained-support symmetric difference is **12 edges per panel**. Auto's
+  consumers exactly match its chosen fixed compact backend on both panels.
+  New G243 numerical validation is sampled; no exhaustive disputed-cutoff
+  oracle establishes that these changes are ties. The measured time reductions
+  against this dense backend therefore do not qualify as exact-consumer
+  speedups. [Final comparisons](../results/selection_20261111/comparisons.json)
+  retain every discrepancy.
+- **Released G64 CUDA and CPU replays completed.** All five guarded methods
+  finish on the complete 74,132-cell input without caps or detected suspension.
+  The previously interrupted factor64 CPU method now completes in **717.661 s
+  process time**, with adjusted primary time **715.744 s** versus **142.651 s**
+  for packed sklearn CPU. It matches all **74,132 ordered consumer rows**
+  under both policies; the qualified single-run baseline/method ratio is
+  **0.1993**, a slowdown. This compares factor64 search with a float32-feature,
+  library-accumulation sklearn reference and is not matched arithmetic.
+  Released CUDA factor64 and factor32 remain nonqualifying after the shared
+  policy, with **three** and **four** differing consumer rows respectively.
+  Adjusted released CUDA times are packed **43.424 s**, factor32 **137.682 s**
+  and factor64 **214.321 s**. These use a different construction/task boundary
+  from the new selector; no global-fastest-backend claim follows.
+
+  The independent G64 audit checks all **10 original/shared-policy rows**
+  numerically, using full **74,132-cell SVD roots**, **2,223,983 union edges**
+  and **23 disputed-query cutoff scans**. Numerical passing does not erase
+  the CUDA consumer failures. See [replay results](../results/cuda_replay_20261111/released_replay.json),
+  [compatibility details](../results/cuda_replay_20261111/released_compatibility.csv)
+  and [scopes/guards](CUDA_XENIUM_20261111.md).
+
+The new dense selector backend independently constructs covariances and roots
+in bounded chunks and keeps weighted upper features. It does not demonstrate
+that the unmodified native G243 allocator, whose float64 covariance array alone
+requires 35,019,363,744 bytes, fits the historical memory guard. New selector
+timings measure graph selection/construction/search plus the actual consumer,
+including automatic pilots. They are not directly interchangeable with the
+historical subtraction-based adjusted process times.
+
 ## Remaining boundaries
 
-An end-to-end PRISM claim would need execution through the trained model and
-evaluation of its outputs. A claim of universal neighbor preservation would
-need a solution and validation for the retained zero/tie/order failures. Neither
-claim is established by the current evidence, and neither should be added to
-the repository description.
+All declared new execution and comparison tasks are complete. The matched
+PRISM result on one paired section does not establish universal biological
+accuracy or preservation of neighbors across datasets. Historical and fresh
+zero/tie/order failures remain part of the evidence; successful cases do not
+erase them. The new complete G243 comparison has sampled numerical validation,
+not a full disputed-cutoff oracle. The unmodified native G243 allocator remains
+resource-excluded; the independently bounded dense path does not remove that
+limitation.
 
-The optional hybrid selector remains future work. It should account for N, G,
-k, precision, device, memory and the relevant consumer contract, rather than
-assuming a single crossover formula guarantees measured performance.
+The optional selector is implemented and tested, with decisions and overhead
+recorded. Its local pilot estimates and memory guards have practical limits;
+choosing a backend is separate from proving consumer equivalence or a net
+automatic-pipeline speed gain.
 
 Reproduction requires separately acquired expression data; this repository
 preserves manifests, frozen selections, scripts and compact receipts rather than
 distributing all dense numerical artifacts. The recorded fresh Windows CPU
 package check passed 22 tests with an explicitly supplied optional archived
-fixture ([receipt](../verification/review_runtime_checks.json)). That receipt
-does not establish fresh CUDA testing, another operating system, or a rerun of
-the scaling grid.
+fixture ([receipt](../verification/review_runtime_checks.json)). Fresh CUDA
+testing is established separately by the new installation receipt. Neither
+receipt establishes another operating system, GPU/runtime combination or a
+rerun of the historical scaling grid. These finite tested cases do not establish
+CUDA equivalence for all shapes, inputs or hardware.
 
 ## Audit source
 

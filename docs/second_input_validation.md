@@ -2,6 +2,11 @@
 
 This report summarizes the historical October phase. Each completed second-input method has one fresh-process run; scaling comparisons have three repetitions. The new original-section CPU check is separate: [REAL_DATA_REPRODUCTION.md](REAL_DATA_REPRODUCTION.md).
 
+The [November CUDA extension](CUDA_XENIUM_20261111.md) separately records fresh
+whole-Xenium replays, the CPU retry and the complete 243-gene bounded-dense,
+compact and automatic tests. The original interrupted attempt and resource
+exclusion below remain historical records.
+
 ## Input scopes
 
 | Input | Retained scope |

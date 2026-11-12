@@ -1,0 +1,12 @@
+[
+  {
+    "variant": "native",
+    "seed": 2024,
+    "same_backend_same_seed_heldout_prediction_RMSE": 0.17360662494524892,
+    "same_backend_same_seed_max_absolute_difference": 1.2835688591003418,
+    "primary_epochs": 349,
+    "repeat_epochs": 222,
+    "heldout_RMSE_change": 0.011917506366586283,
+    "interpretation": "same-backend CUDA repeat provides an empirical variability reference; graph effects are not isolated by matched seeds alone"
+  }
+]

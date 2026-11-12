@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "paired_ids_identical": true,
+    "paired_spatial_coordinates_identical": true,
+    "observed_and_heldout_disjoint": true,
+    "mask_covers_all_locations": true,
+    "released_horizontal_window_matches_missing_rows": true,
+    "heldout_target_training_X_is_zero": true,
+    "heldout_truth_has_nonzero_measurements": true,
+    "target_has_no_named_layers": true,
+    "target_raw_absent": true,
+    "mask_matches_observed_locations": true,
+    "all_context_donors_observed": true,
+    "all_contexts_have_exact_3484_by_5_shape": true,
+    "all_contexts_identical_ordered": true,
+    "all_contexts_exclude_self": true,
+    "spatial_graphs_identical": true,
+    "RNA_and_observed_ADT_finite": true,
+    "all_3000_RNA_HVGs_retained_for_training": true,
+    "prior_uses_exact_same_64_ranked_HVGs": true
+  },
+  "all_checks_passed": true,
+  "source_shape": [
+    3484,
+    3000
+  ],
+  "target_shape": [
+    3484,
+    31
+  ],
+  "heldout_locations": 1742,
+  "observed_locations": 1742,
+  "source_spatial_edges": 13638,
+  "target_spatial_edges": 13638,
+  "source_log_dtype": "float64",
+  "context_hashes": {
+    "native": "d271baca4ce59d0a62e27f0cde8fa02f101517d3635144499c8e31694e448518",
+    "dense": "d271baca4ce59d0a62e27f0cde8fa02f101517d3635144499c8e31694e448518",
+    "compact": "d271baca4ce59d0a62e27f0cde8fa02f101517d3635144499c8e31694e448518",
+    "auto": "d271baca4ce59d0a62e27f0cde8fa02f101517d3635144499c8e31694e448518"
+  },
+  "reviewed_released_training_contract": {
+    "distance_weights_used_after_context_selection": false,
+    "target_loss": "only observed rows; held-out rows excluded from target reconstruction and prediction losses",
+    "source_domain_labels_used_by_training": false,
+    "source": "PRISM/training.py and PRISM/models.py at bb68591a58f455d0b8be49be6feb94a5633fa24b"
+  }
+}

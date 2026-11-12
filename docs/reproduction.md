@@ -2,6 +2,12 @@
 
 The packaged tables are historical results. The commands below reproduce their declared benchmark scope in a new workspace. For one complete real-data CPU example, use [REAL_DATA_REPRODUCTION.md](REAL_DATA_REPRODUCTION.md), which records the acquisition, preparation and reference comparison. The pre-upload review did not rerun the scaling grid.
 
+For the November extension, follow the [fresh CUDA installation](FRESH_CUDA_20261111.md),
+then the [selector/complete Xenium guide](CUDA_XENIUM_20261111.md) or
+[full paired-data PRISM workflow](FULL_PRISM_20261111.md). These use separate
+outputs and include CUDA construction; the historical harness below uses
+CPU construction with device-specific search and consumer execution.
+
 Install the package with its test and reproduction extras as described in the [README](../README.md). Run the commands below from this folder's root in PowerShell or a POSIX shell. Paths such as `../compact-covet-replay` are new output locations, not dependencies on an older project directory. Choose a workspace that does not exist.
 
 ## Run one complete real-data example

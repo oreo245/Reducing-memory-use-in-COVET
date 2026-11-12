@@ -28,6 +28,20 @@ MERFISH redistribution terms have not been established; expression data is
 downloaded separately. See [source and license details](docs/third_party.md)
 and [data provenance](docs/data.md).
 
+## Paired spatial RNA/ADT training data
+
+The full PRISM experiment downloads the human lymph-node S1 RNA/ADT members
+from Xuhua Yan (2024), *Datasets used in SpaMosaic's experiments*, version 1.1,
+[Zenodo DOI 10.5281/zenodo.12654113](https://doi.org/10.5281/zenodo.12654113),
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The molecular files remain outside this repository. Downloaded member names,
+ZIP CRC checks and SHA256 identities are recorded with the
+[full-workflow experiment](docs/FULL_PRISM_20261111.md).
+
+The complete upstream PRISM model is acquired separately at the pinned commit
+for that experiment. Its source and MIT license are retained in the external
+checkout; the model source is not newly vendored into this package.
+
 ## Original project code
 
 A license for the original Compact COVET implementation has not been assigned.

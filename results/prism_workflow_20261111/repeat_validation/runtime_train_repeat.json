@@ -1,0 +1,51 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_cuda_runtime": "12.8",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "packages": {
+    "compact-covet": "0.1.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scanpy": "1.12.5",
+    "anndata": "0.13.4",
+    "torch": "2.7.1+cu128",
+    "torch-geometric": "2.6.1",
+    "torch-sparse": "0.6.18+pt27cu128"
+  },
+  "upstream_source_files_verified": true,
+  "runner_sha256": "01bedcc57e709c9900051b983e8e59d189ac173e7af6d4f0a956de7f08240fcc",
+  "requested_arguments": {
+    "data": "../Project/prism_workflow_20261111",
+    "upstream": "../Project/prism_workflow_20261111/PRISM_Tutorial",
+    "work": "../Project/prism_workflow_20261111/run",
+    "output": "results/prism_workflow_20261111/repeat_validation",
+    "phase": "train",
+    "device": "cuda:0",
+    "variants": [
+      "native"
+    ],
+    "seeds": [
+      2024
+    ],
+    "epochs": 1000,
+    "min_epochs": 50,
+    "patience": 20,
+    "hvgs": 3000,
+    "covet_genes": 64,
+    "k_spatial": 6,
+    "k_top": 5,
+    "graph_chunk": 256,
+    "query_chunk": 8,
+    "database_chunk": 4096,
+    "cpu_threads": 4,
+    "dtype": "float32",
+    "label_key": null,
+    "run_tag": "repeat",
+    "repeat_directory": null,
+    "resume": false
+  },
+  "tf32_enabled": false,
+  "idle_sleep_prevention_request_succeeded": true
+}

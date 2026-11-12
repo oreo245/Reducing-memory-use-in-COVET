@@ -1,0 +1,65 @@
+{
+  "variant": "native",
+  "seed": 2024,
+  "device": "cuda:0",
+  "run_tag": "repeat",
+  "training_and_inference_seconds": 31.74339989999862,
+  "timing_quality": {
+    "elapsed_seconds": 31.74339989999862,
+    "wall_seconds": 31.743639945983887,
+    "system_awake_elapsed_seconds": 31.743640100001357,
+    "estimated_system_suspend_seconds": 0.0,
+    "timing_valid_no_detected_suspend": true,
+    "idle_sleep_prevention_request_succeeded": true
+  },
+  "epochs_completed": 222,
+  "epoch_limit": 1000,
+  "early_stopped": true,
+  "best_training_loss": 0.29734575748443604,
+  "cuda_peak_allocated_bytes": 679641600,
+  "heldout_prediction": {
+    "RMSE": 0.5206818112653854,
+    "MAE": 0.3291091694851186,
+    "mean_feature_PCC": 0.4782417846783515,
+    "mean_feature_SPCC": 0.4589300809225762,
+    "constant_or_undefined_PCC_features": 0,
+    "finite_predictions": true
+  },
+  "observed_mean_baseline": {
+    "RMSE": 0.5960922040054336,
+    "MAE": 0.3933876980336029,
+    "mean_feature_PCC": null,
+    "mean_feature_SPCC": null,
+    "constant_or_undefined_PCC_features": 31,
+    "finite_predictions": true
+  },
+  "observed_donor_mean_baseline": {
+    "RMSE": 0.5810453573940797,
+    "MAE": 0.36893783120218326,
+    "mean_feature_PCC": 0.37873604232745783,
+    "mean_feature_SPCC": 0.3281316483407664,
+    "constant_or_undefined_PCC_features": 0,
+    "finite_predictions": true
+  },
+  "anndata_row_mask_compatibility_shim": true,
+  "integration_domain_recovery": {
+    "method": "sklearn float64 PCA30 + GaussianMixture tied covariance, n_init=5, reg_covar=1e-6",
+    "label_key": "final_annot",
+    "clusters": 10,
+    "clustering_converged": true,
+    "all_ARI": 0.2132333246001416,
+    "all_NMI": 0.3851647713094719,
+    "heldout_ARI": 0.21924436956210575,
+    "heldout_NMI": 0.40521257387765725
+  },
+  "checkpoint_sha256": "16fd85990b1b9cc5bbd01f054cd73781b7df61ba785fdd9df92591a0b975d013",
+  "outputs_sha256": "aa2edce419507a27a434b3e73fb7dbb745771baa0e42ad7961f2d573f4518c5d",
+  "heldout_predictions_used_for_stopping": false,
+  "model_input_hashes": {
+    "prepared_source_h5ad": "05284884fcdd2fd1b0cbf08e070378225480305dc9f97b3459abb545c4e3a16d",
+    "masked_target_h5ad": "497fea2e30f17db204c8c0b204aaa8c759aac02930f78ea67e6d244c0073742f",
+    "ordered_observed_context_global_indices": "d271baca4ce59d0a62e27f0cde8fa02f101517d3635144499c8e31694e448518"
+  },
+  "bitwise_cuda_determinism_guaranteed": false,
+  "artifact_directory": "../Project/prism_workflow_20261111/run/native_seed2024_repeat"
+}

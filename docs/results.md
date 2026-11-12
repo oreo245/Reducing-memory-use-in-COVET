@@ -2,6 +2,12 @@
 
 These tables report the completed 5 October 2026 phase. Their numerical values and qualification rules are preserved. The new complete MERFISH CPU check is reported separately in [REAL_DATA_REPRODUCTION.md](REAL_DATA_REPRODUCTION.md); it does not replace these tables or rerun the scaling grid.
 
+November results are separate: [fresh CUDA installation](FRESH_CUDA_20261111.md),
+[automatic selection and complete Xenium runs](CUDA_XENIUM_20261111.md), and
+[full released PRISM training and held-out protein evaluation](FULL_PRISM_20261111.md).
+The new selector's directly measured pipeline intervals differ from the
+historical adjusted complete-process times below.
+
 A second complete MERFISH section passed the tested numerical and same-device ordered-consumer contract. All 201 scaling workers completed with valid timings. Their 402 original/shared-policy numerical checks passed; 44 of 54 paired performance comparisons also passed the exact shared-policy consumer gate. Of those 44, 39 were faster with compact factors and five were slower.
 
 ## Complete-input checks
@@ -51,4 +57,8 @@ Native/factor64 comparisons use different search precision. Native Torch/factor3
 | [supporting audit records](../results/evidence/) | Input, scope, numerical, timing and reporting records retained to trace the tables. |
 | [archived plans and amendments](evidence/README.md) | Byte-identical historical text; current commands are in [reproduction](reproduction.md). |
 
-The implementation is tested at the graph and released non-training consumer boundary. These software measurements do not establish biological prediction accuracy, neural-training gains, a new COVET metric, or a universal drop-in replacement.
+The historical study tested the graph and released non-training consumer boundary.
+These software measurements do not establish biological prediction accuracy,
+neural-training gains, a new COVET metric, or a universal drop-in replacement.
+The subsequent paired-data training report supplies a distinct, explicitly
+limited held-out prediction evaluation.

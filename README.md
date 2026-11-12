@@ -30,7 +30,7 @@ is exhaustive; the implementation supports CPU and CUDA paths. See the
 
 ## Installation
 
-Python **3.12** was used for the recorded experiments and CPU verification.
+Python **3.12** was used for the recorded experiments and fresh CUDA installation.
 From a terminal:
 
 ```sh
@@ -43,15 +43,16 @@ Activate the environment with `source .venv/bin/activate` on Linux/macOS or
 `.venv\Scripts\Activate.ps1` in Windows PowerShell, then install:
 
 ```sh
-python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install ".[test,reproduce]"
 ```
 
-For CUDA, replace the CPU Torch command with the appropriate command from the
-[official PyTorch instructions](https://pytorch.org/get-started/previous-versions/).
-Historical GPU benchmarks used Torch 2.7.1 with CUDA 12.8.
-[Environment details](docs/environment.md) distinguish those benchmarks from
-the CPU checks.
+For CPU, replace `cu128` with `cpu`. The [fresh CUDA guide](docs/FRESH_CUDA_20261111.md)
+records the clean installation, RTX 5080 checks and the additional PyG wheels
+required for full PRISM training. Consult the
+[official PyTorch instructions](https://pytorch.org/get-started/previous-versions/)
+for other platforms. [Environment details](docs/environment.md) distinguish
+historical and new measurement boundaries.
 
 ## Examples
 
@@ -72,7 +73,8 @@ Sidecar roots and pair distances matched after reload.
 
 The output directory must be new. Add `--device cuda` to use CUDA search. The
 optional `--zero-policy` applies the shared certified-zero rule before neighbor
-selection; omit it to use the original compact numerical behavior.
+selection by the released consumer, after graph candidate retention; omit it to
+use the original compact numerical behavior.
 
 | Output | Contents |
 |:--|:--|
@@ -104,7 +106,66 @@ scale. This API uses reference-local row indices; the PRISM adapter and saved
 reference have explicit mappings to original input IDs. See the
 [index conventions](docs/numerical_contract.md#index-spaces).
 
+### Automatic backend selection
+
+```python
+from covet_compact.prism import load_prior
+from covet_compact.selection import compute_selected_graph
+
+# Preselect the intended genes and prepare the expression scale in float64.
+graph_adata, reference, model, info = compute_selected_graph(
+    adata, load_prior(), mode="auto", device="cuda", dtype="float32",
+    k_spatial=6, covet_gene_num=adata.n_vars, k_env=30,
+)
+print(info["selection"]["selected_backend"])
+```
+
+The selector checks memory budgets and times bounded pilots before choosing
+compact factors or an independent bounded dense implementation. Use `mode="compact"`
+or `mode="dense"` to select a fixed backend. Pilot cost is included in the
+automatic run; choosing a fixed backend can be faster when its performance is
+already known. See the [selector guide](docs/AUTOMATIC_SELECTION.md).
+
 ## Results
+
+### Fresh CUDA and complete PRISM workflow
+
+The clean CUDA installation passed **35 tests**. Full PRISM training completed
+on genuine paired spatial RNA/protein data: **3,484 locations**, 31 proteins,
+1,742 held-out locations, four prior backends and three training seeds, plus a
+same-seed native control. Every primary model beat both observed-only protein
+baselines. The four backends supplied identical ordered donors; CUDA training
+variation prevents attributing prediction differences to the representation.
+See the [full PRISM report](docs/FULL_PRISM_20261111.md).
+
+Automatic selection chose the faster fixed backend in **9/9 repeated trials**:
+compact at small neighborhoods and dense in the large-neighborhood stress case.
+The following are median CUDA pipeline times over three fresh processes;
+automatic times include the pilot:
+
+| N=2,048 | Bounded dense | Compact | Automatic | Choice |
+|:--|--:|--:|--:|:--|
+| G=243 · k=6 | 12.365 s | 0.807 s | 2.912 s | Compact |
+| G=128 · k=48 | 12.600 s | 6.060 s | 8.750 s | Compact |
+| G=64 · k=96 | 6.375 s | 29.306 s | 12.648 s | Dense |
+
+Every run above passed sampled numerical checks, persistence checks and exact
+ordered-consumer agreement with its bounded dense control. Pilot overhead can
+outweigh automatic selection's benefit on small inputs. The
+[Xenium and selection report](docs/CUDA_XENIUM_20261111.md) defines the new CUDA
+construction and timing boundaries, which differ from the historical study.
+
+All three modes also completed on **all 74,132 Xenium cells and all 243 genes**.
+Single-run pipeline times were dense **639.1 s**, compact **133.3 s**, and
+automatic **130.8 s** (selected compact). Peak Torch allocation was **8.21 GiB**
+for dense and **0.44 GiB** for compact/automatic. Full-input numerical and
+consumer outcomes are detailed in the report. Compact/automatic differ from
+bounded dense on one consumer query at G64 and four at G243; these runs do
+not establish exact backend interchangeability.
+
+![Complete Xenium CUDA pipeline times and peak Torch allocation for bounded dense, compact and automatic modes](docs/assets/cuda-whole-xenium-validation.svg)
+
+### Preserved scaling study
 
 The preserved scaling study contains **201 runs** and **54 paired comparisons**
 across ten Xenium configurations. **44 comparisons** pass the shared-policy
@@ -131,16 +192,17 @@ and [data dictionary](docs/result_data_dictionary.md) retain every comparison
 and explain the measurement boundaries.
 
 Two complete MERFISH sections have successful checks within the tested
-contracts. Whole Xenium retains some neighbor ordering and membership
-differences. The [proposal audit](docs/PROPOSAL_AUDIT.md) maps each aim to its
-evidence: precision, matched-data comparisons and PRISM graph/consumer work are
-covered; full PRISM training and biological prediction accuracy are untested.
+contracts. Historical whole-Xenium results retain neighbor ordering and
+membership differences. The [proposal audit](docs/PROPOSAL_AUDIT.md) maps every
+aim to its evidence and distinguishes the new training and selection experiments
+from the preserved study.
 
 ## Code organization
 
 | Path | Purpose |
 |:--|:--|
 | [`src/covet_compact/`](src/covet_compact/) | Factor construction, distances, exhaustive search, AnnData API and CLI. |
+| [`src/covet_compact/selection.py`](src/covet_compact/selection.py) | Automatic or fixed compact/dense construction and search on CUDA/CPU. |
 | [`src/prism_compact_adapter.py`](src/prism_compact_adapter.py) | PRISM graph construction with explicit reference mappings. |
 | [`src/prism_compact_io.py`](src/prism_compact_io.py) | Save, reload and query compact references by original input ID. |
 | [`src/prism_zero_contract.py`](src/prism_zero_contract.py) | Optional certified-zero policy and consumer wrapper. |
@@ -158,10 +220,11 @@ python -m pytest tests -q -p no:cacheprovider
 python -B scripts/check_repository.py
 ```
 
-The November 2026 checkout check passed **21 tests**, with one optional archived
-graph replay skipped. With the external historical fixture supplied, all
-**22 tests** passed. The synthetic example also passed against this checkout.
-[Current review](docs/REPOSITORY_REVIEW.md) records these checks separately from
+The fresh CUDA installation passed **35 tests**, including the archived-graph
+fixture and 13 selector regressions. CUDA matrix operations, PyG forward/backward
+execution and the synthetic CPU/CUDA comparison also passed. The
+[installation receipt](docs/FRESH_CUDA_20261111.md) and
+[current review](docs/REPOSITORY_REVIEW.md) keep these checks separate from
 the [historical verification](verification/README.md).
 
 For the benchmark workflow, start with [data preparation](docs/data.md), then

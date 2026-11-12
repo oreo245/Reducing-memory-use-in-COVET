@@ -1,6 +1,8 @@
 # Environment and measurement boundaries
 
-The historical experiments ran in Windows Python, with WSL as the orchestration shell. The table below records that environment. Install this package using the [README](../README.md); the [verification records](../verification/README.md) describe the new CPU checks.
+The historical experiments ran in Windows Python, with WSL as the orchestration shell. The table below records that environment. Install this package using the [README](../README.md). The [fresh CUDA installation](FRESH_CUDA_20261111.md) records the separate November environment, compiled CUDA and PyG checks, installed-wheel identity and 35 passing tests.
+
+November [selector and Xenium experiments](CUDA_XENIUM_20261111.md) and [full PRISM training](FULL_PRISM_20261111.md) have their own measurement boundaries. In particular, the new selector constructs float64 factors or bounded dense roots on CUDA; the historical adapter below constructed them on the CPU. New selector pipeline intervals include pilot and released-consumer costs but exclude loading, serialization and validation. Their values should not be substituted into the historical adjusted-process tables.
 
 | Historical component | Recorded value |
 |---|---|
