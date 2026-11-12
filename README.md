@@ -64,7 +64,7 @@ The example saves `aot_graph.npz`, `consumer.npz`, a reloadable `reference/`
 and `summary.json`. `--zero-policy` applies the optional shared certified-zero
 rule after retaining graph candidates; it can change downstream selections.
 
-To construct factors in Python:
+To reconstruct factors in Python:
 
 ```python
 from covet_compact import compute_covet_compact
