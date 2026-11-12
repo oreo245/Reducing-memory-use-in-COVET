@@ -40,3 +40,15 @@ Thumbs.db
 *.pem
 *.key
 credentials*.json
+
+# Generated figures and visual reports stay outside the tracked repository
+figures/
+docs/assets/
+*.png
+*.svg
+*.pdf
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.eps

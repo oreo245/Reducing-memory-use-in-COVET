@@ -51,21 +51,11 @@ The table summarizes seeds 2024, 2025, and 2026. RMSE uncertainty is the sample 
 | Compact | 0.5080 ± 0.0062 | 0.5123 | 0.4691 | 0.2169 | 39.86 s |
 | Automatic → compact | 0.5222 ± 0.0080 | 0.5020 | 0.4707 | 0.2092 | 41.79 s |
 
-![Full PRISM held-out ADT accuracy and training time across all three seeds](../results/prism_workflow_20261111/comparison.png)
-
-Points show the three training seeds; dark horizontal lines mark means and vertical spans show the observed range. These are descriptive run summaries. The dashed line and amber marks are observed-only baselines.
-
 The observed global-mean baseline has held-out RMSE **0.5961**. The five-observed-donor mean has RMSE **0.5810**, PCC **0.3787**, and SPCC **0.3281**. Every primary trained model improves on both baselines in held-out RMSE. Peak PyTorch-allocated CUDA memory during training was approximately **648 MiB**; this excludes driver/context/other-application memory.
 
 **These rows do not establish a biological-accuracy ranking among backends.** All four methods feed the model the same ordered donors and the same RNA, masked ADT, and spatial graphs. The native 2024 repeat changed held-out RMSE from **0.5088** to **0.5207**, PCC from **0.5156** to **0.4782**, and its stopping epoch from **349** to **222** despite unchanged mathematical inputs and seed. The repeat's predictions differed from the original predictions by RMSE **0.1736** in normalized ADT space; this is a prediction-to-prediction comparison, distinct from error against biological truth. The [repeat validation record](../results/prism_workflow_20261111/cuda_repeat_validation.json) provides the unrounded values. This independently demonstrates run-to-run CUDA variability and early-stop sensitivity. Training-time differences above reflect different stopping epochs, so no neural-training speedup is attributed to the prior representation.
 
-![Held-out spatial CD3E measurements and full-model predictions on a shared color scale](../results/prism_workflow_20261111/heldout_CD3E.png)
-
-CD3E is the representative feature used in the original tutorial. This fixed seed-2024 illustration shows all 1,742 held-out locations with one shared color scale; quantitative evaluation covers all 31 proteins.
-
 Detailed seed, feature, and graph evidence is stored in [`results/prism_workflow_20261111`](../results/prism_workflow_20261111/). The final reproducible [input audit](../results/prism_workflow_20261111/input_audit.json) passes **18 checks**, expanding the initial 16-check preparation review with exact context shape and mask-window identity. The [workflow audit](../results/prism_workflow_20261111/workflow_audit.json) passes **25 artifact checks for each of 13 runs**, plus unchanged upstream source/license and recorded runtime-protocol checks. It independently recomputes held-out RMSE from saved predictions and verifies actual 3,000-RNA/31-ADT checkpoint weight shapes, rather than relying on graph-only outputs. Predictions, embeddings, spatial-domain assignments, and model checkpoints remain in the external work directory. Prediction/embedding archives and checkpoints have SHA256 digests in each published run record.
-
-Both figures are also available as [comparison PDF](../results/prism_workflow_20261111/comparison.pdf) and [spatial CD3E PDF](../results/prism_workflow_20261111/heldout_CD3E.pdf), with TrueType fonts, alongside PNG and SVG versions.
 
 The later [independent CPU replay](../verification/integrity_review_20261111/prism_independent_audit.json)
 loads all 13 actual checkpoints and reproduces their saved CUDA predictions

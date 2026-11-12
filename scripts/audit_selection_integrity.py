@@ -294,7 +294,7 @@ def main():
             "pipeline_min_seconds": min(row["pipeline_seconds"] for row in group),
             "pipeline_max_seconds": max(row["pipeline_seconds"] for row in group)})
 
-    figure_path = repo / "docs/assets/cuda-validation-figure-data.json"
+    figure_path = repo / "results/selection_20261111/summary.json"
     figure = read(figure_path)
     for name in ("runs", "comparisons"):
         check("figure source hash " + name,

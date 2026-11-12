@@ -1,14 +1,8 @@
-<div align="center">
-
 # Compact COVET
 
 **Smaller matrix square roots for spatial neighborhood comparisons.**
 
 [Install](#installation) · [Run an example](#quick-start) · [Results](#results) · [Documentation](docs/README.md)
-
-<img src="docs/assets/compact-covet-overview.svg" alt="Spatial neighborhoods become compact COVET factors for distance search and PRISM neighbor selection." width="100%">
-
-</div>
 
 This is our MLSCSG project on reducing COVET's memory use. We store each
 neighborhood's matrix square root as a small factor, calculate the existing
@@ -34,7 +28,7 @@ for floating-point behavior.
 The recorded CUDA experiments use Python 3.12 and PyTorch 2.7.1 with CUDA 12.8.
 
 ```sh
-git clone https://github.com/oreo245/MLSCSG.git
+git clone https://github.com/oreo245/Reducing-memory-use-in-COVET.git MLSCSG
 cd MLSCSG
 python -m venv .venv
 ```
@@ -96,65 +90,20 @@ pilots. Its time includes the pilot, so a known fixed backend can be faster.
 
 ## Results
 
-### Complete Xenium on CUDA
+Individual measurements and summaries are saved as CSV/JSON in [`results/`](results/).
+The experiment notes explain their timing boundaries and qualification rules:
 
-All three modes completed on **74,132 cells and 243 genes**. Single-run pipeline
-times were **639.1 s** for bounded dense, **133.3 s** for compact and **130.8 s**
-for automatic, which selected compact. Peak Torch allocation was **8.21 GiB**
-for dense and **0.44 GiB** for compact/automatic.
+- [MERFISH and original scaling](docs/results.md)
+- [CUDA Xenium runs and automatic selection](docs/CUDA_XENIUM_20261111.md)
+- [Float32/float64 agreement and optional refinement](docs/AGREEMENT_AND_PRECISION.md)
+- [Paired PRISM training and the same-seed control](docs/FULL_PRISM_20261111.md)
 
-![Complete Xenium CUDA pipeline times and peak Torch allocation](docs/assets/cuda-whole-xenium-validation.svg)
-
-These complete-input runs have sampled numerical validation. Compact/automatic
-differ from bounded dense on **four consumer queries at G243** and **one at G64**.
-The bounded dense implementation avoids the original native allocator's memory
-limit. These results do not establish exact interchangeability with native PRISM.
-
-A later [float64 refinement](docs/AGREEMENT_AND_PRECISION.md) resolves the observed
-support and consumer differences by rescanning affected rows against every
-candidate and using certified covariance classes for ties. The corrected G64
-and G243 graphs agree across all tested paths. It adds a separate CPU postprocess;
-the fast-mode timings and original outcomes above remain their recorded results.
-
-Three repeated small-input regimes test the selector's crossover behavior:
-
-| N=2,048 · median pipeline time | Bounded dense | Compact | Automatic | Choice |
-|:--|--:|--:|--:|:--|
-| G=243 · k=6 | 12.365 s | 0.807 s | 2.912 s | Compact |
-| G=128 · k=48 | 12.600 s | 6.060 s | 8.750 s | Compact |
-| G=64 · k=96 | 6.375 s | 29.306 s | 12.648 s | Dense |
-
-All 27 small runs agree exactly on ordered consumers with their bounded dense
-control. Automatic chose the faster fixed backend in all nine repeated
-decisions and both complete-panel runs. This comparison covers its two candidate
-backends. See [Xenium experiments](docs/CUDA_XENIUM_20261111.md) for every run,
-released-path replays and timing boundaries.
-
-### Full PRISM training
-
-We ran the released PRISM workflow on **3,484 paired RNA/protein locations**,
-with **31 proteins** and **1,742 held-out protein locations**. Four prior backends
-and three seeds produced 12 primary models, plus a same-seed native repeat.
-Every primary model beat both observed-only imputation baselines.
-
-The backends supplied identical ordered donors and model inputs. The same-seed
-control showed CUDA run-to-run variation, so small prediction differences do
-not establish an accuracy ranking. All 13 saved checkpoints independently
-reproduce their saved predictions within the stated CPU/CUDA tolerance. See
-[the training report](docs/FULL_PRISM_20261111.md).
-
-### Original scaling study
-
-The preserved study has **201 runs and 54 paired comparisons**. Under the shared
-zero policy, **44 comparisons** pass numerical, persistence and exact ordered
-consumer checks; compact is faster in **39** and slower in **five**. Comparisons
-share workers and are not independent datasets. Larger neighborhoods can lose
-both runtime and memory advantages. The [original results](docs/results.md)
-retain slower cases, precision differences and all qualification rules.
-
-The [proposal assessment](docs/PROPOSAL_AUDIT.md) maps each research aim to the
-evidence. The [current review](docs/REPOSITORY_REVIEW.md) records the independent
-artifact checks, corrected bugs and remaining limits.
+Compact is slower in some regimes. Smaller factors do not guarantee a lower
+whole-process memory peak, and numerical agreement does not guarantee identical
+donor selections. Float64 adds storage and computation; these experiments do
+not demonstrate a biological benefit from using it. The PRISM backends supply
+identical model inputs, so their observed accuracy differences do not establish
+a backend ranking.
 
 ## Code organization
 
@@ -163,7 +112,7 @@ artifact checks, corrected bugs and remaining limits.
 - [`src/prism_compact_io.py`](src/prism_compact_io.py): save, reload and query factors by original input ID.
 - [`examples/`](examples/README.md): synthetic example, saved-factor usage and real-data walkthrough.
 - [`scripts/`](scripts/): data preparation, experiment runners, analysis and independent audits.
-- [`results/`](results/): measurements, numerical checks and experiment figures.
+- [`results/`](results/): individual measurements, summaries and numerical checks.
 - [`tests/`](tests/): numerical, graph, selection and persistence regressions.
 - [`docs/`](docs/README.md): methods, setup, experiment reports and reproduction guides.
 

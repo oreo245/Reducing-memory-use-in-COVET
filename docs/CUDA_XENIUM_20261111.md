@@ -60,16 +60,11 @@ as proven cutoff ties, and G243 has no exhaustive root/cutoff audit. These runs
 do not establish exact backend interchangeability or a compatibility-qualified
 speedup. The ordered and membership differences remain in the comparison CSV.
 
-![CUDA selector timings, three fresh repetitions per mode with individual points and consumer checks](assets/cuda-selector-validation.svg)
-
-![Complete Xenium single-run time and peak Torch allocation at both gene panels](assets/cuda-whole-xenium-validation.svg)
-
-Figures are also available as [selector PNG](assets/cuda-selector-validation.png),
-[selector PDF](assets/cuda-selector-validation.pdf),
-[whole-input PNG](assets/cuda-whole-xenium-validation.png) and
-[whole-input PDF](assets/cuda-whole-xenium-validation.pdf).
-The [figure-data record](assets/cuda-validation-figure-data.json) retains source
-checksums, individual measurements and eligibility decisions.
+The [saved summary](../results/selection_20261111/summary.json) retains source
+checksums, individual measurements and eligibility decisions. The original
+[workers](../results/selection_20261111/runs.json) and
+[comparisons](../results/selection_20261111/comparisons.csv) provide the values
+for independent analysis.
 
 ## Released-path replays and completed CPU retry
 
