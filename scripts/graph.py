@@ -307,21 +307,31 @@ def relative_scaling(root):
     baselines = {"native_full": ("Native full", -0.28, "s"),
                  "packed": ("Packed Torch", 0, "o"),
                  "packed_sklearn": ("Packed sklearn", 0.28, "^")}
-    fig, axes = canvas("Compact performance relative to matched scaling baselines",
-                       "Same configuration and device · filled = qualified across all repeats · open = descriptive",
-                       3, 2, (13, 8.6))
+    # CPU and CUDA columns for runtime and host memory; the CUDA-only Torch panel sits
+    # centered below them, with the two legends filling the space on either side.
+    fig, panels = plt.subplot_mosaic(
+        [["cpu0", "cpu0", "cuda0", "cuda0"],
+         ["cpu1", "cpu1", "cuda1", "cuda1"],
+         ["colors", "cuda2", "cuda2", "markers"]],
+        figsize=(13, 9.4), layout="constrained")
+    fig.suptitle("Compact performance relative to matched scaling baselines\n"
+                 "Same configuration and device · filled = qualified across all repeats · open = descriptive",
+                 fontsize=12, fontweight="bold")
     metrics = [("raw_complete_speedup", "Runtime speedup (×)"),
                ("raw_rss_ratio_baseline_over_compact", "Host working-set reduction"),
                ("raw_torch_allocated_ratio_baseline_over_compact", "Torch allocation reduction")]
+    ticks = [f"{n:,}\n{g}/{k}" for n, g, k in coords]
     for j, device in enumerate(("cpu", "cuda")):
         for i, (metric, label) in enumerate(metrics):
-            ax = axes[i, j]
+            if i == 2 and device == "cpu":
+                continue  # Torch allocator is only measured on CUDA.
+            ax = panels[f"{device}{i}"]
+            ax.grid(axis="y", alpha=.25, lw=.6)
+            ax.set_axisbelow(True)
             if i == 0:
                 ax.set_title(device.upper())
-            if i == 2 and device == "cpu":
-                ax.set_axis_off()
-                ax.text(.5, .5, "CUDA allocator measurements apply to CUDA runs", ha="center")
-                continue
+            if i == 2:
+                ax.set_title("CUDA only · Torch allocator (not measured on CPU)")
             ax.set_ylabel(label)
             ax.axhline(1 if i == 0 else 0, color="#747b83", ls="--", lw=1)
             if i == 0:
@@ -341,17 +351,27 @@ def relative_scaling(root):
                     y = values if i == 0 else 1 - 1 / values
                     ax.scatter(x[mask], y[mask], marker=marker, facecolors=fill, edgecolors=color,
                                linewidths=1, s=32, zorder=3)
-            ticks = [f"{n:,}\n{g}/{k}" for n, g, k in coords]
-            bottom = (i == 2 and device == "cuda") or (i == 1 and device == "cpu")
-            ax.set_xticks(range(len(coords)), ticks if bottom else [""] * len(coords))
-            if bottom:
+            # Runtime shares its x-axis with the memory panel directly below it.
+            ax.set_xticks(range(len(coords)), ticks if i > 0 else [""] * len(coords))
+            if i > 0:
                 ax.set_xlabel("Cells N\nGenes G / spatial k")
             ax.set_xlim(-.55, len(coords) - .45)
-    handles = [Line2D([], [], color=STYLE[key][1], lw=3, label=STYLE[key][0])
-               for key in ("factor32", "factor64")]
-    handles.extend(Line2D([], [], color="#424c5a", marker=marker, ls="none", label=label)
-                   for label, _, marker in baselines.values())
-    fig.legend(handles=handles, ncols=5, loc="outside lower center")
+    colors = [Line2D([], [], color=STYLE[key][1], lw=3, label=STYLE[key][0])
+              for key in ("factor32", "factor64")]
+    markers = [Line2D([], [], color="#424c5a", marker=marker, ls="none", label=label)
+               for label, _, marker in baselines.values()]
+    fills = [Line2D([], [], color="#424c5a", marker="o", ls="none", label="Qualified (filled)"),
+             Line2D([], [], color="#424c5a", marker="o", mfc="none", ls="none",
+                    label="Descriptive (open)")]
+    panels["markers"].set_axis_off()
+    panels["markers"].legend(handles=markers, title="Baseline", loc="center", frameon=False,
+                             title_fontproperties={"weight": "bold"})
+    # Two stacked legends on the left: compact method colors, then the fill convention.
+    ax = panels["colors"]
+    ax.set_axis_off()
+    for handles, title, y in [(colors, "Compact method", .62), (fills, "Repeat status", .32)]:
+        ax.add_artist(ax.legend(handles=handles, title=title, loc="center", bbox_to_anchor=(.5, y),
+                                frameon=False, title_fontproperties={"weight": "bold"}))
     return fig
 
 
