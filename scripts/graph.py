@@ -293,6 +293,10 @@ def scaling(root, device):
     return fig
 
 
+# Linear speedup axis shared by CPU and CUDA; fits observed 0.21-2.39x.
+SPEEDUP_TICKS = [0, 0.5, 1, 1.5, 2, 2.5]
+
+
 def relative_scaling(root):
     frame = load(root, "scaling_summary.csv").copy()
     configurations = frame[["n", "g", "k_spatial"]].drop_duplicates().sort_values(
@@ -321,7 +325,9 @@ def relative_scaling(root):
             ax.set_ylabel(label)
             ax.axhline(1 if i == 0 else 0, color="#747b83", ls="--", lw=1)
             if i == 0:
-                ax.set_yscale("log")
+                ax.set_ylim(SPEEDUP_TICKS[0], SPEEDUP_TICKS[-1])
+                ax.yaxis.set_major_locator(FixedLocator(SPEEDUP_TICKS))
+                ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}×"))
             else:
                 ax.yaxis.set_major_formatter(PercentFormatter(1))
             selected = frame.loc[frame.device.eq(device)]
@@ -534,6 +540,13 @@ def selection(root):
         ax.set_ylabel(label)
         if ax in axes[0]:
             ax.set_yscale("log")
+        if metric == "host":
+            # Doubling ticks are evenly spaced on a log axis; plain numbers, no scientific notation.
+            host_ticks = [1, 2, 4, 8, 16]
+            ax.set_ylim(host_ticks[0], host_ticks[-1])
+            ax.yaxis.set_major_locator(FixedLocator(host_ticks))
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
+            ax.yaxis.set_minor_formatter(NullFormatter())
     axes[1, 1].axhline(0, color="#747b83", lw=1, ls="--")
     ax = axes[1, 2]
     auto = frame.loc[frame.series.eq("auto")]
