@@ -14,7 +14,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import (
-    LogFormatterSciNotation, LogLocator, MaxNLocator, NullFormatter, PercentFormatter,
+    FixedLocator, FuncFormatter, LogFormatterSciNotation, LogLocator, MaxNLocator, NullFormatter,
+    PercentFormatter,
 )
 import numpy as np
 import pandas as pd
@@ -99,6 +100,31 @@ def legend(fig, keys, extra=()):
     fig.legend(handles=handles, loc="outside lower center", ncols=min(len(handles), 6))
 
 
+def readable_log_y(ax):
+    """Log y-axis with a few plain-number labels instead of crowded minor labels."""
+    ax.set_yscale("log")
+    low, high = ax.get_ylim()
+    span = high / low
+    subs = (1, 2, 5) if span >= 10 else (1, 2, 3, 5) if span >= 3 else tuple(range(1, 10))
+    ax.yaxis.set_major_locator(LogLocator(base=10, subs=subs))
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:,.0f}" if v >= 1 else f"{v:g}"))
+    ax.yaxis.set_minor_formatter(NullFormatter())
+
+
+def anchor_bottom_tick(ax):
+    """End the y-axis on a labeled tick: the nearest major tick at or below the data."""
+    floor = ax.dataLim.y0
+    high = ax.get_ylim()[1]
+    ticks = ax.yaxis.get_major_locator().tick_values(floor, high)
+    below = [t for t in ticks if t <= floor and (t > 0 or ax.get_yscale() == "linear")]
+    if not below:
+        return
+    bottom = max(below)
+    ax.set_ylim(bottom, high)
+    # Freeze ticks so the new limits cannot shift them off the bottom edge.
+    ax.yaxis.set_major_locator(FixedLocator([t for t in ticks if bottom <= t <= high]))
+
+
 def empty(ax):
     ax.text(.5, .5, "No eligible measurements", transform=ax.transAxes,
             ha="center", va="center", color="#555555")
@@ -138,6 +164,40 @@ def theoretical(_root):
     return fig
 
 
+# Fixed scaling axes per device: (bottom, top, tick step) per column (N, G, k).
+FIXED_LINEAR_AXES = {
+    "cuda": {
+        RUN_TIME: [(0, 20, 4)] * 3,
+        HOST: [(1000, 4000, 500), (1000, 4000, 500), (1000, 1500, 100)],
+    },
+    "cpu": {
+        RUN_TIME: [(0, 24, 4), (0, 24, 4), (0, 48, 8)],
+        HOST: [(500, 4000, 500), (500, 4000, 500), (500, 1750, 250)],
+    },
+}
+CUDA_LOG_TICKS = [10, 20, 50, 100, 200, 500, 1000]
+
+
+def fixed_axis(ax, device, metric, column, label):
+    """Apply the fixed y-axis for this device/row/column; warn if data falls outside it."""
+    linear = FIXED_LINEAR_AXES[device]
+    if metric in linear:
+        bottom, top, step = linear[metric][column]
+        ax.set_yscale("linear")
+        ticks = np.arange(bottom, top + step / 2, step)
+    elif metric == GPU and device == "cuda":
+        ax.set_yscale("log")
+        bottom, top, ticks = CUDA_LOG_TICKS[0], CUDA_LOG_TICKS[-1], CUDA_LOG_TICKS
+        ax.yaxis.set_minor_formatter(NullFormatter())
+    else:
+        return
+    if ax.dataLim.y0 < bottom or ax.dataLim.y1 > top:
+        warn(f"{label}: data {ax.dataLim.y0:.4g}-{ax.dataLim.y1:.4g} outside fixed axis {bottom}-{top}")
+    ax.set_ylim(bottom, top)
+    ax.yaxis.set_major_locator(FixedLocator(ticks))
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:,.0f}"))
+
+
 def prepare_scaling(root):
     runs = load(root, "scaling_runs.csv")
     keys = ["n", "g", "k_spatial", "device", "family"]
@@ -164,6 +224,7 @@ def scaling(root, device):
     ]
     configurations = planned
     shown = set()
+    drawn = set()
     for j, (vary, fixed, label, title) in enumerate(sweeps):
         planned_sweep = configurations
         observed = runs
@@ -182,6 +243,8 @@ def scaling(root, device):
                 ax.set_ylabel(ylabel)
             if vary in ("n", "k_spatial"):
                 ax.set_xscale("log", base=2)
+                # Pin limits to the sweep so autoscaling cannot add empty space.
+                ax.set_xlim(ticks[0] / 2**0.25, ticks[-1] * 2**0.25)
             ax.set_xticks(ticks, [f"{x:,}" for x in ticks])
             ax.xaxis.set_minor_formatter(NullFormatter())
             if i < len(metrics) - 1:
@@ -199,19 +262,34 @@ def scaling(root, device):
                     ax.errorbar(repeated.index, repeated["mean"], yerr=repeated["std"],
                                 fmt="none", color=color, capsize=2, lw=.9)
                     plotted = True
+                    drawn.add(family)
             if not plotted:
                 empty(ax)
             else:
                 low, high = ax.get_ylim()
-                if metric == GPU or (low > 0 and high / low >= 2.5):
-                    ax.set_yscale("log")
+                if metric == RUN_TIME:
+                    # One linear style across the row, labeled to the top of the data.
+                    ax.yaxis.set_major_locator(MaxNLocator(nbins=6, steps=[1, 2, 5, 10], integer=True))
+                    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:,.0f}"))
+                elif metric == HOST and low > 0 and high / low >= 2.5:
+                    # Host memory: linear from the nearest 500 MiB below, so low lines stay labeled.
+                    ax.set_ylim(np.floor(ax.dataLim.y0 / 500) * 500, high)
+                    ax.yaxis.set_major_locator(MaxNLocator(nbins=6, steps=[1, 2, 5, 10]))
+                    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:,.0f}"))
+                elif metric == GPU or (low > 0 and high / low >= 2.5):
+                    readable_log_y(ax)
                 else:
                     ax.yaxis.set_major_locator(MaxNLocator(nbins=5))
                     ax.ticklabel_format(axis="y", style="plain", useOffset=False)
+                if device in FIXED_LINEAR_AXES:
+                    fixed_axis(ax, device, metric, j, f"{device}/{vary}/{metric}")
+                else:
+                    anchor_bottom_tick(ax)
     all_configs = set(map(tuple, configurations[["n", "g", "k_spatial"]].to_numpy()))
     for configuration in sorted(all_configs - shown):
         warn(f"{device}: additional N/G/k configuration outside the documented sweeps: {configuration}")
-    legend(fig, FAMILIES)
+    # List only methods with eligible measurements on this device.
+    legend(fig, [family for family in FAMILIES if family in drawn])
     return fig
 
 
