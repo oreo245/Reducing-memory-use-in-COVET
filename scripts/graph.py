@@ -131,7 +131,7 @@ def empty(ax):
 
 
 def theoretical(_root):
-    fig, axes = canvas("Theoretical COVET representation storage",
+    fig, axes = canvas("Theoretical COVET representation storage (float32)",
                        "One representation per cell · excludes workspaces, graphs and process overhead",
                        1, 3, (12, 4))
     sweeps = [
@@ -143,15 +143,14 @@ def theoretical(_root):
         dims = {"n": 2048, "g": 128, "k": 6}
         dims[variable] = x
         n, g, k = (dims[key] for key in ("n", "g", "k"))
-        for name, elements, key in [
-            ("Dense", n * g**2, "native_full"),
-            ("Packed symmetric", n * g * (g + 1) / 2, "packed"),
-            ("Compact factors", n * g * np.minimum(k, g), "compact"),
+        # Float32 only (4 bytes per element); Okabe-Ito colors kept distinct for color-blind readers.
+        for name, elements, color in [
+            ("Dense", n * g**2, "#D55E00"),
+            ("Packed symmetric", n * g * (g + 1) / 2, "#0072B2"),
+            ("Compact factors", n * g * np.minimum(k, g), "#009E73"),
         ]:
-            for width, line in [(4, "-"), (8, "--")]:
-                ax.plot(x, width * np.broadcast_to(elements, x.shape) / MIB,
-                        color=STYLE[key][1], ls=line, lw=1.8,
-                        label=f"{name}, float{width * 8}")
+            ax.plot(x, 4 * np.broadcast_to(elements, x.shape) / MIB,
+                    color=color, lw=2, label=name)
         ax.set(xscale="log", yscale="log", xlabel=label, title=fixed)
     for ax, ticks in zip(axes.flat, [[512, 2048, 8192, 32768, 74132],
                                    [16, 32, 64, 128, 256, 512],
